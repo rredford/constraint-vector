@@ -1,0 +1,34 @@
+{
+  "format": "constraint-vector", "version": 1, "units": "mm",
+  "parameters": [], "groups": [{"id": 1, "name": "Sketch"}],
+  "geometry": [
+    {"id": 1, "type": "line", "group": 1, "construction": false, "p1": [0, 0], "p2": [58, 2]},
+    {"id": 2, "type": "line", "group": 1, "construction": false, "p1": [58, 2], "p2": [61, 28]},
+    {"id": 3, "type": "arc", "group": 1, "construction": false, "center": [45, 28], "r": 14, "startAngle": 0, "endAngle": 1.5707963},
+    {"id": 4, "type": "line", "group": 1, "construction": false, "p1": [45, 42], "p2": [1, 41]},
+    {"id": 5, "type": "line", "group": 1, "construction": false, "p1": [1, 41], "p2": [0, 0]},
+    {"id": 6, "type": "circle", "group": 1, "construction": false, "center": [18, 19], "r": 6}
+  ],
+  "constraints": [
+    {"id": 1, "type": "coincident", "refs": [{"geo": 1, "pos": "end"}, {"geo": 2, "pos": "start"}]},
+    {"id": 2, "type": "coincident", "refs": [{"geo": 2, "pos": "end"}, {"geo": 3, "pos": "start"}]},
+    {"id": 3, "type": "coincident", "refs": [{"geo": 3, "pos": "end"}, {"geo": 4, "pos": "start"}]},
+    {"id": 4, "type": "coincident", "refs": [{"geo": 4, "pos": "end"}, {"geo": 5, "pos": "start"}]},
+    {"id": 5, "type": "coincident", "refs": [{"geo": 5, "pos": "end"}, {"geo": 1, "pos": "start"}]},
+    {"id": 6, "type": "horizontal", "refs": [{"geo": 1, "pos": "edge"}]},
+    {"id": 7, "type": "vertical", "refs": [{"geo": 2, "pos": "edge"}]},
+    {"id": 8, "type": "horizontal", "refs": [{"geo": 4, "pos": "edge"}]},
+    {"id": 9, "type": "vertical", "refs": [{"geo": 5, "pos": "edge"}]},
+    {"id": 10, "type": "tangent", "refs": [{"geo": 2, "pos": "edge"}, {"geo": 3, "pos": "edge"}]},
+    {"id": 11, "type": "tangent", "refs": [{"geo": 4, "pos": "edge"}, {"geo": 3, "pos": "edge"}]},
+    {"id": 12, "type": "lock", "refs": [{"geo": 1, "pos": "start"}], "value": 0, "value2": 0},
+    {"id": 13, "type": "distance", "refs": [{"geo": 1, "pos": "edge"}], "value": 60, "driving": true, "name": "width"},
+    {"id": 14, "type": "distanceY", "refs": [{"geo": 5, "pos": "end"}, {"geo": 5, "pos": "start"}], "value": 40, "driving": true, "name": "height"},
+    {"id": 15, "type": "radius", "refs": [{"geo": 3, "pos": "edge"}], "value": 15, "driving": true},
+    {"id": 16, "type": "diameter", "refs": [{"geo": 6, "pos": "edge"}], "value": 12, "driving": true},
+    {"id": 17, "type": "distanceX", "refs": [{"geo": 6, "pos": "center"}], "value": 20, "driving": true},
+    {"id": 18, "type": "distanceY", "refs": [{"geo": 6, "pos": "center"}], "value": 20, "driving": true},
+    {"id": 19, "type": "distance", "refs": [{"geo": 4, "pos": "edge"}], "value": 0, "driving": false}
+  ],
+  "view": {"center": [30, 20], "zoom": 7}
+}

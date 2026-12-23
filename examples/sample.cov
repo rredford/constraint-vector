@@ -1,0 +1,15 @@
+{
+  "format": "constraint-vector", "version": 1, "units": "mm",
+  "parameters": [], "groups": [{"id": 1, "name": "Sketch"}],
+  "geometry": [
+    {"id": 1, "type": "line", "group": 1, "construction": false, "p1": [0, 0], "p2": [50, 0]},
+    {"id": 2, "type": "line", "group": 1, "construction": false, "p1": [50, 0], "p2": [50, 30]},
+    {"id": 3, "type": "arc", "group": 1, "construction": false, "center": [35, 30], "r": 15, "startAngle": 0, "endAngle": 1.5707963},
+    {"id": 4, "type": "line", "group": 1, "construction": false, "p1": [35, 45], "p2": [0, 45]},
+    {"id": 5, "type": "line", "group": 1, "construction": false, "p1": [0, 45], "p2": [0, 0]},
+    {"id": 6, "type": "circle", "group": 1, "construction": false, "center": [20, 20], "r": 8},
+    {"id": 7, "type": "line", "group": 1, "construction": true, "p1": [0, 0], "p2": [50, 45]}
+  ],
+  "constraints": [],
+  "view": {"center": [25, 22], "zoom": 8}
+}

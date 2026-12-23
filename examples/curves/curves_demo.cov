@@ -1,0 +1,396 @@
+{
+ "format": "constraint-vector",
+ "version": 1,
+ "units": "mm",
+ "parameters": [],
+ "groups": [
+  {
+   "id": 1,
+   "name": "curves"
+  }
+ ],
+ "activeGroup": 1,
+ "geometry": [
+  {
+   "type": "ellipse",
+   "center": [
+    0,
+    0
+   ],
+   "majorRadius": 30,
+   "minorRadius": 15,
+   "angle": 0.35,
+   "id": 1,
+   "group": 1,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    28.181181385421368,
+    10.28693422366354
+   ],
+   "p2": [
+    -28.181181385421368,
+    -10.28693422366354
+   ],
+   "id": 2,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    -5.14346711183177,
+    14.090590692710684
+   ],
+   "p2": [
+    5.14346711183177,
+    -14.090590692710684
+   ],
+   "id": 3,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    24.405618988432046,
+    8.90874636475218
+   ],
+   "id": 4,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -24.405618988432046,
+    -8.90874636475218
+   ],
+   "id": 5,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "arcOfEllipse",
+   "center": [
+    80,
+    10
+   ],
+   "majorRadius": 20,
+   "minorRadius": 10,
+   "angle": 0.0,
+   "startAngle": 0.3,
+   "endAngle": 2.6,
+   "id": 6,
+   "group": 1,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    100.0,
+    10.0
+   ],
+   "p2": [
+    60.0,
+    10.0
+   ],
+   "id": 7,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    80.0,
+    20.0
+   ],
+   "p2": [
+    80.0,
+    0.0
+   ],
+   "id": 8,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    97.32050807568878,
+    10.0
+   ],
+   "id": 9,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    62.67949192431122,
+    10.0
+   ],
+   "id": 10,
+   "group": 1,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    120,
+    -20
+   ],
+   "p2": [
+    99.10672978251212,
+    12.955202066613396
+   ],
+   "id": 11,
+   "group": 1,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -40,
+     -50
+    ],
+    [
+     -25,
+     -20
+    ],
+    [
+     0,
+     -60
+    ],
+    [
+     25,
+     -25
+    ],
+    [
+     45,
+     -55
+    ],
+    [
+     70,
+     -30
+    ]
+   ],
+   "id": 12,
+   "group": 1,
+   "construction": false
+  },
+  {
+   "type": "text",
+   "p": [
+    -40,
+    45
+   ],
+   "text": "Constraint Vector",
+   "height": 8,
+   "angle": 0.0,
+   "font": "DejaVu Sans",
+   "bold": true,
+   "id": 13,
+   "group": 1,
+   "construction": false
+  }
+ ],
+ "constraints": [
+  {
+   "id": 1,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 2,
+     "pos": "edge"
+    },
+    {
+     "geo": 1,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 2,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 3,
+     "pos": "edge"
+    },
+    {
+     "geo": 1,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 3,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 4,
+     "pos": "start"
+    },
+    {
+     "geo": 1,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 4,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 5,
+     "pos": "start"
+    },
+    {
+     "geo": 1,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 5,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "center"
+    }
+   ],
+   "value": 0,
+   "value2": 0
+  },
+  {
+   "id": 6,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 2,
+     "pos": "edge"
+    }
+   ],
+   "value": 60,
+   "driving": true,
+   "name": "major"
+  },
+  {
+   "id": 7,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 3,
+     "pos": "edge"
+    }
+   ],
+   "value": 30,
+   "driving": true,
+   "name": "minor"
+  },
+  {
+   "id": 8,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 7,
+     "pos": "edge"
+    },
+    {
+     "geo": 6,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 9,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 8,
+     "pos": "edge"
+    },
+    {
+     "geo": 6,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 10,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 9,
+     "pos": "start"
+    },
+    {
+     "geo": 6,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 11,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 10,
+     "pos": "start"
+    },
+    {
+     "geo": 6,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 12,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 11,
+     "pos": "end"
+    },
+    {
+     "geo": 6,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 13,
+     "pos": "start"
+    }
+   ],
+   "value": -40,
+   "value2": 45
+  }
+ ],
+ "exportSettings": {},
+ "view": {
+  "center": [
+   15,
+   -5
+  ],
+  "zoom": 5
+ }
+}

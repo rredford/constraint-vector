@@ -1,0 +1,457 @@
+{
+    "format": "constraint-vector",
+    "version": 1,
+    "activeGroup": 2,
+    "constraints": [
+        {
+            "id": 2,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 3,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 3,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "end"
+                },
+                {
+                    "geo": 2,
+                    "pos": "end"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 10,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "end"
+                },
+                {
+                    "geo": 6,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 11,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "end"
+                },
+                {
+                    "geo": 7,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 14,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 15,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 16,
+            "refs": [
+                {
+                    "geo": 7,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 19,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "end"
+                },
+                {
+                    "geo": -1,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 20,
+            "refs": [
+                {
+                    "geo": 7,
+                    "pos": "start"
+                },
+                {
+                    "geo": 7,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 75
+        },
+        {
+            "driving": true,
+            "id": 21,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "start"
+                },
+                {
+                    "geo": 3,
+                    "pos": "start"
+                }
+            ],
+            "type": "angle",
+            "value": 1.5707963267948966
+        },
+        {
+            "id": 22,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 7,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 23,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "start"
+                },
+                {
+                    "geo": 7,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 24,
+            "refs": [
+                {
+                    "geo": 9,
+                    "pos": "start"
+                },
+                {
+                    "geo": 5,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 25,
+            "labelDistance": -14.25,
+            "labelPosition": -6,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "end"
+                },
+                {
+                    "geo": 6,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 120
+        },
+        {
+            "id": 26,
+            "refs": [
+                {
+                    "geo": 9,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 28,
+            "refs": [
+                {
+                    "geo": 9,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 8,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 29,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 30,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "end"
+                },
+                {
+                    "geo": 8,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 31,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "end"
+                },
+                {
+                    "geo": 9,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 33,
+            "labelDistance": 11.75,
+            "labelPosition": -27.25,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "start"
+                },
+                {
+                    "geo": 8,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceX",
+            "value": 12
+        },
+        {
+            "id": 34,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "center"
+                },
+                {
+                    "geo": 2,
+                    "pos": "start"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 35,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "driving": true,
+            "id": 36,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 40
+        }
+    ],
+    "exportSettings": {
+    },
+    "geometry": [
+        {
+            "construction": false,
+            "group": 1,
+            "id": 2,
+            "p1": [
+                60,
+                26.99999999999999
+            ],
+            "p2": [
+                108,
+                75
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 3,
+            "p1": [
+                60,
+                26.99999999999999
+            ],
+            "p2": [
+                12,
+                75
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 5,
+            "p1": [
+                120,
+                75
+            ],
+            "p2": [
+                120,
+                0
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 6,
+            "p1": [
+                120,
+                0
+            ],
+            "p2": [
+                0,
+                0
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 7,
+            "p1": [
+                0,
+                0
+            ],
+            "p2": [
+                0,
+                75
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 8,
+            "p1": [
+                0,
+                75
+            ],
+            "p2": [
+                12,
+                75
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 9,
+            "p1": [
+                120,
+                75
+            ],
+            "p2": [
+                108,
+                75
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                60,
+                83.56854249492379
+            ],
+            "construction": false,
+            "group": 2,
+            "id": 10,
+            "r": 40,
+            "type": "circle"
+        }
+    ],
+    "groups": [
+        {
+            "edit": false,
+            "id": 1,
+            "name": "veeblock"
+        },
+        {
+            "id": 2,
+            "name": "roundbar"
+        }
+    ],
+    "parameters": [
+    ],
+    "units": "mm",
+    "view": {
+        "center": [
+            95.5,
+            79.25
+        ],
+        "zoom": 4
+    }
+}

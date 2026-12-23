@@ -1,0 +1,13 @@
+{
+ "test_shapes.svg": "FreeCAD imports an element with style display:none (a hidden rect); we skip it, as SVG renderers do. test_shapes_visible.svg is the same drawing without it and matches.",
+ "Constraint_HorizontalDistance.svg": "A rounded rect whose ry is more than half its height. SVG clamps ry to height/2, so the corner arcs meet with no straight side between them; that is what we import. FreeCAD (1.1.2 and 26.3) handles the corners differently (0.02 mm off, plus two 0.16 mm straight pieces).",
+ "Constraint_HorizontalDistance_Driven.svg": "Same rounded rect as Constraint_HorizontalDistance.svg.",
+ "Constraint_VerticalDistance.svg": "Same rounded rect as Constraint_HorizontalDistance.svg.",
+ "Constraint_VerticalDistance_Driven.svg": "Same rounded rect as Constraint_HorizontalDistance.svg.",
+ "Constraint_Length.svg": "Same rounded rect as Constraint_HorizontalDistance.svg.",
+ "Constraint_Length_Driven.svg": "Same rounded rect as Constraint_HorizontalDistance.svg.",
+ "Sketcher_CreateChamfer.svg": "Cubic Bezier with a control point almost on its start: FreeCAD's curve is 0.03 mm off the exact Bezier; ours is exact (checked against the Bezier formula).",
+ "Sketcher_CreateElliptical_Arc.svg": "Cubic Beziers whose first control point equals the start: FreeCAD's curves are 0.016 mm off the exact Bezier; ours are within 0.002 mm (sampling).",
+ "Sketcher_CreateHyperbolic_Arc.svg": "Cubic Beziers whose first control point equals the start: FreeCAD (1.1.2 and 26.3) samples them about 0.02-0.04 mm off the exact Bezier; ours are exact.",
+ "Sketcher_CreateParabolic_Arc.svg": "Cubic Beziers whose first control point equals the start: FreeCAD (1.1.2 and 26.3) samples them about 0.02-0.04 mm off the exact Bezier; ours are exact."
+}

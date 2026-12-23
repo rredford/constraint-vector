@@ -1,0 +1,1442 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Constraint Vector -->
+
+<svg
+   version="1.1"
+   width="652mm"
+   height="442mm"
+   viewBox="0 0 652 442"
+   id="svg128"
+   sodipodi:docname="xmasroom.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   inkscape:export-filename="xmasroom.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs128" />
+  <sodipodi:namedview
+     id="namedview128"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.40489735"
+     inkscape:cx="1132.3858"
+     inkscape:cy="940.97923"
+     inkscape:window-width="1920"
+     inkscape:window-height="1140"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg128" />
+  <g
+     id="g129"
+     transform="translate(693.62559,49.776291)">
+    <path
+       id="background_area1"
+       class="area"
+       d="m -693.37559,390.47371 h 550 V 50.473709 h -550 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#f6f6dd;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="background_area2"
+       class="area"
+       d="m -143.37559,50.473709 100,-100 h -650 v 100 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#a17d00;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="background_area3"
+       class="area"
+       d="M -143.37559,50.473709 V 390.47371 h 100 V -49.526291 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#f6f6dd;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m -143.37559,390.47371 h 100 V -49.526291 l -100,100 V 390.47371 h -550 V -49.526291 h 650"
+       id="path1"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m -693.37559,50.473709 h 550"
+       id="path2"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+  </g>
+  <g
+     id="treetrunkandbase"
+     fill="none"
+     stroke="#000000"
+     stroke-width="0.5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+    <path
+       id="treetrunkandbase_area1"
+       class="area"
+       d="M 413.5 363 L 398.5 363 L 398.5 423 L 413.5 423 L 413.5 363 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#574500;fill-opacity:1" />
+    <path
+       d="M 398.5 363 L 398.5 423 A 19.5 19.5 0 0 0 386.5 441 L 406 441 L 425.5 441 A 19.5 19.5 0 0 0 413.5 423 L 413.5 363 L 398.5 363 Z"
+       id="path3" />
+    <path
+       id="treetrunkandbase_area2"
+       class="area"
+       d="M 398.5 423 A 19.5 19.5 0 0 0 386.5 441 L 406 441 L 425.5 441 A 19.5 19.5 0 0 0 413.5 423 L 398.5 423 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#424242;fill-opacity:1" />
+    <path
+       d="M 413.5 423 L 398.5 423"
+       id="path4" />
+  </g>
+  <g
+     id="g130">
+    <path
+       id="tree_area1"
+       class="area"
+       d="M 462.25,322.40452 A 140.36761,140.36761 0 0 1 406,311.98785 140.36761,140.36761 0 0 1 349.75,322.40452 l -18.75,50 a 126.51855,126.51855 0 0 0 75,0 126.51855,126.51855 0 0 0 75,0 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#004d0e;fill-opacity:1" />
+    <path
+       id="tree_area2"
+       class="area"
+       d="M 443.5,272.40452 A 74.006592,74.006592 0 0 1 406,251.57119 74.006592,74.006592 0 0 1 368.5,272.40452 l -18.75,50 a 140.36761,140.36761 0 0 0 56.25,-10.41667 140.36761,140.36761 0 0 0 56.25,10.41667 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#004d0e" />
+    <path
+       id="tree_area3"
+       class="area"
+       d="M 424.75,222.40452 A 58.897569,58.897569 0 0 1 406,211.98785 58.897569,58.897569 0 0 1 387.25,222.40452 l -18.75,50 a 74.006592,74.006592 0 0 0 37.5,-20.83333 74.006592,74.006592 0 0 0 37.5,20.83333 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#004d0e" />
+    <path
+       id="tree_area4"
+       class="area"
+       d="m 406,211.98785 a 58.897569,58.897569 0 0 0 18.75,10.41667 l -18.75,-50 -18.75,50 A 58.897569,58.897569 0 0 0 406,211.98785 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#004d0e" />
+  </g>
+  <path
+     d="m 406,211.98785 a 58.897569,58.897569 0 0 1 -18.75,10.41667 l 18.75,-50 18.75,50 A 58.897569,58.897569 0 0 1 406,211.98785 Z"
+     id="path5"
+     style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+  <path
+     d="m 424.75,222.40452 18.75,50 A 74.006592,74.006592 0 0 1 406,251.57119 74.006592,74.006592 0 0 1 368.5,272.40452 l -18.75,50 a 140.36761,140.36761 0 0 0 56.25,-10.41667 140.36761,140.36761 0 0 0 56.25,10.41667 l -18.75,-50"
+     id="path6"
+     style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+  <path
+     d="m 462.25,322.40452 18.75,50 a 126.51855,126.51855 0 0 1 -75,0 126.51855,126.51855 0 0 1 -75,0 l 18.75,-50"
+     id="path7"
+     style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+  <path
+     d="m 387.25,222.40452 -18.75,50"
+     id="path8"
+     style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+  <g
+     id="treestuff"
+     fill="none"
+     stroke="#000000"
+     stroke-width="0.5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+    <path
+       id="treestuff_area1"
+       class="area"
+       d="M 406 157.646229 L 404.145898 163.352568 L 398.145898 163.352568 L 403 166.879279 L 401.145898 172.585618 L 405.25 169.603814 L 406 169.058907 L 406.75 169.603814 L 410.854102 172.585618 L 409 166.879279 L 413.854102 163.352568 L 407.854102 163.352568 L 406 157.646229 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#ffff18;fill-opacity:1" />
+    <path
+       id="treestuff_area2"
+       class="area"
+       d="M 401.244588 181.585618 L 410.755412 181.585618 L 406.75 170.90452 L 406.75 169.603814 L 406 169.058907 L 405.25 169.603814 L 405.25 170.90452 L 401.244588 181.585618 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#ffff18" />
+    <path
+       id="treestuff_area3"
+       class="area"
+       d="M 420.373287 325.024064 A 4 4 0 1 0 422.373287 325.024064 L 420.373287 325.024064 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#0000ff" />
+    <path
+       id="treestuff_area4"
+       class="area"
+       d="M 393.506092 336.476438 A 4 4 0 1 0 395.506092 336.476438 L 393.506092 336.476438 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#668000" />
+    <path
+       id="treestuff_area5"
+       class="area"
+       d="M 430.980762 293.11487 A 4 4 0 1 0 432.980762 293.11487 L 430.980762 293.11487 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area6"
+       class="area"
+       d="M 388.736544 291.851414 A 4 4 0 1 0 390.736544 291.851414 L 388.736544 291.851414 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#aa00d4" />
+    <path
+       id="treestuff_area7"
+       class="area"
+       d="M 399.637689 203.615357 A 4 4 0 1 0 401.637689 203.615357 L 399.637689 203.615357 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#ff00ff;fill-opacity:1" />
+    <path
+       id="treestuff_area8"
+       class="area"
+       d="M 362.858984 339.127017 A 4 4 0 1 0 364.858984 339.127017 L 362.858984 339.127017 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#f80000;fill-opacity:1" />
+    <path
+       id="treestuff_area9"
+       class="area"
+       d="M 418.435029 234.263175 A 4 4 0 1 0 420.435029 234.263175 L 418.435029 234.263175 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#cccccc" />
+    <path
+       id="treestuff_area10"
+       class="area"
+       d="M 457.5 359.127017 A 4 4 0 1 0 459.5 359.127017 L 457.5 359.127017 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#ffff00" />
+    <path
+       id="treestuff_area11"
+       class="area"
+       d="M 388 247.698203 A 4 4 0 1 0 390 247.698203 L 388 247.698203 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#000080" />
+    <path
+       id="treestuff_area12"
+       class="area"
+       d="M 390 246.298203 L 388 246.298203 L 388 247.698203 L 390 247.698203 L 390 246.298203 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area13"
+       class="area"
+       d="M 432.980762 291.71487 L 430.980762 291.71487 L 430.980762 293.11487 L 432.980762 293.11487 L 432.980762 291.71487 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area14"
+       class="area"
+       d="M 364.858984 337.727017 L 362.858984 337.727017 L 362.858984 339.127017 L 364.858984 339.127017 L 364.858984 337.727017 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area15"
+       class="area"
+       d="M 459.5 357.727017 L 457.5 357.727017 L 457.5 359.127017 L 459.5 359.127017 L 459.5 357.727017 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area16"
+       class="area"
+       d="M 390.736544 290.451414 L 388.736544 290.451414 L 388.736544 291.851414 L 390.736544 291.851414 L 390.736544 290.451414 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area17"
+       class="area"
+       d="M 395.506092 335.076438 L 393.506092 335.076438 L 393.506092 336.476438 L 395.506092 336.476438 L 395.506092 335.076438 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area18"
+       class="area"
+       d="M 422.373287 323.624064 L 420.373287 323.624064 L 420.373287 325.024064 L 422.373287 325.024064 L 422.373287 323.624064 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area19"
+       class="area"
+       d="M 420.435029 232.863175 L 418.435029 232.863175 L 418.435029 234.263175 L 420.435029 234.263175 L 420.435029 232.863175 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       id="treestuff_area20"
+       class="area"
+       d="M 401.637689 202.215357 L 399.637689 202.215357 L 399.637689 203.615357 L 401.637689 203.615357 L 401.637689 202.215357 Z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd" />
+    <path
+       d="M 406.75 169.603814 L 406.75 170.90452 L 410.755412 181.585618 L 401.244588 181.585618 L 405.25 170.90452 L 405.25 169.603814"
+       id="path9" />
+    <path
+       d="M 404.145898 163.352568 L 398.145898 163.352568 L 403 166.879279 L 401.145898 172.585618 L 406 169.058907 L 410.854102 172.585618 L 409 166.879279 L 413.854102 163.352568 L 407.854102 163.352568 L 406 157.646229 L 404.145898 163.352568 Z"
+       id="path10" />
+    <path
+       d="M 399.637689 203.615357 L 399.637689 202.215357 L 401.637689 202.215357 L 401.637689 203.615357 A 4 4 0 1 1 399.637689 203.615357 Z"
+       id="path11" />
+    <path
+       d="M 401.637689 203.615357 L 399.637689 203.615357"
+       id="path12" />
+    <path
+       d="M 393.506092 336.476438 L 393.506092 335.076438 L 395.506092 335.076438 L 395.506092 336.476438 A 4 4 0 1 1 393.506092 336.476438 Z"
+       id="path13" />
+    <path
+       d="M 395.506092 336.476438 L 393.506092 336.476438"
+       id="path14" />
+    <path
+       d="M 430.980762 293.11487 L 430.980762 291.71487 L 432.980762 291.71487 L 432.980762 293.11487 A 4 4 0 1 1 430.980762 293.11487 Z"
+       id="path15"
+       style="fill:#66ff00" />
+    <path
+       d="M 432.980762 293.11487 L 430.980762 293.11487"
+       id="path16" />
+    <path
+       d="M 457.5 359.127017 L 457.5 357.727017 L 459.5 357.727017 L 459.5 359.127017 A 4 4 0 1 1 457.5 359.127017 Z"
+       id="path17" />
+    <path
+       d="M 459.5 359.127017 L 457.5 359.127017"
+       id="path18" />
+    <path
+       d="M 388 247.698203 L 388 246.298203 L 390 246.298203 L 390 247.698203 A 4 4 0 1 1 388 247.698203 Z"
+       id="path19" />
+    <path
+       d="M 390 247.698203 L 388 247.698203"
+       id="path20" />
+    <path
+       d="M 418.435029 234.263175 L 418.435029 232.863175 L 420.435029 232.863175 L 420.435029 234.263175 A 4 4 0 1 1 418.435029 234.263175 Z"
+       id="path21" />
+    <path
+       d="M 420.435029 234.263175 L 418.435029 234.263175"
+       id="path22" />
+    <path
+       d="M 388.736544 291.851414 L 388.736544 290.451414 L 390.736544 290.451414 L 390.736544 291.851414 A 4 4 0 1 1 388.736544 291.851414 Z"
+       id="path23" />
+    <path
+       d="M 390.736544 291.851414 L 388.736544 291.851414"
+       id="path24" />
+    <path
+       d="M 420.373287 325.024064 L 420.373287 323.624064 L 422.373287 323.624064 L 422.373287 325.024064 A 4 4 0 1 1 420.373287 325.024064 Z"
+       id="path25" />
+    <path
+       d="M 422.373287 325.024064 L 420.373287 325.024064"
+       id="path26" />
+    <path
+       d="M 362.858984 339.127017 L 362.858984 337.727017 L 364.858984 337.727017 L 364.858984 339.127017 A 4 4 0 1 1 362.858984 339.127017 Z"
+       id="path27" />
+    <path
+       d="M 364.858984 339.127017 L 362.858984 339.127017"
+       id="path28" />
+  </g>
+  <g
+     id="Group_1"
+     fill="none"
+     stroke="#000000"
+     stroke-width="0.5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+    <circle
+       cx="397.516726"
+       cy="244.983603"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle28"
+       style="fill:#ffff00" />
+    <circle
+       cx="403.501077"
+       cy="245.416664"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle29"
+       style="fill:#00ff00" />
+    <circle
+       cx="409.439978"
+       cy="244.562585"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle30"
+       style="fill:#ff1616;fill-opacity:1" />
+    <circle
+       cx="415.059779"
+       cy="242.46072"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle31"
+       style="fill:#7a7aff;fill-opacity:1" />
+    <circle
+       cx="424.332926"
+       cy="234.954059"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle33"
+       style="fill:#00ff00" />
+    <circle
+       cx="391.76267"
+       cy="243.283356"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle34"
+       style="fill:#7a7aff;fill-opacity:1" />
+    <circle
+       cx="386.84763"
+       cy="239.98883"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle34-3"
+       style="fill:#ff1616;fill-opacity:1" />
+    <circle
+       cx="347.688083"
+       cy="344.506444"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle35"
+       style="fill:#ffff00;fill-opacity:1" />
+    <circle
+       cx="358.196949"
+       cy="350.287514"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle36"
+       style="fill:#ff1616" />
+    <circle
+       cx="363.703528"
+       cy="352.670284"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle37"
+       style="fill:#7a7aff" />
+    <circle
+       cx="369.349258"
+       cy="354.701474"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle38"
+       style="fill:#ffff00" />
+    <circle
+       cx="375.111718"
+       cy="356.373017"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle39"
+       style="fill:#00ff00" />
+    <circle
+       cx="380.968022"
+       cy="357.678275"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle40"
+       style="fill:#ff1616" />
+    <circle
+       cx="392.868852"
+       cy="359.170676"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle41"
+       style="fill:#ffff00" />
+    <circle
+       cx="398.866115"
+       cy="359.351892"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle42"
+       style="fill:#00ff00" />
+    <circle
+       cx="404.862884"
+       cy="359.154992"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle43"
+       style="fill:#ff1616" />
+    <circle
+       cx="386.894913"
+       cy="358.612064"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle44"
+       style="fill:#7a7aff" />
+    <circle
+       cx="352.851391"
+       cy="347.562626"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle45"
+       style="fill:#00ff00" />
+    <circle
+       cx="362.630844"
+       cy="304.268252"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle46"
+       style="fill:#00ff00" />
+    <circle
+       cx="373.086953"
+       cy="310.116891"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle47"
+       style="fill:#7a7aff" />
+    <circle
+       cx="378.743975"
+       cy="312.116418"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle48"
+       style="fill:#ffff00" />
+    <circle
+       cx="384.591049"
+       cy="313.462419"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle49"
+       style="fill:#00ff00" />
+    <circle
+       cx="390.552942"
+       cy="314.137577"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle50"
+       style="fill:#ff1616" />
+    <circle
+       cx="396.55294"
+       cy="314.133202"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle51"
+       style="fill:#7a7aff" />
+    <circle
+       cx="408.358948"
+       cy="312.094828"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle52"
+       style="fill:#00ff00" />
+    <circle
+       cx="414.013048"
+       cy="310.087055"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle53"
+       style="fill:#ff1616" />
+    <circle
+       cx="419.403391"
+       cy="307.451869"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle54"
+       style="fill:#7a7aff" />
+    <circle
+       cx="402.513842"
+       cy="313.449353"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle55"
+       style="fill:#ffff00" />
+    <circle
+       cx="367.692774"
+       cy="307.489567"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle56"
+       style="fill:#ff1616" />
+    <circle
+       cx="424.460618"
+       cy="304.223177"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle57"
+       style="fill:#ffff00" />
+    <circle
+       cx="429.094842"
+       cy="300.465097"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle58"
+       style="fill:#00ff00" />
+    <circle
+       cx="440.118845"
+       cy="286.343277"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle60"
+       style="fill:#ffff00" />
+    <circle
+       cx="442.652238"
+       cy="280.904351"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle61"
+       style="fill:#00ff00" />
+    <circle
+       cx="436.985789"
+       cy="291.460304"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle62"
+       style="fill:#7a7aff" />
+    <circle
+       cx="410.522133"
+       cy="358.620341"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle63"
+       style="fill:#7a7aff" />
+    <circle
+       cx="416.139388"
+       cy="357.748907"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle64"
+       style="fill:#ffff00" />
+    <circle
+       cx="421.694626"
+       cy="356.543798"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle65"
+       style="fill:#00ff00" />
+    <circle
+       cx="427.168043"
+       cy="355.00931"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle66"
+       style="fill:#ff1616" />
+    <circle
+       cx="432.540129"
+       cy="353.150911"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle67"
+       style="fill:#7a7aff" />
+    <circle
+       cx="437.51611"
+       cy="351.14948"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle67-3"
+       style="fill:#ffff00" />
+    <circle
+       cx="442.904137"
+       cy="348.490014"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle68"
+       style="fill:#00ff00" />
+    <circle
+       cx="447.859115"
+       cy="345.70413"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle69"
+       style="fill:#ff1616" />
+    <circle
+       cx="452.639004"
+       cy="342.627506"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle70"
+       style="fill:#7a7aff" />
+    <circle
+       cx="457.226766"
+       cy="339.271109"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle71"
+       style="fill:#ffff00" />
+    <circle
+       cx="461.606046"
+       cy="335.646905"
+       r="0.25"
+       fill="#000000"
+       stroke="none"
+       id="circle72"
+       style="fill:#00ff00" />
+  </g>
+  <g
+     id="g134">
+    <path
+       id="gifts_area14"
+       class="area"
+       d="m 467.5,430 h -12 v 11 h 12 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#008000" />
+    <path
+       id="gifts_area15"
+       class="area"
+       d="m 472.5,430 v 11 h 10 v -11 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#008000" />
+    <path
+       id="gifts_area17"
+       class="area"
+       d="m 467.5,417 h -12 v 8 h 12 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#008000" />
+    <path
+       id="gifts_area19"
+       class="area"
+       d="m 472.5,417 v 8 h 10 v -8 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#008000" />
+    <path
+       id="gifts_area20"
+       class="area"
+       d="m 467.5,425 h -12 v 5 h 12 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="gifts_area22"
+       class="area"
+       d="m 467.5,430 v 11 h 5 v -11 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="gifts_area23"
+       class="area"
+       d="m 472.5,425 v 5 h 10 v -5 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#ff0000" />
+    <path
+       id="gifts_area24"
+       class="area"
+       d="m 467.5,417 v 8 h 5 v -8 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="gifts_area25"
+       class="area"
+       d="m 467.5,425 v 5 h 5 v -5 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#ff0000" />
+    <g
+       id="g132">
+      <path
+         id="gifts_area1"
+         class="area"
+         d="m 336,362 h -37 v 37 h 37 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#800080" />
+      <path
+         id="gifts_area2"
+         class="area"
+         d="m 336,404 h -37 v 37 h 37 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#800080" />
+      <path
+         id="gifts_area3"
+         class="area"
+         d="m 341,362 v 37 h 37 v -37 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#800080" />
+      <path
+         id="gifts_area4"
+         class="area"
+         d="m 341,404 v 37 h 37 v -37 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#800080" />
+      <path
+         id="gifts_area10"
+         class="area"
+         d="m 336,362 v 37 h 5 v -37 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="gifts_area11"
+         class="area"
+         d="m 341,399 v 5 h 37 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="gifts_area12"
+         class="area"
+         d="m 336,404 v 37 h 5 v -37 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="gifts_area13"
+         class="area"
+         d="m 336,399 h -37 v 5 h 37 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="gifts_area26"
+         class="area"
+         d="m 336,399 v 5 h 5 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 299,362 v 37 h 37 v -37 z"
+         id="path72"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 299,399 v 5 h 37 v -5 z"
+         id="path73"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 299,404 v 37 h 37 v -37 z"
+         id="path74"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 336,362 v 37 h 5 v -37 z"
+         id="path75"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 336,404 v 37 h 5 v -37 z"
+         id="path76"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 336,399 v 5 h 5 v -5 z"
+         id="path77"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 341,362 v 37 h 37 v -37 z"
+         id="path78"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 378,399 v 5 h -37 v -5 z"
+         id="path79"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 378,404 v 37 h -37 v -37 z"
+         id="path80"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+    <g
+       id="g131">
+      <path
+         id="gifts_area5"
+         class="area"
+         d="m 510.5,403 v 38 h 18 v -38 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#0000ff;fill-opacity:1" />
+      <path
+         id="gifts_area6"
+         class="area"
+         d="m 505.5,403 h -11 v 38 h 11 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#0000ff;fill-opacity:1" />
+      <path
+         id="gifts_area7"
+         class="area"
+         d="m 510.5,378 v 20 h 18 v -20 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#0000ff;fill-opacity:1" />
+      <path
+         id="gifts_area8"
+         class="area"
+         d="m 505.5,378 h -11 v 20 h 11 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#0000ff;fill-opacity:1" />
+      <path
+         id="gifts_area9"
+         class="area"
+         d="m 505.5,403 v 38 h 5 v -38 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#ff0000" />
+      <path
+         id="gifts_area16"
+         class="area"
+         d="m 505.5,378 v 20 h 5 v -20 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#ff0000" />
+      <path
+         id="gifts_area18"
+         class="area"
+         d="m 510.5,398 v 5 h 18 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#ff0000" />
+      <path
+         id="gifts_area21"
+         class="area"
+         d="m 505.5,398 h -11 v 5 h 11 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#ff0000" />
+      <path
+         id="gifts_area27"
+         class="area"
+         d="m 505.5,398 v 5 h 5 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#ff0000" />
+      <path
+         d="m 494.5,378 v 20 h 11 v -20 z"
+         id="path81"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 494.5,398 v 5 h 11 v -5 z"
+         id="path82"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 494.5,403 v 38 h 11 v -38 z"
+         id="path83"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 505.5,378 v 20 h 5 v -20 z"
+         id="path84"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 505.5,403 v 38 h 5 v -38 z"
+         id="path85"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 505.5,398 v 5 h 5 v -5 z"
+         id="path86"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 510.5,378 v 20 h 18 v -20 z"
+         id="path87"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 528.5,398 v 5 h -18 v -5 z"
+         id="path88"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 528.5,403 v 38 h -18 v -38 z"
+         id="path89"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+    <path
+       d="m 455.5,417 v 8 h 12 v -8 z"
+       id="path90"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 455.5,425 v 5 h 12 v -5 z"
+       id="path91"
+       style="fill:#ff0000;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 455.5,430 v 11 h 12 v -11 z"
+       id="path92"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 467.5,417 v 8 h 5 v -8 z"
+       id="path93"
+       style="fill:#ff0000;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 467.5,430 v 11 h 5 v -11 z"
+       id="path94"
+       style="fill:#ff0000;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 467.5,425 v 5 h 5 v -5 z"
+       id="path95"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 472.5,417 v 8 h 10 v -8 z"
+       id="path96"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 482.5,425 v 5 h -10 v -5 z"
+       id="path97"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 482.5,430 v 11 h -10 v -11 z"
+       id="path98"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <g
+       id="g133">
+      <path
+         id="overlapgift_area1"
+         class="area"
+         d="m 268,431 h -80 v 5 h 80 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="overlapgift_area2"
+         class="area"
+         d="m 268,436 h -80 v 5 h 80 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#2ad4ff" />
+      <path
+         id="overlapgift_area3"
+         class="area"
+         d="m 268,426 h -80 v 5 h 80 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#2ad4ff" />
+      <path
+         id="overlapgift_area4"
+         class="area"
+         d="m 273,436 v 5 h 75 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#2ad4ff" />
+      <path
+         id="overlapgift_area5"
+         class="area"
+         d="m 273,431 v 5 h 75 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="overlapgift_area6"
+         class="area"
+         d="m 273,426 v 5 h 75 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;fill:#2ad4ff" />
+      <path
+         id="overlapgift_area7"
+         class="area"
+         d="m 268,426 v 5 h 5 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="overlapgift_area8"
+         class="area"
+         d="m 268,431 v 5 h 5 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         id="overlapgift_area9"
+         class="area"
+         d="m 268,436 v 5 h 5 v -5 z"
+         fill="#ffffff"
+         stroke="none"
+         fill-rule="evenodd"
+         style="fill:#ff0000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 188,426 v 5 h 80 v -5 z"
+         id="path99"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 188,431 v 5 h 80 v -5 z"
+         id="path100"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 188,436 v 5 h 80 v -5 z"
+         id="path101"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 268,426 v 5 h 5 v -5 z"
+         id="path102"
+         style="fill:#ff0000;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 268,436 v 5 h 5 v -5 z"
+         id="path103"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 268,431 v 5 h 5 v -5 z"
+         id="path104"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 273,426 v 5 h 75 v -5 z"
+         id="path105"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 348,431 v 5 h -75 v -5 z"
+         id="path106"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+      <path
+         d="m 348,436 v 5 h -75 v -5 z"
+         id="path107"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+  </g>
+  <g
+     id="g128"
+     sodipodi:insensitive="true">
+    <path
+       id="icebergcolumn_area1"
+       class="area"
+       d="m 125,201 v 58 h 116 v -58 h -6.3 l -4.45,20 -4.45,-20 H 219 l -2.8,23 -2.8,-23 H 205 l -6.5,44 -6.5,-44 h -9.4 l -4.45,23 -4.45,-23 h -2.6 l -2.55,13 -2.55,-13 h -19.5 l -3.6,28 -3.6,-28 H 133 l -2.7,31 -2.7,-31 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#91e1f1;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area2"
+       class="area"
+       d="m 125,259 v 42 h 116 v -42 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area3"
+       class="area"
+       d="m 111,259 v -58 h -2.6 l -3.3,27 -3.3,-27 h -8 l -3.6,23 -3.6,-23 H 82.2 L 78.85,231 75.5,201 H 70.6 L 67.85,218 65.1,201 H 61 v 58 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#91e1f1;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area4"
+       class="area"
+       d="M 111,301 V 259 H 61 v 42 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area5"
+       class="area"
+       d="m 125,201 h -14 v 58 42 h 14 v -42 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#98732e;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area6"
+       class="area"
+       d="m 205,201 h -13 l 6.5,44 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area7"
+       class="area"
+       d="m 182.6,201 h -8.9 l 4.45,23 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area8"
+       class="area"
+       d="m 146.5,201 h -7.2 l 3.6,28 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area9"
+       class="area"
+       d="m 82.2,201 h -6.7 l 3.35,30 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area10"
+       class="area"
+       d="m 108.4,201 h -6.6 l 3.3,27 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area11"
+       class="area"
+       d="m 234.7,201 h -8.9 l 4.45,20 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area12"
+       class="area"
+       d="m 133,201 h -5.4 l 2.7,31 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area13"
+       class="area"
+       d="m 93.8,201 h -7.2 l 3.6,23 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area14"
+       class="area"
+       d="m 219,201 h -5.6 l 2.8,23 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area15"
+       class="area"
+       d="m 70.6,201 h -5.5 l 2.75,17 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="icebergcolumn_area16"
+       class="area"
+       d="M 171.1,201 H 166 l 2.55,13 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 111,201 v 100 h 14 V 201 Z"
+       id="path108"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 166,201 2.55,13 2.55,-13 z"
+       id="path109"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 225.8,201 4.45,20 4.45,-20 z"
+       id="path110"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 213.4,201 2.8,23 2.8,-23 z"
+       id="path111"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 192,201 6.5,44 6.5,-44 z"
+       id="path112"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 139.3,201 3.6,28 3.6,-28 z"
+       id="path113"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 101.8,201 3.3,27 3.3,-27 z"
+       id="path114"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 86.6,201 3.6,23 3.6,-23 z"
+       id="path115"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 127.6,201 2.7,31 2.7,-31 z"
+       id="path116"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 75.5,201 3.35,30 3.35,-30 z"
+       id="path117"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 65.1,201 2.75,17 2.75,-17 z"
+       id="path118"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 173.7,201 4.45,23 4.45,-23 z"
+       id="path119"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 61,301 v -42 -58 h 180 v 58 H 125 241 v 42 z"
+       id="path120"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="M 111,259 H 61 Z"
+       id="path121"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="windowframe_area2"
+       class="area"
+       d="M 251,191 H 51 l 10,10 h 180 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="windowframe_area3"
+       class="area"
+       d="M 241,301 H 61 l -10,10 h 200 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#5d3c00;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="windowframe_area4"
+       class="area"
+       d="M 61,201 51,191 v 120 l 10,-10 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#5d3c00;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       id="windowframe_area5"
+       class="area"
+       d="m 251,191 -10,10 v 100 l 10,10 z"
+       fill="#ffffff"
+       stroke="none"
+       fill-rule="evenodd"
+       style="fill:#5d3c00;fill-opacity:1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 51,191 10,10 h 180 l 10,-10 z"
+       id="path122"
+       style="fill:#5d3c00;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="m 241,201 v 100 l 10,10 V 191"
+       id="path123"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="M 241,301 H 61 l -10,10 h 200"
+       id="path124"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="M 61,301 V 201"
+       id="path125"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <path
+       d="M 51,191 V 311"
+       id="path126"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round" />
+    <g
+       id="windowbackground"
+       fill="none"
+       stroke="#000000"
+       stroke-width="0.5"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+      <path
+         d="m 151,201 v 50 h 90 -90 -90 90 z"
+         id="path127" />
+      <path
+         d="m 151,251 v 50 z"
+         id="path128" />
+    </g>
+  </g>
+</svg>

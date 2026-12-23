@@ -1,0 +1,145 @@
+{
+    "format": "constraint-vector",
+    "version": 1,
+    "constraints": [
+        {
+            "id": 1,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "center"
+                },
+                {
+                    "geo": -1,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 2,
+            "name": "bigone",
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 100
+        },
+        {
+            "id": 3,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "center"
+                },
+                {
+                    "geo": 1,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "expression": "(bigone + smallone) / 2",
+            "id": 4,
+            "labelDistance": 130.320997924356,
+            "labelPosition": 0.2798806853557597,
+            "name": "middle",
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 75
+        },
+        {
+            "id": 5,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "center"
+                },
+                {
+                    "geo": 1,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 6,
+            "labelDistance": 136.61098967506237,
+            "labelPosition": -0.2876005471599868,
+            "name": "smallone",
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 50
+        }
+    ],
+    "exportSettings": {
+    },
+    "geometry": [
+        {
+            "center": [
+                0,
+                0
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 1,
+            "r": 100,
+            "type": "circle"
+        },
+        {
+            "center": [
+                0,
+                0
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 2,
+            "r": 75,
+            "type": "circle"
+        },
+        {
+            "center": [
+                0,
+                0
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 3,
+            "r": 50,
+            "type": "circle"
+        }
+    ],
+    "groups": [
+        {
+            "id": 1,
+            "name": "Sketch"
+        }
+    ],
+    "parameters": [
+    ],
+    "units": "mm",
+    "view": {
+        "center": [
+            31.75,
+            13.25
+        ],
+        "zoom": 4
+    }
+}

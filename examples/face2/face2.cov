@@ -1,0 +1,7794 @@
+{
+ "format": "constraint-vector",
+ "version": 1,
+ "units": "mm",
+ "parameters": [
+  {
+   "name": "iris_r",
+   "expression": "5.0"
+  },
+  {
+   "name": "pupil_r",
+   "expression": "iris_r * 0.45"
+  },
+  {
+   "name": "highlight_r",
+   "expression": "pupil_r / 2"
+  },
+  {
+   "name": "hoop_major",
+   "expression": "7.5"
+  },
+  {
+   "name": "hoop_minor",
+   "expression": "hoop_major / 3"
+  },
+  {
+   "name": "nostril_minor",
+   "expression": "1.1"
+  },
+  {
+   "name": "blush_minor",
+   "expression": "5.5"
+  },
+  {
+   "name": "crease_minor",
+   "expression": "9"
+  },
+  {
+   "name": "freckle_r",
+   "expression": "0.7"
+  },
+  {
+   "name": "pendant_r",
+   "expression": "4.6"
+  }
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "name": "hair_back"
+  },
+  {
+   "id": 2,
+   "name": "neck"
+  },
+  {
+   "id": 3,
+   "name": "top"
+  },
+  {
+   "id": 4,
+   "name": "necklace"
+  },
+  {
+   "id": 5,
+   "name": "pendant"
+  },
+  {
+   "id": 6,
+   "name": "initial"
+  },
+  {
+   "id": 7,
+   "name": "ears"
+  },
+  {
+   "id": 8,
+   "name": "skin"
+  },
+  {
+   "id": 9,
+   "name": "blush"
+  },
+  {
+   "id": 10,
+   "name": "freckles"
+  },
+  {
+   "id": 11,
+   "name": "hair_front"
+  },
+  {
+   "id": 12,
+   "name": "hair_strands"
+  },
+  {
+   "id": 13,
+   "name": "earrings"
+  },
+  {
+   "id": 14,
+   "name": "eyebrows"
+  },
+  {
+   "id": 15,
+   "name": "eye_whites"
+  },
+  {
+   "id": 16,
+   "name": "irises"
+  },
+  {
+   "id": 17,
+   "name": "pupils"
+  },
+  {
+   "id": 18,
+   "name": "highlights"
+  },
+  {
+   "id": 19,
+   "name": "eyelids"
+  },
+  {
+   "id": 20,
+   "name": "lower_lids"
+  },
+  {
+   "id": 21,
+   "name": "creases"
+  },
+  {
+   "id": 22,
+   "name": "nose"
+  },
+  {
+   "id": 23,
+   "name": "nostrils"
+  },
+  {
+   "id": 24,
+   "name": "lip_upper"
+  },
+  {
+   "id": 25,
+   "name": "lip_lower"
+  },
+  {
+   "id": 26,
+   "name": "mouth"
+  },
+  {
+   "id": 27,
+   "name": "folds"
+  }
+ ],
+ "activeGroup": 1,
+ "geometry": [
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     0,
+     138
+    ],
+    [
+     -54,
+     134
+    ],
+    [
+     -84,
+     102
+    ],
+    [
+     -92,
+     44
+    ],
+    [
+     -90,
+     -26
+    ],
+    [
+     -86,
+     -92
+    ],
+    [
+     -44,
+     -98
+    ],
+    [
+     0,
+     -92
+    ],
+    [
+     44,
+     -98
+    ],
+    [
+     86,
+     -92
+    ],
+    [
+     90,
+     -26
+    ],
+    [
+     92,
+     44
+    ],
+    [
+     84,
+     102
+    ],
+    [
+     54,
+     134
+    ]
+   ],
+   "id": 1,
+   "group": 1,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -93.44965334887222,
+    -62.54910311395991
+   ],
+   "r": 69.59048090468676,
+   "startAngle": -0.022012986481731733,
+   "endAngle": 0.18131977440149025,
+   "id": 2,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -78.41565401392326,
+    -62.88009980367601
+   ],
+   "r": 54.55283830979015,
+   "startAngle": -0.2808377246212024,
+   "endAngle": -0.022012986481731778,
+   "id": 3,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -56.620355886979766,
+    -69.16720503260198
+   ],
+   "r": 31.86886351254761,
+   "startAngle": -0.7180219627697518,
+   "endAngle": -0.28083772462120304,
+   "id": 4,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    0.08179525172333513,
+    -118.70074802155119
+   ],
+   "r": 43.42194485603354,
+   "startAngle": 2.4235706908200414,
+   "endAngle": 2.746801533890036,
+   "id": 5,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    39.70793602441661,
+    -135.2116400101736
+   ],
+   "r": 86.35026402645133,
+   "startAngle": 2.746801533890032,
+   "endAngle": 2.8906743522525584,
+   "id": 6,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    27.7456954664422,
+    -132.14547462220355
+   ],
+   "r": 74.0013138948315,
+   "startAngle": 2.8906743522525584,
+   "endAngle": 3.0584514217013514,
+   "id": 7,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    -46,
+    -126
+   ],
+   "p2": [
+    46,
+    -126
+   ],
+   "id": 8,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -27.745695466441788,
+    -132.1454746222035
+   ],
+   "r": 74.00131389483109,
+   "startAngle": 0.08314123188844139,
+   "endAngle": 0.25091830133723536,
+   "id": 9,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -39.707936024417464,
+    -135.21164001017388
+   ],
+   "r": 86.35026402645222,
+   "startAngle": 0.2509183013372355,
+   "endAngle": 0.39479111969976083,
+   "id": 10,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -0.08179525172430147,
+    -118.70074802155179
+   ],
+   "r": 43.421944856034656,
+   "startAngle": 0.39479111969976144,
+   "endAngle": 0.7180219627697475,
+   "id": 11,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    56.620355886980306,
+    -69.1672050326017
+   ],
+   "r": 31.8688635125482,
+   "startAngle": -2.8607549289685865,
+   "endAngle": -2.423570690820046,
+   "id": 12,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    78.41565401392302,
+    -62.880099803676046
+   ],
+   "r": 54.55283830978992,
+   "startAngle": -3.119579667108062,
+   "endAngle": -2.86075492896859,
+   "id": 13,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    93.44965334887257,
+    -62.54910311395994
+   ],
+   "r": 69.59048090468713,
+   "startAngle": 2.9602728791883033,
+   "endAngle": 3.1636056400715242,
+   "id": 14,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    25,
+    -50
+   ],
+   "p2": [
+    -25,
+    -50
+   ],
+   "id": 15,
+   "group": 2,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -27.53107572296537,
+    -163.129532779852
+   ],
+   "r": 94.7184299589221,
+   "startAngle": 2.9694101980001615,
+   "endAngle": 3.214192107320288,
+   "id": 16,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -71.44832278045685,
+    -155.4921288869405
+   ],
+   "r": 50.14204016194319,
+   "startAngle": 2.51279636717436,
+   "endAngle": 2.9694101980001615,
+   "id": 17,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -77.84054688917934,
+    -150.84323862605137
+   ],
+   "r": 42.23807218921439,
+   "startAngle": 1.9897589106009006,
+   "endAngle": 2.5127963671743605,
+   "id": 18,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    7.8651083897408824,
+    -343.29800913924396
+   ],
+   "r": 252.913884849507,
+   "startAngle": 1.9004207342156376,
+   "endAngle": 1.9897589106009006,
+   "id": 19,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -45.55304543097654,
+    -187.15263643253013
+   ],
+   "r": 87.88395854723784,
+   "startAngle": 1.6810071480222375,
+   "endAngle": 1.9004207342156394,
+   "id": 20,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -46.42758456935232,
+    -179.24964272707894
+   ],
+   "r": 79.93272416426608,
+   "startAngle": 1.4399689307208419,
+   "endAngle": 1.6810071480222375,
+   "id": 21,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    16.40083934488984,
+    -41.04905573699894
+   ],
+   "r": 78.87370787244893,
+   "startAngle": -2.2974386674766225,
+   "endAngle": -2.04033657123103,
+   "id": 22,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -8.171241461241152e-14,
+    -73.3731366821894
+   ],
+   "r": 42.62686331781061,
+   "startAngle": -2.04033657123103,
+   "endAngle": -1.5707963267948948,
+   "id": 23,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    0.0,
+    -73.37313668218904
+   ],
+   "r": 42.62686331781096,
+   "startAngle": -1.5707963267948966,
+   "endAngle": -1.1012560823587652,
+   "id": 24,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -16.400839344889185,
+    -41.04905573699989
+   ],
+   "r": 78.8737078724478,
+   "startAngle": -1.1012560823587652,
+   "endAngle": -0.8441539861131692,
+   "id": 25,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    46.427584569352305,
+    -179.2496427270775
+   ],
+   "r": 79.93272416426467,
+   "startAngle": 1.4605855055675536,
+   "endAngle": 1.7016237228689537,
+   "id": 26,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    45.55304543097618,
+    -187.15263643253175
+   ],
+   "r": 87.8839585472395,
+   "startAngle": 1.241171919374156,
+   "endAngle": 1.4605855055675536,
+   "id": 27,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    -7.865108389744535,
+    -343.2980091392533
+   ],
+   "r": 252.91388484951702,
+   "startAngle": 1.1518337429888943,
+   "endAngle": 1.241171919374154,
+   "id": 28,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    77.8405468891795,
+    -150.84323862605117
+   ],
+   "r": 42.238072189214144,
+   "startAngle": 0.6287962864154312,
+   "endAngle": 1.1518337429888943,
+   "id": 29,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    71.44832278045678,
+    -155.49212888694052
+   ],
+   "r": 50.142040161943264,
+   "startAngle": 0.17218245558963197,
+   "endAngle": 0.6287962864154328,
+   "id": 30,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "arc",
+   "center": [
+    27.53107572296551,
+    -163.129532779852
+   ],
+   "r": 94.71842995892196,
+   "startAngle": -0.07259945373049488,
+   "endAngle": 0.1721824555896319,
+   "id": 31,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    122,
+    -170
+   ],
+   "p2": [
+    -122,
+    -170
+   ],
+   "id": 32,
+   "group": 3,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -27,
+     -82
+    ],
+    [
+     -25,
+     -106
+    ],
+    [
+     -10,
+     -124
+    ],
+    [
+     0,
+     -127
+    ],
+    [
+     10,
+     -124
+    ],
+    [
+     25,
+     -106
+    ],
+    [
+     27,
+     -82
+    ]
+   ],
+   "id": 33,
+   "group": 4,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    0,
+    -126.5
+   ],
+   "r": 4.6,
+   "id": 34,
+   "group": 5,
+   "construction": false
+  },
+  {
+   "type": "text",
+   "p": [
+    -1.65,
+    -128.3
+   ],
+   "text": "A",
+   "height": 3.8,
+   "angle": 0.0,
+   "font": "DejaVu Serif",
+   "bold": true,
+   "id": 35,
+   "group": 6,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     -50,
+     46
+    ],
+    [
+     -63,
+     50
+    ],
+    [
+     -70,
+     37
+    ],
+    [
+     -68,
+     18
+    ],
+    [
+     -61,
+     5
+    ],
+    [
+     -53,
+     12
+    ]
+   ],
+   "id": 36,
+   "group": 7,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     50,
+     46
+    ],
+    [
+     63,
+     50
+    ],
+    [
+     70,
+     37
+    ],
+    [
+     68,
+     18
+    ],
+    [
+     61,
+     5
+    ],
+    [
+     53,
+     12
+    ]
+   ],
+   "id": 37,
+   "group": 7,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     0,
+     106
+    ],
+    [
+     -38,
+     102
+    ],
+    [
+     -56,
+     74
+    ],
+    [
+     -57,
+     30
+    ],
+    [
+     -52,
+     -8
+    ],
+    [
+     -37,
+     -42
+    ],
+    [
+     -16,
+     -63
+    ],
+    [
+     0,
+     -66
+    ],
+    [
+     16,
+     -63
+    ],
+    [
+     37,
+     -42
+    ],
+    [
+     52,
+     -8
+    ],
+    [
+     57,
+     30
+    ],
+    [
+     56,
+     74
+    ],
+    [
+     38,
+     102
+    ]
+   ],
+   "id": 38,
+   "group": 8,
+   "construction": false
+  },
+  {
+   "type": "ellipse",
+   "center": [
+    -34,
+    8
+   ],
+   "majorRadius": 9,
+   "minorRadius": 5.5,
+   "angle": 0.15,
+   "id": 39,
+   "group": 9,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    -25.101060298575618,
+    9.344943192262393
+   ],
+   "p2": [
+    -42.89893970142438,
+    6.655056807737607
+   ],
+   "id": 40,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    -34.821909728604794,
+    13.438240928648232
+   ],
+   "p2": [
+    -33.178090271395206,
+    2.5617590713517675
+   ],
+   "id": 41,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -26.956090331956105,
+    9.064582823662747
+   ],
+   "id": 42,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -41.043909668043895,
+    6.935417176337253
+   ],
+   "id": 43,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "ellipse",
+   "center": [
+    34,
+    8
+   ],
+   "majorRadius": 9,
+   "minorRadius": 5.5,
+   "angle": 2.991592653589793,
+   "id": 44,
+   "group": 9,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    25.101060298575618,
+    9.344943192262393
+   ],
+   "p2": [
+    42.89893970142438,
+    6.655056807737607
+   ],
+   "id": 45,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    33.178090271395206,
+    2.5617590713517675
+   ],
+   "p2": [
+    34.821909728604794,
+    13.438240928648232
+   ],
+   "id": 46,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    26.956090331956105,
+    9.064582823662747
+   ],
+   "id": 47,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    41.043909668043895,
+    6.935417176337253
+   ],
+   "id": 48,
+   "group": 9,
+   "construction": true
+  },
+  {
+   "type": "circle",
+   "center": [
+    -27,
+    15
+   ],
+   "r": 0.7,
+   "id": 49,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -22,
+    12
+   ],
+   "r": 0.7,
+   "id": 50,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -29,
+    9.5
+   ],
+   "r": 0.7,
+   "id": 51,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -17,
+    16
+   ],
+   "r": 0.7,
+   "id": 52,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -8,
+    19
+   ],
+   "r": 0.7,
+   "id": 53,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    8,
+    19
+   ],
+   "r": 0.7,
+   "id": 54,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    17,
+    16
+   ],
+   "r": 0.7,
+   "id": 55,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    29,
+    9.5
+   ],
+   "r": 0.7,
+   "id": 56,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    22,
+    12
+   ],
+   "r": 0.7,
+   "id": 57,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    27,
+    15
+   ],
+   "r": 0.7,
+   "id": 58,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -3,
+    16
+   ],
+   "r": 0.7,
+   "id": 59,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    3,
+    16.5
+   ],
+   "r": 0.7,
+   "id": 60,
+   "group": 10,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     22,
+     118
+    ],
+    [
+     -20,
+     120
+    ],
+    [
+     -54,
+     104
+    ],
+    [
+     -62,
+     74
+    ],
+    [
+     -56,
+     56
+    ],
+    [
+     -42,
+     72
+    ],
+    [
+     -22,
+     82
+    ],
+    [
+     6,
+     88
+    ],
+    [
+     34,
+     86
+    ],
+    [
+     54,
+     72
+    ],
+    [
+     56,
+     92
+    ],
+    [
+     44,
+     112
+    ]
+   ],
+   "id": 61,
+   "group": 11,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     -56,
+     80
+    ],
+    [
+     -66,
+     52
+    ],
+    [
+     -64,
+     14
+    ],
+    [
+     -58,
+     -26
+    ],
+    [
+     -64,
+     -66
+    ],
+    [
+     -58,
+     -104
+    ],
+    [
+     -70,
+     -138
+    ],
+    [
+     -84,
+     -150
+    ],
+    [
+     -98,
+     -126
+    ],
+    [
+     -92,
+     -86
+    ],
+    [
+     -96,
+     -40
+    ],
+    [
+     -92,
+     6
+    ],
+    [
+     -86,
+     52
+    ],
+    [
+     -74,
+     84
+    ]
+   ],
+   "id": 62,
+   "group": 11,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     56,
+     78
+    ],
+    [
+     65,
+     48
+    ],
+    [
+     62,
+     8
+    ],
+    [
+     58,
+     -30
+    ],
+    [
+     66,
+     -72
+    ],
+    [
+     62,
+     -110
+    ],
+    [
+     76,
+     -146
+    ],
+    [
+     92,
+     -144
+    ],
+    [
+     100,
+     -110
+    ],
+    [
+     92,
+     -70
+    ],
+    [
+     96,
+     -28
+    ],
+    [
+     92,
+     18
+    ],
+    [
+     86,
+     58
+    ],
+    [
+     72,
+     86
+    ]
+   ],
+   "id": 63,
+   "group": 11,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -40,
+     112
+    ],
+    [
+     -30,
+     100
+    ],
+    [
+     -12,
+     94
+    ],
+    [
+     10,
+     96
+    ]
+   ],
+   "id": 64,
+   "group": 12,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -50,
+     96
+    ],
+    [
+     -54,
+     84
+    ],
+    [
+     -48,
+     76
+    ]
+   ],
+   "id": 65,
+   "group": 12,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     30,
+     108
+    ],
+    [
+     46,
+     100
+    ],
+    [
+     50,
+     86
+    ]
+   ],
+   "id": 66,
+   "group": 12,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -74,
+     40
+    ],
+    [
+     -80,
+     0
+    ],
+    [
+     -74,
+     -40
+    ],
+    [
+     -80,
+     -80
+    ],
+    [
+     -76,
+     -116
+    ]
+   ],
+   "id": 67,
+   "group": 12,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -86,
+     20
+    ],
+    [
+     -84,
+     -30
+    ],
+    [
+     -88,
+     -70
+    ]
+   ],
+   "id": 68,
+   "group": 12,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     76,
+     36
+    ],
+    [
+     80,
+     -4
+    ],
+    [
+     74,
+     -44
+    ],
+    [
+     82,
+     -88
+    ],
+    [
+     80,
+     -124
+    ]
+   ],
+   "id": 69,
+   "group": 12,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     88,
+     0
+    ],
+    [
+     84,
+     -50
+    ],
+    [
+     90,
+     -96
+    ]
+   ],
+   "id": 70,
+   "group": 12,
+   "construction": false
+  },
+  {
+   "type": "ellipse",
+   "center": [
+    -60,
+    -4
+   ],
+   "majorRadius": 7.5,
+   "minorRadius": 2.5,
+   "angle": 1.38,
+   "id": 71,
+   "group": 13,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    -58.57769376526624,
+    3.363901477792697
+   ],
+   "p2": [
+    -61.42230623473376,
+    -11.363901477792698
+   ],
+   "id": 72,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    -62.4546338259309,
+    -3.525897921755414
+   ],
+   "p2": [
+    -57.5453661740691,
+    -4.474102078244586
+   ],
+   "id": 73,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -58.65903682199447,
+    2.9427528945824735
+   ],
+   "id": 74,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -61.34096317800553,
+    -10.942752894582473
+   ],
+   "id": 75,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "ellipse",
+   "center": [
+    60,
+    -4
+   ],
+   "majorRadius": 7.5,
+   "minorRadius": 2.5,
+   "angle": 1.7615926535897932,
+   "id": 76,
+   "group": 13,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    58.57769376526624,
+    3.363901477792698
+   ],
+   "p2": [
+    61.42230623473376,
+    -11.363901477792698
+   ],
+   "id": 77,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    57.5453661740691,
+    -4.474102078244586
+   ],
+   "p2": [
+    62.4546338259309,
+    -3.5258979217554143
+   ],
+   "id": 78,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    58.65903682199447,
+    2.9427528945824744
+   ],
+   "id": 79,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    61.34096317800553,
+    -10.942752894582474
+   ],
+   "id": 80,
+   "group": 13,
+   "construction": true
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     -39,
+     48.5
+    ],
+    [
+     -28,
+     55.5
+    ],
+    [
+     -14,
+     56.5
+    ],
+    [
+     -7.5,
+     53
+    ],
+    [
+     -15,
+     51
+    ],
+    [
+     -29,
+     49.6
+    ]
+   ],
+   "id": 81,
+   "group": 14,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     39,
+     48.5
+    ],
+    [
+     28,
+     55.5
+    ],
+    [
+     14,
+     56.5
+    ],
+    [
+     7.5,
+     53
+    ],
+    [
+     15,
+     51
+    ],
+    [
+     29,
+     49.6
+    ]
+   ],
+   "id": 82,
+   "group": 14,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     -37,
+     36
+    ],
+    [
+     -31,
+     43.5
+    ],
+    [
+     -20,
+     45.5
+    ],
+    [
+     -10,
+     42.5
+    ],
+    [
+     -6.5,
+     37
+    ],
+    [
+     -12,
+     32
+    ],
+    [
+     -22,
+     30.5
+    ],
+    [
+     -31,
+     32
+    ]
+   ],
+   "id": 83,
+   "group": 15,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     37,
+     36
+    ],
+    [
+     31,
+     43.5
+    ],
+    [
+     20,
+     45.5
+    ],
+    [
+     10,
+     42.5
+    ],
+    [
+     6.5,
+     37
+    ],
+    [
+     12,
+     32
+    ],
+    [
+     22,
+     30.5
+    ],
+    [
+     31,
+     32
+    ]
+   ],
+   "id": 84,
+   "group": 15,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -21,
+    37.5
+   ],
+   "r": 5.0,
+   "id": 85,
+   "group": 16,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    21,
+    37.5
+   ],
+   "r": 5.0,
+   "id": 86,
+   "group": 16,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -21,
+    37.5
+   ],
+   "r": 2.25,
+   "id": 87,
+   "group": 17,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    21,
+    37.5
+   ],
+   "r": 2.25,
+   "id": 88,
+   "group": 17,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    -22.8,
+    39.4
+   ],
+   "r": 1.125,
+   "id": 89,
+   "group": 18,
+   "construction": false
+  },
+  {
+   "type": "circle",
+   "center": [
+    19.2,
+    39.4
+   ],
+   "r": 1.125,
+   "id": 90,
+   "group": 18,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -38,
+     35.5
+    ],
+    [
+     -32,
+     44.5
+    ],
+    [
+     -20,
+     47
+    ],
+    [
+     -9.5,
+     43.5
+    ],
+    [
+     -5.5,
+     37.5
+    ]
+   ],
+   "id": 91,
+   "group": 19,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     38,
+     35.5
+    ],
+    [
+     32,
+     44.5
+    ],
+    [
+     20,
+     47
+    ],
+    [
+     9.5,
+     43.5
+    ],
+    [
+     5.5,
+     37.5
+    ]
+   ],
+   "id": 92,
+   "group": 19,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -38,
+     35.5
+    ],
+    [
+     -41.5,
+     37.5
+    ],
+    [
+     -43,
+     40.5
+    ]
+   ],
+   "id": 93,
+   "group": 19,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     38,
+     35.5
+    ],
+    [
+     41.5,
+     37.5
+    ],
+    [
+     43,
+     40.5
+    ]
+   ],
+   "id": 94,
+   "group": 19,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -33,
+     31
+    ],
+    [
+     -22,
+     28.6
+    ],
+    [
+     -11,
+     31
+    ]
+   ],
+   "id": 95,
+   "group": 20,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     33,
+     31
+    ],
+    [
+     22,
+     28.6
+    ],
+    [
+     11,
+     31
+    ]
+   ],
+   "id": 96,
+   "group": 20,
+   "construction": false
+  },
+  {
+   "type": "arcOfEllipse",
+   "center": [
+    -21,
+    39
+   ],
+   "majorRadius": 17,
+   "minorRadius": 9,
+   "angle": 0.0,
+   "startAngle": 0.45,
+   "endAngle": 2.7,
+   "id": 97,
+   "group": 21,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    -4.0,
+    39.0
+   ],
+   "p2": [
+    -38.0,
+    39.0
+   ],
+   "id": 98,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    -21.0,
+    48.0
+   ],
+   "p2": [
+    -21.0,
+    30.0
+   ],
+   "id": 99,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -6.5777948981440435,
+    39.0
+   ],
+   "id": 100,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -35.42220510185596,
+    39.0
+   ],
+   "id": 101,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "arcOfEllipse",
+   "center": [
+    21,
+    39
+   ],
+   "majorRadius": 17,
+   "minorRadius": 9,
+   "angle": 3.141592653589793,
+   "startAngle": 0.44159265358979294,
+   "endAngle": 2.691592653589793,
+   "id": 102,
+   "group": 21,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    4.0,
+    39.0
+   ],
+   "p2": [
+    38.0,
+    39.0
+   ],
+   "id": 103,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    21.0,
+    30.0
+   ],
+   "p2": [
+    21.0,
+    48.0
+   ],
+   "id": 104,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    6.5777948981440435,
+    39.0
+   ],
+   "id": 105,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    35.42220510185596,
+    39.0
+   ],
+   "id": 106,
+   "group": 21,
+   "construction": true
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -6.5,
+     28
+    ],
+    [
+     -7,
+     17
+    ],
+    [
+     -9,
+     8
+    ]
+   ],
+   "id": 107,
+   "group": 22,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -10,
+     3
+    ],
+    [
+     -12.5,
+     -4.5
+    ],
+    [
+     -6,
+     -8.5
+    ],
+    [
+     0,
+     -6.5
+    ],
+    [
+     6,
+     -8.5
+    ],
+    [
+     12.5,
+     -4.5
+    ],
+    [
+     10,
+     3
+    ]
+   ],
+   "id": 108,
+   "group": 22,
+   "construction": false
+  },
+  {
+   "type": "ellipse",
+   "center": [
+    -4.6,
+    -5.2
+   ],
+   "majorRadius": 2.1,
+   "minorRadius": 1.1,
+   "angle": 0.4,
+   "id": 109,
+   "group": 23,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    -2.6657719125939408,
+    -4.382221481151834
+   ],
+   "p2": [
+    -6.534228087406058,
+    -6.017778518848166
+   ],
+   "id": 110,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    -5.028360176539516,
+    -4.186832906596827
+   ],
+   "p2": [
+    -4.171639823460484,
+    -6.2131670934031735
+   ],
+   "id": 111,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -2.952356004788818,
+    -4.503387291930061
+   ],
+   "id": 112,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    -6.247643995211181,
+    -5.89661270806994
+   ],
+   "id": 113,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "ellipse",
+   "center": [
+    4.6,
+    -5.2
+   ],
+   "majorRadius": 2.1,
+   "minorRadius": 1.1,
+   "angle": 2.741592653589793,
+   "id": 114,
+   "group": 23,
+   "construction": false
+  },
+  {
+   "type": "line",
+   "p1": [
+    2.6657719125939408,
+    -4.382221481151834
+   ],
+   "p2": [
+    6.534228087406058,
+    -6.017778518848166
+   ],
+   "id": 115,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "line",
+   "p1": [
+    4.171639823460484,
+    -6.2131670934031735
+   ],
+   "p2": [
+    5.028360176539516,
+    -4.186832906596827
+   ],
+   "id": 116,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    2.952356004788818,
+    -4.503387291930061
+   ],
+   "id": 117,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "point",
+   "p": [
+    6.247643995211181,
+    -5.89661270806994
+   ],
+   "id": 118,
+   "group": 23,
+   "construction": true
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     0,
+     -23.5
+    ],
+    [
+     -5,
+     -20.4
+    ],
+    [
+     -12,
+     -23
+    ],
+    [
+     -20,
+     -27.6
+    ],
+    [
+     -11,
+     -28.6
+    ],
+    [
+     0,
+     -28.9
+    ],
+    [
+     11,
+     -28.6
+    ],
+    [
+     20,
+     -27.6
+    ],
+    [
+     12,
+     -23
+    ],
+    [
+     5,
+     -20.4
+    ]
+   ],
+   "id": 119,
+   "group": 24,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": true,
+   "poles": [
+    [
+     0,
+     -28.9
+    ],
+    [
+     -11,
+     -29
+    ],
+    [
+     -20,
+     -27.6
+    ],
+    [
+     -12,
+     -35.5
+    ],
+    [
+     0,
+     -37.5
+    ],
+    [
+     12,
+     -35.5
+    ],
+    [
+     20,
+     -27.6
+    ],
+    [
+     11,
+     -29
+    ]
+   ],
+   "id": 120,
+   "group": 25,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -20.5,
+     -27.6
+    ],
+    [
+     -10,
+     -29.2
+    ],
+    [
+     0,
+     -28.6
+    ],
+    [
+     10,
+     -29.2
+    ],
+    [
+     20.5,
+     -27.6
+    ]
+   ],
+   "id": 121,
+   "group": 26,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -14,
+     -40
+    ],
+    [
+     -6,
+     -43.5
+    ],
+    [
+     0,
+     -42.5
+    ]
+   ],
+   "id": 122,
+   "group": 27,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -13,
+     -53
+    ],
+    [
+     -6,
+     -56.5
+    ],
+    [
+     0,
+     -57
+    ],
+    [
+     6,
+     -56.5
+    ],
+    [
+     13,
+     -53
+    ]
+   ],
+   "id": 123,
+   "group": 27,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     -22,
+     -80
+    ],
+    [
+     -16,
+     -92
+    ],
+    [
+     -10,
+     -97
+    ]
+   ],
+   "id": 124,
+   "group": 27,
+   "construction": false
+  },
+  {
+   "type": "bspline",
+   "degree": 3,
+   "periodic": false,
+   "poles": [
+    [
+     22,
+     -80
+    ],
+    [
+     16,
+     -92
+    ],
+    [
+     10,
+     -97
+    ]
+   ],
+   "id": 125,
+   "group": 27,
+   "construction": false
+  }
+ ],
+ "constraints": [
+  {
+   "id": 1,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole0"
+    }
+   ],
+   "value": 0,
+   "value2": 138,
+   "hidden": true
+  },
+  {
+   "id": 2,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole1"
+    }
+   ],
+   "value": -54,
+   "value2": 134,
+   "hidden": true
+  },
+  {
+   "id": 3,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole2"
+    }
+   ],
+   "value": -84,
+   "value2": 102,
+   "hidden": true
+  },
+  {
+   "id": 4,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole3"
+    }
+   ],
+   "value": -92,
+   "value2": 44,
+   "hidden": true
+  },
+  {
+   "id": 5,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole4"
+    }
+   ],
+   "value": -90,
+   "value2": -26,
+   "hidden": true
+  },
+  {
+   "id": 6,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole5"
+    }
+   ],
+   "value": -86,
+   "value2": -92,
+   "hidden": true
+  },
+  {
+   "id": 7,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole6"
+    }
+   ],
+   "value": -44,
+   "value2": -98,
+   "hidden": true
+  },
+  {
+   "id": 8,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole7"
+    }
+   ],
+   "value": 0,
+   "value2": -92,
+   "hidden": true
+  },
+  {
+   "id": 9,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole8"
+    }
+   ],
+   "value": 44,
+   "value2": -98,
+   "hidden": true
+  },
+  {
+   "id": 10,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole9"
+    }
+   ],
+   "value": 86,
+   "value2": -92,
+   "hidden": true
+  },
+  {
+   "id": 11,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole10"
+    }
+   ],
+   "value": 90,
+   "value2": -26,
+   "hidden": true
+  },
+  {
+   "id": 12,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole11"
+    }
+   ],
+   "value": 92,
+   "value2": 44,
+   "hidden": true
+  },
+  {
+   "id": 13,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole12"
+    }
+   ],
+   "value": 84,
+   "value2": 102,
+   "hidden": true
+  },
+  {
+   "id": 14,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 1,
+     "pos": "pole13"
+    }
+   ],
+   "value": 54,
+   "value2": 134,
+   "hidden": true
+  },
+  {
+   "id": 15,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 2,
+     "pos": "end"
+    }
+   ],
+   "value": -25,
+   "value2": -50,
+   "hidden": true
+  },
+  {
+   "id": 16,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 2,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 69.59048090468676
+  },
+  {
+   "id": 17,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 2,
+     "pos": "start"
+    }
+   ],
+   "value": -23.876032547770027,
+   "value2": -64.08087371362959,
+   "hidden": true
+  },
+  {
+   "id": 18,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 2,
+     "pos": "start"
+    },
+    {
+     "geo": 3,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 3,
+     "pos": "start"
+    }
+   ],
+   "value": -26,
+   "value2": -78,
+   "hidden": true
+  },
+  {
+   "id": 20,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 3,
+     "pos": "start"
+    },
+    {
+     "geo": 4,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 4,
+     "pos": "start"
+    }
+   ],
+   "value": -32.61964245777916,
+   "value2": -90.13361188906592,
+   "hidden": true
+  },
+  {
+   "id": 22,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 4,
+     "pos": "start"
+    },
+    {
+     "geo": 5,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 5,
+     "pos": "end"
+    }
+   ],
+   "value": -40,
+   "value2": -102,
+   "hidden": true
+  },
+  {
+   "id": 24,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 5,
+     "pos": "end"
+    },
+    {
+     "geo": 6,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 6,
+     "pos": "end"
+    }
+   ],
+   "value": -43.938254098591216,
+   "value2": -113.77142136988257,
+   "hidden": true
+  },
+  {
+   "id": 26,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 6,
+     "pos": "end"
+    },
+    {
+     "geo": 7,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 7,
+     "pos": "end"
+    }
+   ],
+   "value": -46,
+   "value2": -126,
+   "hidden": true
+  },
+  {
+   "id": 28,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 7,
+     "pos": "end"
+    },
+    {
+     "geo": 8,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 8,
+     "pos": "end"
+    }
+   ],
+   "value": 46,
+   "value2": -126,
+   "hidden": true
+  },
+  {
+   "id": 30,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 8,
+     "pos": "end"
+    },
+    {
+     "geo": 9,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 9,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 74.00131389483109
+  },
+  {
+   "id": 32,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 9,
+     "pos": "end"
+    }
+   ],
+   "value": 43.938254098591216,
+   "value2": -113.77142136988257,
+   "hidden": true
+  },
+  {
+   "id": 33,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 9,
+     "pos": "end"
+    },
+    {
+     "geo": 10,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 10,
+     "pos": "end"
+    }
+   ],
+   "value": 40,
+   "value2": -102,
+   "hidden": true
+  },
+  {
+   "id": 35,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 10,
+     "pos": "end"
+    },
+    {
+     "geo": 11,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 11,
+     "pos": "end"
+    }
+   ],
+   "value": 32.61964245777916,
+   "value2": -90.13361188906592,
+   "hidden": true
+  },
+  {
+   "id": 37,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 11,
+     "pos": "end"
+    },
+    {
+     "geo": 12,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 12,
+     "pos": "start"
+    }
+   ],
+   "value": 26,
+   "value2": -78,
+   "hidden": true
+  },
+  {
+   "id": 39,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 12,
+     "pos": "start"
+    },
+    {
+     "geo": 13,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 13,
+     "pos": "start"
+    }
+   ],
+   "value": 23.876032547770027,
+   "value2": -64.08087371362959,
+   "hidden": true
+  },
+  {
+   "id": 41,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 13,
+     "pos": "start"
+    },
+    {
+     "geo": 14,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 14,
+     "pos": "start"
+    }
+   ],
+   "value": 25,
+   "value2": -50,
+   "hidden": true
+  },
+  {
+   "id": 43,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 14,
+     "pos": "start"
+    },
+    {
+     "geo": 15,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 15,
+     "pos": "end"
+    },
+    {
+     "geo": 2,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 16,
+     "pos": "end"
+    }
+   ],
+   "value": -122,
+   "value2": -170,
+   "hidden": true
+  },
+  {
+   "id": 46,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 16,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 94.7184299589221
+  },
+  {
+   "id": 47,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 16,
+     "pos": "start"
+    }
+   ],
+   "value": -120.84892197182438,
+   "value2": -146.90114575718275,
+   "hidden": true
+  },
+  {
+   "id": 48,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 16,
+     "pos": "start"
+    },
+    {
+     "geo": 17,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 17,
+     "pos": "start"
+    }
+   ],
+   "value": -112,
+   "value2": -126,
+   "hidden": true
+  },
+  {
+   "id": 50,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 17,
+     "pos": "start"
+    },
+    {
+     "geo": 18,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 18,
+     "pos": "start"
+    }
+   ],
+   "value": -95.02354292931872,
+   "value2": -112.25827537161973,
+   "hidden": true
+  },
+  {
+   "id": 52,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 18,
+     "pos": "start"
+    },
+    {
+     "geo": 19,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 19,
+     "pos": "start"
+    }
+   ],
+   "value": -74,
+   "value2": -104,
+   "hidden": true
+  },
+  {
+   "id": 54,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 19,
+     "pos": "start"
+    },
+    {
+     "geo": 20,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 20,
+     "pos": "start"
+    }
+   ],
+   "value": -55.21921268037262,
+   "value2": -99.80187581397956,
+   "hidden": true
+  },
+  {
+   "id": 56,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 20,
+     "pos": "start"
+    },
+    {
+     "geo": 21,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 21,
+     "pos": "start"
+    }
+   ],
+   "value": -36,
+   "value2": -100,
+   "hidden": true
+  },
+  {
+   "id": 58,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 21,
+     "pos": "start"
+    },
+    {
+     "geo": 22,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 22,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 78.87370787244893
+  },
+  {
+   "id": 60,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 22,
+     "pos": "end"
+    }
+   ],
+   "value": -19.28764684600756,
+   "value2": -111.38676786179397,
+   "hidden": true
+  },
+  {
+   "id": 61,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 22,
+     "pos": "end"
+    },
+    {
+     "geo": 23,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 23,
+     "pos": "end"
+    }
+   ],
+   "value": 0,
+   "value2": -116,
+   "hidden": true
+  },
+  {
+   "id": 63,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 23,
+     "pos": "end"
+    },
+    {
+     "geo": 24,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 24,
+     "pos": "end"
+    }
+   ],
+   "value": 19.28764684600756,
+   "value2": -111.38676786179397,
+   "hidden": true
+  },
+  {
+   "id": 65,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 24,
+     "pos": "end"
+    },
+    {
+     "geo": 25,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 25,
+     "pos": "end"
+    }
+   ],
+   "value": 36,
+   "value2": -100,
+   "hidden": true
+  },
+  {
+   "id": 67,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 25,
+     "pos": "end"
+    },
+    {
+     "geo": 26,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 26,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 79.93272416426467
+  },
+  {
+   "id": 69,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 26,
+     "pos": "start"
+    }
+   ],
+   "value": 55.21921268037262,
+   "value2": -99.80187581397956,
+   "hidden": true
+  },
+  {
+   "id": 70,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 26,
+     "pos": "start"
+    },
+    {
+     "geo": 27,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 27,
+     "pos": "start"
+    }
+   ],
+   "value": 74,
+   "value2": -104,
+   "hidden": true
+  },
+  {
+   "id": 72,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 27,
+     "pos": "start"
+    },
+    {
+     "geo": 28,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 28,
+     "pos": "start"
+    }
+   ],
+   "value": 95.02354292931872,
+   "value2": -112.25827537161973,
+   "hidden": true
+  },
+  {
+   "id": 74,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 28,
+     "pos": "start"
+    },
+    {
+     "geo": 29,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 29,
+     "pos": "start"
+    }
+   ],
+   "value": 112,
+   "value2": -126,
+   "hidden": true
+  },
+  {
+   "id": 76,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 29,
+     "pos": "start"
+    },
+    {
+     "geo": 30,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 30,
+     "pos": "start"
+    }
+   ],
+   "value": 120.84892197182438,
+   "value2": -146.90114575718275,
+   "hidden": true
+  },
+  {
+   "id": 78,
+   "type": "tangent",
+   "refs": [
+    {
+     "geo": 30,
+     "pos": "start"
+    },
+    {
+     "geo": 31,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 31,
+     "pos": "start"
+    }
+   ],
+   "value": 122,
+   "value2": -170,
+   "hidden": true
+  },
+  {
+   "id": 80,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 31,
+     "pos": "start"
+    },
+    {
+     "geo": 32,
+     "pos": "start"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 32,
+     "pos": "end"
+    },
+    {
+     "geo": 16,
+     "pos": "end"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 33,
+     "pos": "pole0"
+    }
+   ],
+   "value": -27,
+   "value2": -82,
+   "hidden": true
+  },
+  {
+   "id": 83,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 33,
+     "pos": "pole1"
+    }
+   ],
+   "value": -25,
+   "value2": -106,
+   "hidden": true
+  },
+  {
+   "id": 84,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 33,
+     "pos": "pole2"
+    }
+   ],
+   "value": -10,
+   "value2": -124,
+   "hidden": true
+  },
+  {
+   "id": 85,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 33,
+     "pos": "pole3"
+    }
+   ],
+   "value": 0,
+   "value2": -127,
+   "hidden": true
+  },
+  {
+   "id": 86,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 33,
+     "pos": "pole2"
+    },
+    {
+     "geo": 33,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 33,
+     "pos": "pole1"
+    },
+    {
+     "geo": 33,
+     "pos": "pole5"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 33,
+     "pos": "pole0"
+    },
+    {
+     "geo": 33,
+     "pos": "pole6"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "type": "pointOnObject",
+   "refs": [
+    {
+     "geo": 34,
+     "pos": "center"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "type": "distanceY",
+   "refs": [
+    {
+     "geo": 34,
+     "pos": "center"
+    }
+   ],
+   "driving": true,
+   "value": -126.5,
+   "hidden": true
+  },
+  {
+   "id": 91,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 34,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 4.6,
+   "expression": "pendant_r"
+  },
+  {
+   "id": 92,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 35,
+     "pos": "start"
+    }
+   ],
+   "value": -1.65,
+   "value2": -128.3,
+   "hidden": true
+  },
+  {
+   "id": 93,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole0"
+    }
+   ],
+   "value": -50,
+   "value2": 46,
+   "hidden": true
+  },
+  {
+   "id": 94,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole1"
+    }
+   ],
+   "value": -63,
+   "value2": 50,
+   "hidden": true
+  },
+  {
+   "id": 95,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole2"
+    }
+   ],
+   "value": -70,
+   "value2": 37,
+   "hidden": true
+  },
+  {
+   "id": 96,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole3"
+    }
+   ],
+   "value": -68,
+   "value2": 18,
+   "hidden": true
+  },
+  {
+   "id": 97,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole4"
+    }
+   ],
+   "value": -61,
+   "value2": 5,
+   "hidden": true
+  },
+  {
+   "id": 98,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole5"
+    }
+   ],
+   "value": -53,
+   "value2": 12,
+   "hidden": true
+  },
+  {
+   "id": 99,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole0"
+    },
+    {
+     "geo": 37,
+     "pos": "pole0"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole1"
+    },
+    {
+     "geo": 37,
+     "pos": "pole1"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole2"
+    },
+    {
+     "geo": 37,
+     "pos": "pole2"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole3"
+    },
+    {
+     "geo": 37,
+     "pos": "pole3"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole4"
+    },
+    {
+     "geo": 37,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 36,
+     "pos": "pole5"
+    },
+    {
+     "geo": 37,
+     "pos": "pole5"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole0"
+    }
+   ],
+   "value": 0,
+   "value2": 106,
+   "hidden": true
+  },
+  {
+   "id": 106,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole1"
+    }
+   ],
+   "value": -38,
+   "value2": 102,
+   "hidden": true
+  },
+  {
+   "id": 107,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole2"
+    }
+   ],
+   "value": -56,
+   "value2": 74,
+   "hidden": true
+  },
+  {
+   "id": 108,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole3"
+    }
+   ],
+   "value": -57,
+   "value2": 30,
+   "hidden": true
+  },
+  {
+   "id": 109,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole4"
+    }
+   ],
+   "value": -52,
+   "value2": -8,
+   "hidden": true
+  },
+  {
+   "id": 110,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole5"
+    }
+   ],
+   "value": -37,
+   "value2": -42,
+   "hidden": true
+  },
+  {
+   "id": 111,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole6"
+    }
+   ],
+   "value": -16,
+   "value2": -63,
+   "hidden": true
+  },
+  {
+   "id": 112,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole7"
+    }
+   ],
+   "value": 0,
+   "value2": -66,
+   "hidden": true
+  },
+  {
+   "id": 113,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole6"
+    },
+    {
+     "geo": 38,
+     "pos": "pole8"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole5"
+    },
+    {
+     "geo": 38,
+     "pos": "pole9"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole4"
+    },
+    {
+     "geo": 38,
+     "pos": "pole10"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole3"
+    },
+    {
+     "geo": 38,
+     "pos": "pole11"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole2"
+    },
+    {
+     "geo": 38,
+     "pos": "pole12"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 38,
+     "pos": "pole1"
+    },
+    {
+     "geo": 38,
+     "pos": "pole13"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 40,
+     "pos": "edge"
+    },
+    {
+     "geo": 39,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 120,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 41,
+     "pos": "edge"
+    },
+    {
+     "geo": 39,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 121,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 42,
+     "pos": "start"
+    },
+    {
+     "geo": 39,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 122,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 43,
+     "pos": "start"
+    },
+    {
+     "geo": 39,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 123,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 40,
+     "pos": "start"
+    }
+   ],
+   "value": -25.101060298575618,
+   "value2": 9.344943192262393,
+   "hidden": true
+  },
+  {
+   "id": 124,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 40,
+     "pos": "end"
+    }
+   ],
+   "value": -42.89893970142438,
+   "value2": 6.655056807737607,
+   "hidden": true
+  },
+  {
+   "id": 125,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 41,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 11.0,
+   "expression": "blush_minor * 2"
+  },
+  {
+   "id": 126,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 45,
+     "pos": "edge"
+    },
+    {
+     "geo": 44,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 127,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 46,
+     "pos": "edge"
+    },
+    {
+     "geo": 44,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 128,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 47,
+     "pos": "start"
+    },
+    {
+     "geo": 44,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 129,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 48,
+     "pos": "start"
+    },
+    {
+     "geo": 44,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 130,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 40,
+     "pos": "start"
+    },
+    {
+     "geo": 45,
+     "pos": "start"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 40,
+     "pos": "end"
+    },
+    {
+     "geo": 45,
+     "pos": "end"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 46,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 11.0,
+   "expression": "blush_minor * 2"
+  },
+  {
+   "id": 133,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 49,
+     "pos": "center"
+    }
+   ],
+   "value": -27,
+   "value2": 15,
+   "hidden": true
+  },
+  {
+   "id": 134,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 49,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 135,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 50,
+     "pos": "center"
+    }
+   ],
+   "value": -22,
+   "value2": 12,
+   "hidden": true
+  },
+  {
+   "id": 136,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 50,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 137,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 51,
+     "pos": "center"
+    }
+   ],
+   "value": -29,
+   "value2": 9.5,
+   "hidden": true
+  },
+  {
+   "id": 138,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 51,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 139,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 52,
+     "pos": "center"
+    }
+   ],
+   "value": -17,
+   "value2": 16,
+   "hidden": true
+  },
+  {
+   "id": 140,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 52,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 141,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 53,
+     "pos": "center"
+    }
+   ],
+   "value": -8,
+   "value2": 19,
+   "hidden": true
+  },
+  {
+   "id": 142,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 53,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 143,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 54,
+     "pos": "center"
+    }
+   ],
+   "value": 8,
+   "value2": 19,
+   "hidden": true
+  },
+  {
+   "id": 144,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 54,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 145,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 55,
+     "pos": "center"
+    }
+   ],
+   "value": 17,
+   "value2": 16,
+   "hidden": true
+  },
+  {
+   "id": 146,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 55,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 147,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 56,
+     "pos": "center"
+    }
+   ],
+   "value": 29,
+   "value2": 9.5,
+   "hidden": true
+  },
+  {
+   "id": 148,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 56,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 149,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 57,
+     "pos": "center"
+    }
+   ],
+   "value": 22,
+   "value2": 12,
+   "hidden": true
+  },
+  {
+   "id": 150,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 57,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 151,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 58,
+     "pos": "center"
+    }
+   ],
+   "value": 27,
+   "value2": 15,
+   "hidden": true
+  },
+  {
+   "id": 152,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 58,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 153,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 59,
+     "pos": "center"
+    }
+   ],
+   "value": -3,
+   "value2": 16,
+   "hidden": true
+  },
+  {
+   "id": 154,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 59,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 155,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 60,
+     "pos": "center"
+    }
+   ],
+   "value": 3,
+   "value2": 16.5,
+   "hidden": true
+  },
+  {
+   "id": 156,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 60,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 0.7,
+   "expression": "freckle_r"
+  },
+  {
+   "id": 157,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole0"
+    }
+   ],
+   "value": 22,
+   "value2": 118,
+   "hidden": true
+  },
+  {
+   "id": 158,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole1"
+    }
+   ],
+   "value": -20,
+   "value2": 120,
+   "hidden": true
+  },
+  {
+   "id": 159,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole2"
+    }
+   ],
+   "value": -54,
+   "value2": 104,
+   "hidden": true
+  },
+  {
+   "id": 160,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole3"
+    }
+   ],
+   "value": -62,
+   "value2": 74,
+   "hidden": true
+  },
+  {
+   "id": 161,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole4"
+    }
+   ],
+   "value": -56,
+   "value2": 56,
+   "hidden": true
+  },
+  {
+   "id": 162,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole5"
+    }
+   ],
+   "value": -42,
+   "value2": 72,
+   "hidden": true
+  },
+  {
+   "id": 163,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole6"
+    }
+   ],
+   "value": -22,
+   "value2": 82,
+   "hidden": true
+  },
+  {
+   "id": 164,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole7"
+    }
+   ],
+   "value": 6,
+   "value2": 88,
+   "hidden": true
+  },
+  {
+   "id": 165,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole8"
+    }
+   ],
+   "value": 34,
+   "value2": 86,
+   "hidden": true
+  },
+  {
+   "id": 166,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole9"
+    }
+   ],
+   "value": 54,
+   "value2": 72,
+   "hidden": true
+  },
+  {
+   "id": 167,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole10"
+    }
+   ],
+   "value": 56,
+   "value2": 92,
+   "hidden": true
+  },
+  {
+   "id": 168,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 61,
+     "pos": "pole11"
+    }
+   ],
+   "value": 44,
+   "value2": 112,
+   "hidden": true
+  },
+  {
+   "id": 169,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole0"
+    }
+   ],
+   "value": -56,
+   "value2": 80,
+   "hidden": true
+  },
+  {
+   "id": 170,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole1"
+    }
+   ],
+   "value": -66,
+   "value2": 52,
+   "hidden": true
+  },
+  {
+   "id": 171,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole2"
+    }
+   ],
+   "value": -64,
+   "value2": 14,
+   "hidden": true
+  },
+  {
+   "id": 172,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole3"
+    }
+   ],
+   "value": -58,
+   "value2": -26,
+   "hidden": true
+  },
+  {
+   "id": 173,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole4"
+    }
+   ],
+   "value": -64,
+   "value2": -66,
+   "hidden": true
+  },
+  {
+   "id": 174,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole5"
+    }
+   ],
+   "value": -58,
+   "value2": -104,
+   "hidden": true
+  },
+  {
+   "id": 175,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole6"
+    }
+   ],
+   "value": -70,
+   "value2": -138,
+   "hidden": true
+  },
+  {
+   "id": 176,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole7"
+    }
+   ],
+   "value": -84,
+   "value2": -150,
+   "hidden": true
+  },
+  {
+   "id": 177,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole8"
+    }
+   ],
+   "value": -98,
+   "value2": -126,
+   "hidden": true
+  },
+  {
+   "id": 178,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole9"
+    }
+   ],
+   "value": -92,
+   "value2": -86,
+   "hidden": true
+  },
+  {
+   "id": 179,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole10"
+    }
+   ],
+   "value": -96,
+   "value2": -40,
+   "hidden": true
+  },
+  {
+   "id": 180,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole11"
+    }
+   ],
+   "value": -92,
+   "value2": 6,
+   "hidden": true
+  },
+  {
+   "id": 181,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole12"
+    }
+   ],
+   "value": -86,
+   "value2": 52,
+   "hidden": true
+  },
+  {
+   "id": 182,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 62,
+     "pos": "pole13"
+    }
+   ],
+   "value": -74,
+   "value2": 84,
+   "hidden": true
+  },
+  {
+   "id": 183,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole0"
+    }
+   ],
+   "value": 56,
+   "value2": 78,
+   "hidden": true
+  },
+  {
+   "id": 184,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole1"
+    }
+   ],
+   "value": 65,
+   "value2": 48,
+   "hidden": true
+  },
+  {
+   "id": 185,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole2"
+    }
+   ],
+   "value": 62,
+   "value2": 8,
+   "hidden": true
+  },
+  {
+   "id": 186,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole3"
+    }
+   ],
+   "value": 58,
+   "value2": -30,
+   "hidden": true
+  },
+  {
+   "id": 187,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole4"
+    }
+   ],
+   "value": 66,
+   "value2": -72,
+   "hidden": true
+  },
+  {
+   "id": 188,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole5"
+    }
+   ],
+   "value": 62,
+   "value2": -110,
+   "hidden": true
+  },
+  {
+   "id": 189,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole6"
+    }
+   ],
+   "value": 76,
+   "value2": -146,
+   "hidden": true
+  },
+  {
+   "id": 190,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole7"
+    }
+   ],
+   "value": 92,
+   "value2": -144,
+   "hidden": true
+  },
+  {
+   "id": 191,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole8"
+    }
+   ],
+   "value": 100,
+   "value2": -110,
+   "hidden": true
+  },
+  {
+   "id": 192,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole9"
+    }
+   ],
+   "value": 92,
+   "value2": -70,
+   "hidden": true
+  },
+  {
+   "id": 193,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole10"
+    }
+   ],
+   "value": 96,
+   "value2": -28,
+   "hidden": true
+  },
+  {
+   "id": 194,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole11"
+    }
+   ],
+   "value": 92,
+   "value2": 18,
+   "hidden": true
+  },
+  {
+   "id": 195,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole12"
+    }
+   ],
+   "value": 86,
+   "value2": 58,
+   "hidden": true
+  },
+  {
+   "id": 196,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 63,
+     "pos": "pole13"
+    }
+   ],
+   "value": 72,
+   "value2": 86,
+   "hidden": true
+  },
+  {
+   "id": 197,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 64,
+     "pos": "pole0"
+    }
+   ],
+   "value": -40,
+   "value2": 112,
+   "hidden": true
+  },
+  {
+   "id": 198,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 64,
+     "pos": "pole1"
+    }
+   ],
+   "value": -30,
+   "value2": 100,
+   "hidden": true
+  },
+  {
+   "id": 199,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 64,
+     "pos": "pole2"
+    }
+   ],
+   "value": -12,
+   "value2": 94,
+   "hidden": true
+  },
+  {
+   "id": 200,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 64,
+     "pos": "pole3"
+    }
+   ],
+   "value": 10,
+   "value2": 96,
+   "hidden": true
+  },
+  {
+   "id": 201,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 65,
+     "pos": "pole0"
+    }
+   ],
+   "value": -50,
+   "value2": 96,
+   "hidden": true
+  },
+  {
+   "id": 202,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 65,
+     "pos": "pole1"
+    }
+   ],
+   "value": -54,
+   "value2": 84,
+   "hidden": true
+  },
+  {
+   "id": 203,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 65,
+     "pos": "pole2"
+    }
+   ],
+   "value": -48,
+   "value2": 76,
+   "hidden": true
+  },
+  {
+   "id": 204,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 66,
+     "pos": "pole0"
+    }
+   ],
+   "value": 30,
+   "value2": 108,
+   "hidden": true
+  },
+  {
+   "id": 205,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 66,
+     "pos": "pole1"
+    }
+   ],
+   "value": 46,
+   "value2": 100,
+   "hidden": true
+  },
+  {
+   "id": 206,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 66,
+     "pos": "pole2"
+    }
+   ],
+   "value": 50,
+   "value2": 86,
+   "hidden": true
+  },
+  {
+   "id": 207,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 67,
+     "pos": "pole0"
+    }
+   ],
+   "value": -74,
+   "value2": 40,
+   "hidden": true
+  },
+  {
+   "id": 208,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 67,
+     "pos": "pole1"
+    }
+   ],
+   "value": -80,
+   "value2": 0,
+   "hidden": true
+  },
+  {
+   "id": 209,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 67,
+     "pos": "pole2"
+    }
+   ],
+   "value": -74,
+   "value2": -40,
+   "hidden": true
+  },
+  {
+   "id": 210,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 67,
+     "pos": "pole3"
+    }
+   ],
+   "value": -80,
+   "value2": -80,
+   "hidden": true
+  },
+  {
+   "id": 211,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 67,
+     "pos": "pole4"
+    }
+   ],
+   "value": -76,
+   "value2": -116,
+   "hidden": true
+  },
+  {
+   "id": 212,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 68,
+     "pos": "pole0"
+    }
+   ],
+   "value": -86,
+   "value2": 20,
+   "hidden": true
+  },
+  {
+   "id": 213,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 68,
+     "pos": "pole1"
+    }
+   ],
+   "value": -84,
+   "value2": -30,
+   "hidden": true
+  },
+  {
+   "id": 214,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 68,
+     "pos": "pole2"
+    }
+   ],
+   "value": -88,
+   "value2": -70,
+   "hidden": true
+  },
+  {
+   "id": 215,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 69,
+     "pos": "pole0"
+    }
+   ],
+   "value": 76,
+   "value2": 36,
+   "hidden": true
+  },
+  {
+   "id": 216,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 69,
+     "pos": "pole1"
+    }
+   ],
+   "value": 80,
+   "value2": -4,
+   "hidden": true
+  },
+  {
+   "id": 217,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 69,
+     "pos": "pole2"
+    }
+   ],
+   "value": 74,
+   "value2": -44,
+   "hidden": true
+  },
+  {
+   "id": 218,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 69,
+     "pos": "pole3"
+    }
+   ],
+   "value": 82,
+   "value2": -88,
+   "hidden": true
+  },
+  {
+   "id": 219,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 69,
+     "pos": "pole4"
+    }
+   ],
+   "value": 80,
+   "value2": -124,
+   "hidden": true
+  },
+  {
+   "id": 220,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 70,
+     "pos": "pole0"
+    }
+   ],
+   "value": 88,
+   "value2": 0,
+   "hidden": true
+  },
+  {
+   "id": 221,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 70,
+     "pos": "pole1"
+    }
+   ],
+   "value": 84,
+   "value2": -50,
+   "hidden": true
+  },
+  {
+   "id": 222,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 70,
+     "pos": "pole2"
+    }
+   ],
+   "value": 90,
+   "value2": -96,
+   "hidden": true
+  },
+  {
+   "id": 223,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 72,
+     "pos": "edge"
+    },
+    {
+     "geo": 71,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 224,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 73,
+     "pos": "edge"
+    },
+    {
+     "geo": 71,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 225,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 74,
+     "pos": "start"
+    },
+    {
+     "geo": 71,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 226,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 75,
+     "pos": "start"
+    },
+    {
+     "geo": 71,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 227,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 72,
+     "pos": "start"
+    }
+   ],
+   "value": -58.57769376526624,
+   "value2": 3.363901477792697,
+   "hidden": true
+  },
+  {
+   "id": 228,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 72,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 15.0,
+   "expression": "hoop_major * 2"
+  },
+  {
+   "id": 229,
+   "type": "angle",
+   "refs": [
+    {
+     "geo": 72,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": -1.7615926535897937
+  },
+  {
+   "id": 230,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 73,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 5.0,
+   "expression": "hoop_minor * 2"
+  },
+  {
+   "id": 231,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 77,
+     "pos": "edge"
+    },
+    {
+     "geo": 76,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 232,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 78,
+     "pos": "edge"
+    },
+    {
+     "geo": 76,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 233,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 79,
+     "pos": "start"
+    },
+    {
+     "geo": 76,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 234,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 80,
+     "pos": "start"
+    },
+    {
+     "geo": 76,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 235,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 72,
+     "pos": "start"
+    },
+    {
+     "geo": 77,
+     "pos": "start"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 72,
+     "pos": "end"
+    },
+    {
+     "geo": 77,
+     "pos": "end"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 78,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 5.0,
+   "expression": "hoop_minor * 2"
+  },
+  {
+   "id": 238,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole0"
+    }
+   ],
+   "value": -39,
+   "value2": 48.5,
+   "hidden": true
+  },
+  {
+   "id": 239,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole1"
+    }
+   ],
+   "value": -28,
+   "value2": 55.5,
+   "hidden": true
+  },
+  {
+   "id": 240,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole2"
+    }
+   ],
+   "value": -14,
+   "value2": 56.5,
+   "hidden": true
+  },
+  {
+   "id": 241,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole3"
+    }
+   ],
+   "value": -7.5,
+   "value2": 53,
+   "hidden": true
+  },
+  {
+   "id": 242,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole4"
+    }
+   ],
+   "value": -15,
+   "value2": 51,
+   "hidden": true
+  },
+  {
+   "id": 243,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole5"
+    }
+   ],
+   "value": -29,
+   "value2": 49.6,
+   "hidden": true
+  },
+  {
+   "id": 244,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole0"
+    },
+    {
+     "geo": 82,
+     "pos": "pole0"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole1"
+    },
+    {
+     "geo": 82,
+     "pos": "pole1"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole2"
+    },
+    {
+     "geo": 82,
+     "pos": "pole2"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole3"
+    },
+    {
+     "geo": 82,
+     "pos": "pole3"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole4"
+    },
+    {
+     "geo": 82,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 81,
+     "pos": "pole5"
+    },
+    {
+     "geo": 82,
+     "pos": "pole5"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 250,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole0"
+    }
+   ],
+   "value": -37,
+   "value2": 36,
+   "hidden": true
+  },
+  {
+   "id": 251,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole1"
+    }
+   ],
+   "value": -31,
+   "value2": 43.5,
+   "hidden": true
+  },
+  {
+   "id": 252,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole2"
+    }
+   ],
+   "value": -20,
+   "value2": 45.5,
+   "hidden": true
+  },
+  {
+   "id": 253,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole3"
+    }
+   ],
+   "value": -10,
+   "value2": 42.5,
+   "hidden": true
+  },
+  {
+   "id": 254,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole4"
+    }
+   ],
+   "value": -6.5,
+   "value2": 37,
+   "hidden": true
+  },
+  {
+   "id": 255,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole5"
+    }
+   ],
+   "value": -12,
+   "value2": 32,
+   "hidden": true
+  },
+  {
+   "id": 256,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole6"
+    }
+   ],
+   "value": -22,
+   "value2": 30.5,
+   "hidden": true
+  },
+  {
+   "id": 257,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole7"
+    }
+   ],
+   "value": -31,
+   "value2": 32,
+   "hidden": true
+  },
+  {
+   "id": 258,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole0"
+    },
+    {
+     "geo": 84,
+     "pos": "pole0"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole1"
+    },
+    {
+     "geo": 84,
+     "pos": "pole1"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole2"
+    },
+    {
+     "geo": 84,
+     "pos": "pole2"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 261,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole3"
+    },
+    {
+     "geo": 84,
+     "pos": "pole3"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 262,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole4"
+    },
+    {
+     "geo": 84,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 263,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole5"
+    },
+    {
+     "geo": 84,
+     "pos": "pole5"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 264,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole6"
+    },
+    {
+     "geo": 84,
+     "pos": "pole6"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 265,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 83,
+     "pos": "pole7"
+    },
+    {
+     "geo": 84,
+     "pos": "pole7"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 85,
+     "pos": "center"
+    }
+   ],
+   "value": -21,
+   "value2": 37.5,
+   "hidden": true
+  },
+  {
+   "id": 267,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 85,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 5.0,
+   "expression": "iris_r"
+  },
+  {
+   "id": 268,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 85,
+     "pos": "center"
+    },
+    {
+     "geo": 86,
+     "pos": "center"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 269,
+   "type": "equal",
+   "refs": [
+    {
+     "geo": 85,
+     "pos": "edge"
+    },
+    {
+     "geo": 86,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 270,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 87,
+     "pos": "center"
+    },
+    {
+     "geo": 85,
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "id": 271,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 87,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 2.25,
+   "expression": "pupil_r"
+  },
+  {
+   "id": 272,
+   "type": "coincident",
+   "refs": [
+    {
+     "geo": 88,
+     "pos": "center"
+    },
+    {
+     "geo": 86,
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 88,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 2.25,
+   "expression": "pupil_r"
+  },
+  {
+   "id": 274,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 89,
+     "pos": "center"
+    }
+   ],
+   "value": -22.8,
+   "value2": 39.4,
+   "hidden": true
+  },
+  {
+   "id": 275,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 89,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 1.125,
+   "expression": "highlight_r"
+  },
+  {
+   "id": 276,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 90,
+     "pos": "center"
+    }
+   ],
+   "value": 19.2,
+   "value2": 39.4,
+   "hidden": true
+  },
+  {
+   "id": 277,
+   "type": "radius",
+   "refs": [
+    {
+     "geo": 90,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 1.125,
+   "expression": "highlight_r"
+  },
+  {
+   "id": 278,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole0"
+    }
+   ],
+   "value": -38,
+   "value2": 35.5,
+   "hidden": true
+  },
+  {
+   "id": 279,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole1"
+    }
+   ],
+   "value": -32,
+   "value2": 44.5,
+   "hidden": true
+  },
+  {
+   "id": 280,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole2"
+    }
+   ],
+   "value": -20,
+   "value2": 47,
+   "hidden": true
+  },
+  {
+   "id": 281,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole3"
+    }
+   ],
+   "value": -9.5,
+   "value2": 43.5,
+   "hidden": true
+  },
+  {
+   "id": 282,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole4"
+    }
+   ],
+   "value": -5.5,
+   "value2": 37.5,
+   "hidden": true
+  },
+  {
+   "id": 283,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole0"
+    },
+    {
+     "geo": 92,
+     "pos": "pole0"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 284,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole1"
+    },
+    {
+     "geo": 92,
+     "pos": "pole1"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 285,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole2"
+    },
+    {
+     "geo": 92,
+     "pos": "pole2"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 286,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole3"
+    },
+    {
+     "geo": 92,
+     "pos": "pole3"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 287,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 91,
+     "pos": "pole4"
+    },
+    {
+     "geo": 92,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 288,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 93,
+     "pos": "pole0"
+    }
+   ],
+   "value": -38,
+   "value2": 35.5,
+   "hidden": true
+  },
+  {
+   "id": 289,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 93,
+     "pos": "pole1"
+    }
+   ],
+   "value": -41.5,
+   "value2": 37.5,
+   "hidden": true
+  },
+  {
+   "id": 290,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 93,
+     "pos": "pole2"
+    }
+   ],
+   "value": -43,
+   "value2": 40.5,
+   "hidden": true
+  },
+  {
+   "id": 291,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 93,
+     "pos": "pole0"
+    },
+    {
+     "geo": 94,
+     "pos": "pole0"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 292,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 93,
+     "pos": "pole1"
+    },
+    {
+     "geo": 94,
+     "pos": "pole1"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 293,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 93,
+     "pos": "pole2"
+    },
+    {
+     "geo": 94,
+     "pos": "pole2"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 294,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 95,
+     "pos": "pole0"
+    }
+   ],
+   "value": -33,
+   "value2": 31,
+   "hidden": true
+  },
+  {
+   "id": 295,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 95,
+     "pos": "pole1"
+    }
+   ],
+   "value": -22,
+   "value2": 28.6,
+   "hidden": true
+  },
+  {
+   "id": 296,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 95,
+     "pos": "pole2"
+    }
+   ],
+   "value": -11,
+   "value2": 31,
+   "hidden": true
+  },
+  {
+   "id": 297,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 95,
+     "pos": "pole0"
+    },
+    {
+     "geo": 96,
+     "pos": "pole0"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 298,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 95,
+     "pos": "pole1"
+    },
+    {
+     "geo": 96,
+     "pos": "pole1"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 299,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 95,
+     "pos": "pole2"
+    },
+    {
+     "geo": 96,
+     "pos": "pole2"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 300,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 98,
+     "pos": "edge"
+    },
+    {
+     "geo": 97,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 301,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 99,
+     "pos": "edge"
+    },
+    {
+     "geo": 97,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 302,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 100,
+     "pos": "start"
+    },
+    {
+     "geo": 97,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 303,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 101,
+     "pos": "start"
+    },
+    {
+     "geo": 97,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 304,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 98,
+     "pos": "start"
+    }
+   ],
+   "value": -4.0,
+   "value2": 39.0,
+   "hidden": true
+  },
+  {
+   "id": 305,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 98,
+     "pos": "end"
+    }
+   ],
+   "value": -38.0,
+   "value2": 39.0,
+   "hidden": true
+  },
+  {
+   "id": 306,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 99,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 18,
+   "expression": "crease_minor * 2"
+  },
+  {
+   "id": 307,
+   "type": "distanceX",
+   "refs": [
+    {
+     "geo": 97,
+     "pos": "start"
+    }
+   ],
+   "driving": true,
+   "value": -5.692399260004493,
+   "hidden": true
+  },
+  {
+   "id": 308,
+   "type": "distanceX",
+   "refs": [
+    {
+     "geo": 97,
+     "pos": "end"
+    }
+   ],
+   "driving": true,
+   "value": -36.36922641429004,
+   "hidden": true
+  },
+  {
+   "id": 309,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 103,
+     "pos": "edge"
+    },
+    {
+     "geo": 102,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 310,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 104,
+     "pos": "edge"
+    },
+    {
+     "geo": 102,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 311,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 105,
+     "pos": "start"
+    },
+    {
+     "geo": 102,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 312,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 106,
+     "pos": "start"
+    },
+    {
+     "geo": 102,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 313,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 98,
+     "pos": "start"
+    },
+    {
+     "geo": 103,
+     "pos": "start"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 314,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 98,
+     "pos": "end"
+    },
+    {
+     "geo": 103,
+     "pos": "end"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 315,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 104,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 18,
+   "expression": "crease_minor * 2"
+  },
+  {
+   "id": 316,
+   "type": "distanceX",
+   "refs": [
+    {
+     "geo": 102,
+     "pos": "start"
+    }
+   ],
+   "driving": true,
+   "value": 5.6307735857099575,
+   "hidden": true
+  },
+  {
+   "id": 317,
+   "type": "distanceX",
+   "refs": [
+    {
+     "geo": 102,
+     "pos": "end"
+    }
+   ],
+   "driving": true,
+   "value": 36.30760073999551,
+   "hidden": true
+  },
+  {
+   "id": 318,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 107,
+     "pos": "pole0"
+    }
+   ],
+   "value": -6.5,
+   "value2": 28,
+   "hidden": true
+  },
+  {
+   "id": 319,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 107,
+     "pos": "pole1"
+    }
+   ],
+   "value": -7,
+   "value2": 17,
+   "hidden": true
+  },
+  {
+   "id": 320,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 107,
+     "pos": "pole2"
+    }
+   ],
+   "value": -9,
+   "value2": 8,
+   "hidden": true
+  },
+  {
+   "id": 321,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 108,
+     "pos": "pole0"
+    }
+   ],
+   "value": -10,
+   "value2": 3,
+   "hidden": true
+  },
+  {
+   "id": 322,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 108,
+     "pos": "pole1"
+    }
+   ],
+   "value": -12.5,
+   "value2": -4.5,
+   "hidden": true
+  },
+  {
+   "id": 323,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 108,
+     "pos": "pole2"
+    }
+   ],
+   "value": -6,
+   "value2": -8.5,
+   "hidden": true
+  },
+  {
+   "id": 324,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 108,
+     "pos": "pole3"
+    }
+   ],
+   "value": 0,
+   "value2": -6.5,
+   "hidden": true
+  },
+  {
+   "id": 325,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 108,
+     "pos": "pole2"
+    },
+    {
+     "geo": 108,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 326,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 108,
+     "pos": "pole1"
+    },
+    {
+     "geo": 108,
+     "pos": "pole5"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 327,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 108,
+     "pos": "pole0"
+    },
+    {
+     "geo": 108,
+     "pos": "pole6"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 328,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 110,
+     "pos": "edge"
+    },
+    {
+     "geo": 109,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 329,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 111,
+     "pos": "edge"
+    },
+    {
+     "geo": 109,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 330,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 112,
+     "pos": "start"
+    },
+    {
+     "geo": 109,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 331,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 113,
+     "pos": "start"
+    },
+    {
+     "geo": 109,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 332,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 110,
+     "pos": "start"
+    }
+   ],
+   "value": -2.6657719125939408,
+   "value2": -4.382221481151834,
+   "hidden": true
+  },
+  {
+   "id": 333,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 110,
+     "pos": "end"
+    }
+   ],
+   "value": -6.534228087406058,
+   "value2": -6.017778518848166,
+   "hidden": true
+  },
+  {
+   "id": 334,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 111,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 2.2,
+   "expression": "nostril_minor * 2"
+  },
+  {
+   "id": 335,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 115,
+     "pos": "edge"
+    },
+    {
+     "geo": 114,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMajor"
+  },
+  {
+   "id": 336,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 116,
+     "pos": "edge"
+    },
+    {
+     "geo": 114,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseMinor"
+  },
+  {
+   "id": 337,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 117,
+     "pos": "start"
+    },
+    {
+     "geo": 114,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus1"
+  },
+  {
+   "id": 338,
+   "type": "internalAlignment",
+   "refs": [
+    {
+     "geo": 118,
+     "pos": "start"
+    },
+    {
+     "geo": 114,
+     "pos": "edge"
+    }
+   ],
+   "alignment": "ellipseFocus2"
+  },
+  {
+   "id": 339,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 110,
+     "pos": "start"
+    },
+    {
+     "geo": 115,
+     "pos": "start"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 340,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 110,
+     "pos": "end"
+    },
+    {
+     "geo": 115,
+     "pos": "end"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 341,
+   "type": "distance",
+   "refs": [
+    {
+     "geo": 116,
+     "pos": "edge"
+    }
+   ],
+   "driving": true,
+   "value": 2.2,
+   "expression": "nostril_minor * 2"
+  },
+  {
+   "id": 342,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole0"
+    }
+   ],
+   "value": 0,
+   "value2": -23.5,
+   "hidden": true
+  },
+  {
+   "id": 343,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole1"
+    }
+   ],
+   "value": -5,
+   "value2": -20.4,
+   "hidden": true
+  },
+  {
+   "id": 344,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole2"
+    }
+   ],
+   "value": -12,
+   "value2": -23,
+   "hidden": true
+  },
+  {
+   "id": 345,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole3"
+    }
+   ],
+   "value": -20,
+   "value2": -27.6,
+   "hidden": true
+  },
+  {
+   "id": 346,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole4"
+    }
+   ],
+   "value": -11,
+   "value2": -28.6,
+   "hidden": true
+  },
+  {
+   "id": 347,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole5"
+    }
+   ],
+   "value": 0,
+   "value2": -28.9,
+   "hidden": true
+  },
+  {
+   "id": 348,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole4"
+    },
+    {
+     "geo": 119,
+     "pos": "pole6"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 349,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole3"
+    },
+    {
+     "geo": 119,
+     "pos": "pole7"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 350,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole2"
+    },
+    {
+     "geo": 119,
+     "pos": "pole8"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 351,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 119,
+     "pos": "pole1"
+    },
+    {
+     "geo": 119,
+     "pos": "pole9"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 352,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole0"
+    }
+   ],
+   "value": 0,
+   "value2": -28.9,
+   "hidden": true
+  },
+  {
+   "id": 353,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole1"
+    }
+   ],
+   "value": -11,
+   "value2": -29,
+   "hidden": true
+  },
+  {
+   "id": 354,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole2"
+    }
+   ],
+   "value": -20,
+   "value2": -27.6,
+   "hidden": true
+  },
+  {
+   "id": 355,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole3"
+    }
+   ],
+   "value": -12,
+   "value2": -35.5,
+   "hidden": true
+  },
+  {
+   "id": 356,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole4"
+    }
+   ],
+   "value": 0,
+   "value2": -37.5,
+   "hidden": true
+  },
+  {
+   "id": 357,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole3"
+    },
+    {
+     "geo": 120,
+     "pos": "pole5"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 358,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole2"
+    },
+    {
+     "geo": 120,
+     "pos": "pole6"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 359,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 120,
+     "pos": "pole1"
+    },
+    {
+     "geo": 120,
+     "pos": "pole7"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 360,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 121,
+     "pos": "pole0"
+    }
+   ],
+   "value": -20.5,
+   "value2": -27.6,
+   "hidden": true
+  },
+  {
+   "id": 361,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 121,
+     "pos": "pole1"
+    }
+   ],
+   "value": -10,
+   "value2": -29.2,
+   "hidden": true
+  },
+  {
+   "id": 362,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 121,
+     "pos": "pole2"
+    }
+   ],
+   "value": 0,
+   "value2": -28.6,
+   "hidden": true
+  },
+  {
+   "id": 363,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 121,
+     "pos": "pole1"
+    },
+    {
+     "geo": 121,
+     "pos": "pole3"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 364,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 121,
+     "pos": "pole0"
+    },
+    {
+     "geo": 121,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 365,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 122,
+     "pos": "pole0"
+    }
+   ],
+   "value": -14,
+   "value2": -40,
+   "hidden": true
+  },
+  {
+   "id": 366,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 122,
+     "pos": "pole1"
+    }
+   ],
+   "value": -6,
+   "value2": -43.5,
+   "hidden": true
+  },
+  {
+   "id": 367,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 122,
+     "pos": "pole2"
+    }
+   ],
+   "value": 0,
+   "value2": -42.5,
+   "hidden": true
+  },
+  {
+   "id": 368,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 123,
+     "pos": "pole0"
+    }
+   ],
+   "value": -13,
+   "value2": -53,
+   "hidden": true
+  },
+  {
+   "id": 369,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 123,
+     "pos": "pole1"
+    }
+   ],
+   "value": -6,
+   "value2": -56.5,
+   "hidden": true
+  },
+  {
+   "id": 370,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 123,
+     "pos": "pole2"
+    }
+   ],
+   "value": 0,
+   "value2": -57,
+   "hidden": true
+  },
+  {
+   "id": 371,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 123,
+     "pos": "pole1"
+    },
+    {
+     "geo": 123,
+     "pos": "pole3"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 372,
+   "type": "symmetric",
+   "refs": [
+    {
+     "geo": 123,
+     "pos": "pole0"
+    },
+    {
+     "geo": 123,
+     "pos": "pole4"
+    },
+    {
+     "geo": -2,
+     "pos": "edge"
+    }
+   ]
+  },
+  {
+   "id": 373,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 124,
+     "pos": "pole0"
+    }
+   ],
+   "value": -22,
+   "value2": -80,
+   "hidden": true
+  },
+  {
+   "id": 374,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 124,
+     "pos": "pole1"
+    }
+   ],
+   "value": -16,
+   "value2": -92,
+   "hidden": true
+  },
+  {
+   "id": 375,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 124,
+     "pos": "pole2"
+    }
+   ],
+   "value": -10,
+   "value2": -97,
+   "hidden": true
+  },
+  {
+   "id": 376,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 125,
+     "pos": "pole0"
+    }
+   ],
+   "value": 22,
+   "value2": -80,
+   "hidden": true
+  },
+  {
+   "id": 377,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 125,
+     "pos": "pole1"
+    }
+   ],
+   "value": 16,
+   "value2": -92,
+   "hidden": true
+  },
+  {
+   "id": 378,
+   "type": "lock",
+   "refs": [
+    {
+     "geo": 125,
+     "pos": "pole2"
+    }
+   ],
+   "value": 10,
+   "value2": -97,
+   "hidden": true
+  }
+ ],
+ "exportSettings": {},
+ "view": {
+  "center": [
+   0,
+   -10
+  ],
+  "zoom": 2.4
+ }
+}

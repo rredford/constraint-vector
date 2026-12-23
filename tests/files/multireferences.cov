@@ -1,0 +1,154 @@
+{
+    "format": "constraint-vector",
+    "version": 1,
+    "constraints": [
+        {
+            "driving": true,
+            "id": 1,
+            "labelDistance": 41.94117904875827,
+            "labelPosition": 0.7390179464689269,
+            "name": "start",
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 10
+        },
+        {
+            "driving": true,
+            "expression": "start * 2",
+            "id": 2,
+            "name": "double1",
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 20
+        },
+        {
+            "driving": true,
+            "expression": "double1 * 2",
+            "id": 3,
+            "name": "double2",
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 40
+        },
+        {
+            "driving": true,
+            "expression": "double2 * 2",
+            "id": 4,
+            "name": "double3",
+            "refs": [
+                {
+                    "geo": 4,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 80
+        },
+        {
+            "driving": true,
+            "expression": "double3 * 2",
+            "id": 5,
+            "labelDistance": 217.0879971124985,
+            "labelPosition": -0.2653555145134404,
+            "name": "big",
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 160
+        }
+    ],
+    "exportSettings": {
+    },
+    "geometry": [
+        {
+            "center": [
+                -83.75,
+                76.25
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 1,
+            "r": 10,
+            "type": "circle"
+        },
+        {
+            "center": [
+                -40.5,
+                77.25
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 2,
+            "r": 20,
+            "type": "circle"
+        },
+        {
+            "center": [
+                47.5,
+                80
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 3,
+            "r": 40,
+            "type": "circle"
+        },
+        {
+            "center": [
+                -65.25,
+                -25.25
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 4,
+            "r": 80,
+            "type": "circle"
+        },
+        {
+            "center": [
+                -16.0726075480288,
+                3.329427032020618
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 5,
+            "r": 160,
+            "type": "circle"
+        }
+    ],
+    "groups": [
+        {
+            "id": 1,
+            "name": "Sketch"
+        }
+    ],
+    "parameters": [
+    ],
+    "units": "mm",
+    "view": {
+        "center": [
+            62.38101372590185,
+            5.478841313498156
+        ],
+        "zoom": 2.7914581435996957
+    }
+}

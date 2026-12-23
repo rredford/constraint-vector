@@ -1,0 +1,438 @@
+{
+    "format": "constraint-vector",
+    "version": 1,
+    "activeGroup": 1,
+    "constraints": [
+        {
+            "id": 1,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "end"
+                },
+                {
+                    "geo": 2,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 2,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "end"
+                },
+                {
+                    "geo": 3,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 3,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "end"
+                },
+                {
+                    "geo": 4,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 4,
+            "refs": [
+                {
+                    "geo": 4,
+                    "pos": "end"
+                },
+                {
+                    "geo": 1,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 5,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 6,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 7,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 8,
+            "refs": [
+                {
+                    "geo": 4,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 9,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "start"
+                },
+                {
+                    "geo": -1,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "expression": "Params.width",
+            "id": 10,
+            "name": "W",
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 1,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceX",
+            "value": 60
+        },
+        {
+            "driving": true,
+            "expression": "Params.height",
+            "id": 11,
+            "name": "H",
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 25
+        },
+        {
+            "driving": true,
+            "expression": "Params.hole",
+            "hidden": true,
+            "id": 12,
+            "labelDistance": 10,
+            "labelPosition": 10,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 7.5
+        },
+        {
+            "driving": true,
+            "expression": "Params.spacing * 3",
+            "id": 13,
+            "refs": [
+                {
+                    "geo": -1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 5,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceX",
+            "value": 15
+        },
+        {
+            "driving": true,
+            "expression": "Params.B6 * 2.5",
+            "id": 14,
+            "refs": [
+                {
+                    "geo": -1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 5,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceY",
+            "value": 12.5
+        },
+        {
+            "driving": true,
+            "expression": "Params.tilt",
+            "id": 15,
+            "labelDistance": 10,
+            "labelPosition": 0,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "edge"
+                }
+            ],
+            "type": "angle",
+            "value": 0.5235987755982988
+        },
+        {
+            "driving": true,
+            "expression": "Dims.Thickness * 5 + Params.corner * 1 mm",
+            "id": 16,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "edge"
+                }
+            ],
+            "type": "distance",
+            "value": 21
+        },
+        {
+            "driving": true,
+            "expression": "Box.Length - 7 mm",
+            "id": 17,
+            "refs": [
+                {
+                    "geo": -1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 6,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 35
+        },
+        {
+            "driving": true,
+            "expression": "Params.B9 * Dims.Ratio + 3 mm",
+            "id": 18,
+            "refs": [
+                {
+                    "geo": -1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 6,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 5
+        },
+        {
+            "active": false,
+            "driving": true,
+            "id": 19,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "center"
+                },
+                {
+                    "geo": 6,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 20
+        }
+    ],
+    "exportSettings": {
+    },
+    "geometry": [
+        {
+            "construction": false,
+            "group": 1,
+            "id": 1,
+            "p1": [
+                0,
+                0
+            ],
+            "p2": [
+                60,
+                0
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 2,
+            "p1": [
+                60,
+                0
+            ],
+            "p2": [
+                60,
+                25
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 3,
+            "p1": [
+                60,
+                25
+            ],
+            "p2": [
+                0,
+                25
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 4,
+            "p1": [
+                0,
+                25
+            ],
+            "p2": [
+                0,
+                0
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                15,
+                12.5
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 5,
+            "r": 7.5,
+            "type": "circle"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 6,
+            "p1": [
+                35,
+                5
+            ],
+            "p2": [
+                53.1865334794736,
+                15.49999999999959
+            ],
+            "type": "line"
+        }
+    ],
+    "groups": [
+        {
+            "id": 1,
+            "name": "Plate"
+        }
+    ],
+    "parameters": [
+        {
+            "expression": "25 mm",
+            "name": "Params.height",
+            "value": 25
+        },
+        {
+            "expression": "60 mm",
+            "name": "Params.width",
+            "value": 60
+        },
+        {
+            "expression": "Params.width / 8",
+            "name": "Params.hole",
+            "value": 7.5
+        },
+        {
+            "expression": "sum(Params.width, Params.height) / 17",
+            "name": "Params.spacing",
+            "value": 5
+        },
+        {
+            "expression": "Params.height / 5",
+            "name": "Params.B6",
+            "value": 5
+        },
+        {
+            "expression": "30 deg",
+            "name": "Params.tilt",
+            "value": 30
+        },
+        {
+            "expression": "3 mm",
+            "name": "Dims.Thickness",
+            "value": 3
+        },
+        {
+            "expression": "Params.width > 50 ? 6 : 4",
+            "name": "Params.corner",
+            "value": 6
+        },
+        {
+            "expression": "42 mm",
+            "name": "Box.Length",
+            "value": 42
+        },
+        {
+            "expression": "mod(Params.height; 7)",
+            "name": "Params.B9",
+            "value": 4
+        },
+        {
+            "expression": "0.5",
+            "name": "Dims.Ratio",
+            "value": 0.5
+        }
+    ],
+    "units": "mm",
+    "view": {
+        "center": [
+            30,
+            12
+        ],
+        "zoom": 8
+    }
+}

@@ -1,0 +1,27 @@
+# Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later
+# SPDX-FileCopyrightText: 2026 rredford
+#
+# Builds Constraint Vector and runs every test on each push and pull request (GitHub Actions).
+# The results show on the repository's "Actions" tab and as a tick or cross next to each commit.
+# The FreeCAD comparisons use the results recorded in tests/freecad_compare/reference, so FreeCAD
+# itself is not needed here.
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:   # also a "Run workflow" button on the Actions tab
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake g++ qt6-base-dev qt6-svg-dev libeigen3-dev libboost-dev zlib1g-dev fonts-dejavu-core python3
+      - name: Build and test
+        env:
+          QT_QPA_PLATFORM: offscreen   # no screen on the build machine
+        run: ./build.sh

@@ -1,0 +1,2991 @@
+{
+    "format": "constraint-vector",
+    "version": 1,
+    "activeGroup": 1,
+    "constraints": [
+        {
+            "driving": true,
+            "id": 1,
+            "labelDistance": 49.740154533866146,
+            "labelPosition": 6.04102218641448,
+            "refs": [
+                {
+                    "geo": -1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 1,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceY",
+            "value": 40
+        },
+        {
+            "id": 2,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 3,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 4,
+            "refs": [
+                {
+                    "geo": 4,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 5,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "start"
+                },
+                {
+                    "geo": 4,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 6,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "end"
+                },
+                {
+                    "geo": 3,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 7,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 8,
+            "refs": [
+                {
+                    "geo": 4,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 9,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "pole1"
+                },
+                {
+                    "geo": 2,
+                    "pos": "pole2"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 10,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "end"
+                },
+                {
+                    "geo": 2,
+                    "pos": "pole1"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 11,
+            "refs": [
+                {
+                    "geo": 7,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "pole2"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 12,
+            "refs": [
+                {
+                    "geo": 7,
+                    "pos": "end"
+                },
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 13,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "start"
+                },
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 14,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 15,
+            "refs": [
+                {
+                    "geo": 7,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "driving": true,
+            "id": 16,
+            "labelDistance": 58.434533053072684,
+            "labelPosition": 1.3375790562377006,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "pole2"
+                },
+                {
+                    "geo": 4,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceX",
+            "value": 100
+        },
+        {
+            "driving": true,
+            "id": 17,
+            "labelDistance": 23.27611979628972,
+            "labelPosition": -120.42778630708018,
+            "name": "cantbedragbelowcirclecenter",
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "end"
+                },
+                {
+                    "geo": 2,
+                    "pos": "pole1"
+                }
+            ],
+            "type": "distanceX",
+            "value": 100
+        },
+        {
+            "driving": true,
+            "id": 18,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "end"
+                },
+                {
+                    "geo": 3,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 60
+        },
+        {
+            "driving": true,
+            "id": 19,
+            "refs": [
+                {
+                    "geo": 4,
+                    "pos": "end"
+                },
+                {
+                    "geo": 4,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 75
+        },
+        {
+            "driving": true,
+            "id": 20,
+            "labelDistance": 60.09660770989484,
+            "labelPosition": -0.4920457331871546,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "pole1"
+                },
+                {
+                    "geo": 2,
+                    "pos": "pole2"
+                }
+            ],
+            "type": "distanceX",
+            "value": 80
+        },
+        {
+            "driving": true,
+            "id": 21,
+            "refs": [
+                {
+                    "geo": -1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 20
+        },
+        {
+            "id": 22,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "start"
+                },
+                {
+                    "geo": -1,
+                    "pos": "start"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "driving": true,
+            "id": 23,
+            "labelDistance": 1e-06,
+            "labelPosition": 58.422907049618004,
+            "refs": [
+                {
+                    "geo": -1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "pole2"
+                }
+            ],
+            "type": "distanceY",
+            "value": 3.5
+        },
+        {
+            "driving": true,
+            "id": 24,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 30
+        },
+        {
+            "driving": true,
+            "id": 25,
+            "labelDistance": 50.337749644508115,
+            "labelPosition": 2.878005684147131,
+            "refs": [
+                {
+                    "geo": 9,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 20
+        },
+        {
+            "id": 26,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "center"
+                },
+                {
+                    "geo": 1,
+                    "pos": "center"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 27,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "center"
+                },
+                {
+                    "geo": 9,
+                    "pos": "center"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "driving": true,
+            "id": 28,
+            "labelDistance": 67.0242616901134,
+            "labelPosition": 6.651902649292083,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "center"
+                },
+                {
+                    "geo": 8,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceY",
+            "value": 55
+        },
+        {
+            "driving": true,
+            "id": 29,
+            "labelDistance": 65.4277660356327,
+            "labelPosition": -2.6774290661247306,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "center"
+                },
+                {
+                    "geo": 9,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceY",
+            "value": 40
+        },
+        {
+            "driving": true,
+            "id": 30,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 3
+        },
+        {
+            "driving": true,
+            "id": 31,
+            "refs": [
+                {
+                    "geo": 11,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 3
+        },
+        {
+            "driving": true,
+            "id": 32,
+            "labelDistance": 15.225747890800271,
+            "labelPosition": 0.42285392613294104,
+            "refs": [
+                {
+                    "geo": 12,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 3
+        },
+        {
+            "id": 33,
+            "refs": [
+                {
+                    "geo": 13,
+                    "pos": "start"
+                },
+                {
+                    "geo": 10,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 34,
+            "refs": [
+                {
+                    "geo": 13,
+                    "pos": "end"
+                },
+                {
+                    "geo": 11,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 35,
+            "refs": [
+                {
+                    "geo": 13,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 36,
+            "refs": [
+                {
+                    "geo": 14,
+                    "pos": "start"
+                },
+                {
+                    "geo": 11,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 37,
+            "refs": [
+                {
+                    "geo": 14,
+                    "pos": "end"
+                },
+                {
+                    "geo": 12,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 38,
+            "refs": [
+                {
+                    "geo": 14,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 39,
+            "refs": [
+                {
+                    "geo": 14,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 13,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 40,
+            "refs": [
+                {
+                    "geo": 12,
+                    "pos": "center"
+                },
+                {
+                    "geo": 1,
+                    "pos": "center"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "driving": true,
+            "id": 41,
+            "refs": [
+                {
+                    "geo": 14,
+                    "pos": "end"
+                },
+                {
+                    "geo": 14,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 10
+        },
+        {
+            "id": 42,
+            "refs": [
+                {
+                    "geo": 15,
+                    "pos": "start"
+                },
+                {
+                    "geo": 10,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 43,
+            "refs": [
+                {
+                    "geo": 15,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 44,
+            "refs": [
+                {
+                    "geo": 16,
+                    "pos": "start"
+                },
+                {
+                    "geo": 12,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 45,
+            "refs": [
+                {
+                    "geo": 16,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 46,
+            "refs": [
+                {
+                    "geo": 16,
+                    "pos": "end"
+                },
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 47,
+            "refs": [
+                {
+                    "geo": 15,
+                    "pos": "end"
+                },
+                {
+                    "geo": 9,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 48,
+            "refs": [
+                {
+                    "geo": 15,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 16,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "alignment": "parabolaFocus",
+            "id": 49,
+            "refs": [
+                {
+                    "geo": 18,
+                    "pos": "start"
+                },
+                {
+                    "geo": 17,
+                    "pos": "edge"
+                }
+            ],
+            "type": "internalAlignment"
+        },
+        {
+            "alignment": "parabolaFocalAxis",
+            "id": 50,
+            "refs": [
+                {
+                    "geo": 19,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 17,
+                    "pos": "edge"
+                }
+            ],
+            "type": "internalAlignment"
+        },
+        {
+            "id": 52,
+            "refs": [
+                {
+                    "geo": 17,
+                    "pos": "end"
+                },
+                {
+                    "geo": 17,
+                    "pos": "start"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "driving": true,
+            "id": 53,
+            "labelDistance": -1.4010038472777353,
+            "labelPosition": 1.4299922851870974,
+            "refs": [
+                {
+                    "geo": 19,
+                    "pos": "end"
+                },
+                {
+                    "geo": 19,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 0.14
+        },
+        {
+            "id": 62,
+            "refs": [
+                {
+                    "geo": 23,
+                    "pos": "start"
+                },
+                {
+                    "geo": 17,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 63,
+            "refs": [
+                {
+                    "geo": 17,
+                    "pos": "end"
+                },
+                {
+                    "geo": 23,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 64,
+            "refs": [
+                {
+                    "geo": 23,
+                    "pos": "center"
+                },
+                {
+                    "geo": 18,
+                    "pos": "start"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "driving": true,
+            "id": 65,
+            "labelDistance": -3.965210128646646,
+            "labelPosition": 0.9763151495722582,
+            "refs": [
+                {
+                    "geo": 23,
+                    "pos": "center"
+                },
+                {
+                    "geo": 18,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 7.5
+        },
+        {
+            "id": 66,
+            "refs": [
+                {
+                    "geo": 23,
+                    "pos": "center"
+                },
+                {
+                    "geo": 17,
+                    "pos": "end"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 69,
+            "refs": [
+                {
+                    "geo": 23,
+                    "pos": "center"
+                },
+                {
+                    "geo": 9,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 70,
+            "labelDistance": 6.33939287582782,
+            "labelPosition": 2.8619858057867518,
+            "refs": [
+                {
+                    "geo": 24,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 3.5
+        },
+        {
+            "driving": true,
+            "id": 71,
+            "refs": [
+                {
+                    "geo": 25,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 3.5
+        },
+        {
+            "id": 72,
+            "refs": [
+                {
+                    "geo": 26,
+                    "pos": "start"
+                },
+                {
+                    "geo": 24,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 73,
+            "refs": [
+                {
+                    "geo": 27,
+                    "pos": "start"
+                },
+                {
+                    "geo": 25,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 74,
+            "refs": [
+                {
+                    "geo": 27,
+                    "pos": "end"
+                },
+                {
+                    "geo": 26,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 75,
+            "refs": [
+                {
+                    "geo": 27,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 76,
+            "refs": [
+                {
+                    "geo": 26,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 77,
+            "refs": [
+                {
+                    "geo": 26,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 27,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 78,
+            "refs": [
+                {
+                    "geo": 26,
+                    "pos": "end"
+                },
+                {
+                    "geo": 17,
+                    "pos": "start"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "driving": true,
+            "id": 79,
+            "labelDistance": 4.705636748071811,
+            "labelPosition": 0.5228437460147006,
+            "refs": [
+                {
+                    "geo": 26,
+                    "pos": "start"
+                },
+                {
+                    "geo": 26,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceX",
+            "value": 7
+        },
+        {
+            "driving": true,
+            "id": 80,
+            "refs": [
+                {
+                    "geo": 9,
+                    "pos": "center"
+                },
+                {
+                    "geo": 26,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 8
+        },
+        {
+            "driving": true,
+            "id": 81,
+            "labelDistance": -6.499511867083697,
+            "labelPosition": -0.5832519777213179,
+            "refs": [
+                {
+                    "geo": 28,
+                    "pos": "end"
+                },
+                {
+                    "geo": 28,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceY",
+            "value": 1
+        },
+        {
+            "driving": true,
+            "id": 82,
+            "refs": [
+                {
+                    "geo": 28,
+                    "pos": "start"
+                },
+                {
+                    "geo": 28,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceY",
+            "value": 1
+        },
+        {
+            "id": 84,
+            "refs": [
+                {
+                    "geo": 9,
+                    "pos": "center"
+                },
+                {
+                    "geo": 28,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 85,
+            "refs": [
+                {
+                    "geo": 28,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 12
+        },
+        {
+            "driving": true,
+            "id": 86,
+            "refs": [
+                {
+                    "geo": 29,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 2
+        },
+        {
+            "id": 91,
+            "refs": [
+                {
+                    "geo": 29,
+                    "pos": "center"
+                },
+                {
+                    "geo": 28,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 92,
+            "refs": [
+                {
+                    "geo": 30,
+                    "pos": "center"
+                },
+                {
+                    "geo": 28,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 93,
+            "refs": [
+                {
+                    "geo": 31,
+                    "pos": "center"
+                },
+                {
+                    "geo": 28,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 94,
+            "refs": [
+                {
+                    "geo": 33,
+                    "pos": "center"
+                },
+                {
+                    "geo": 28,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 95,
+            "refs": [
+                {
+                    "geo": 32,
+                    "pos": "center"
+                },
+                {
+                    "geo": 28,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 96,
+            "refs": [
+                {
+                    "geo": 34,
+                    "pos": "start"
+                },
+                {
+                    "geo": 28,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 97,
+            "refs": [
+                {
+                    "geo": 34,
+                    "pos": "end"
+                },
+                {
+                    "geo": 31,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 98,
+            "refs": [
+                {
+                    "geo": 35,
+                    "pos": "start"
+                },
+                {
+                    "geo": 31,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 99,
+            "refs": [
+                {
+                    "geo": 35,
+                    "pos": "end"
+                },
+                {
+                    "geo": 32,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 100,
+            "refs": [
+                {
+                    "geo": 36,
+                    "pos": "start"
+                },
+                {
+                    "geo": 32,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 101,
+            "refs": [
+                {
+                    "geo": 36,
+                    "pos": "end"
+                },
+                {
+                    "geo": 33,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 102,
+            "refs": [
+                {
+                    "geo": 37,
+                    "pos": "start"
+                },
+                {
+                    "geo": 33,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 103,
+            "refs": [
+                {
+                    "geo": 37,
+                    "pos": "end"
+                },
+                {
+                    "geo": 28,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 104,
+            "refs": [
+                {
+                    "geo": 37,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 36,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 105,
+            "refs": [
+                {
+                    "geo": 37,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 35,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 106,
+            "refs": [
+                {
+                    "geo": 37,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 34,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 107,
+            "refs": [
+                {
+                    "geo": 31,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 29,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 108,
+            "refs": [
+                {
+                    "geo": 31,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 32,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 109,
+            "refs": [
+                {
+                    "geo": 31,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 33,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 110,
+            "refs": [
+                {
+                    "geo": 31,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 30,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "alignment": "ellipseMajor",
+            "id": 111,
+            "refs": [
+                {
+                    "geo": 39,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 38,
+                    "pos": "edge"
+                }
+            ],
+            "type": "internalAlignment"
+        },
+        {
+            "alignment": "ellipseMinor",
+            "id": 112,
+            "refs": [
+                {
+                    "geo": 40,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 38,
+                    "pos": "edge"
+                }
+            ],
+            "type": "internalAlignment"
+        },
+        {
+            "alignment": "ellipseFocus1",
+            "id": 113,
+            "refs": [
+                {
+                    "geo": 41,
+                    "pos": "start"
+                },
+                {
+                    "geo": 38,
+                    "pos": "edge"
+                }
+            ],
+            "type": "internalAlignment"
+        },
+        {
+            "alignment": "ellipseFocus2",
+            "id": 114,
+            "refs": [
+                {
+                    "geo": 42,
+                    "pos": "start"
+                },
+                {
+                    "geo": 38,
+                    "pos": "edge"
+                }
+            ],
+            "type": "internalAlignment"
+        },
+        {
+            "id": 115,
+            "refs": [
+                {
+                    "geo": 39,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 116,
+            "refs": [
+                {
+                    "geo": 38,
+                    "pos": "center"
+                },
+                {
+                    "geo": 26,
+                    "pos": "end"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 123,
+            "refs": [
+                {
+                    "geo": 46,
+                    "pos": "center"
+                },
+                {
+                    "geo": 45,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 124,
+            "refs": [
+                {
+                    "geo": 46,
+                    "pos": "start"
+                },
+                {
+                    "geo": 46,
+                    "pos": "end"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 125,
+            "refs": [
+                {
+                    "geo": 45,
+                    "pos": "end"
+                },
+                {
+                    "geo": 45,
+                    "pos": "start"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 126,
+            "refs": [
+                {
+                    "geo": 47,
+                    "pos": "start"
+                },
+                {
+                    "geo": 46,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 127,
+            "refs": [
+                {
+                    "geo": 48,
+                    "pos": "end"
+                },
+                {
+                    "geo": 46,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 128,
+            "refs": [
+                {
+                    "geo": 45,
+                    "pos": "end"
+                },
+                {
+                    "geo": 48,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 129,
+            "refs": [
+                {
+                    "geo": 45,
+                    "pos": "start"
+                },
+                {
+                    "geo": 47,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 130,
+            "refs": [
+                {
+                    "geo": 45,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 47,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 131,
+            "refs": [
+                {
+                    "geo": 46,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 47,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 132,
+            "refs": [
+                {
+                    "geo": 48,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 46,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "driving": true,
+            "id": 137,
+            "labelDistance": 1.064301948163461,
+            "labelPosition": 0.3075819459430704,
+            "refs": [
+                {
+                    "geo": 39,
+                    "pos": "end"
+                },
+                {
+                    "geo": 39,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 22
+        },
+        {
+            "driving": true,
+            "id": 140,
+            "labelDistance": 15.976396397424395,
+            "labelPosition": -8.69598789283529,
+            "refs": [
+                {
+                    "geo": 40,
+                    "pos": "end"
+                },
+                {
+                    "geo": 40,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 1.3
+        },
+        {
+            "driving": true,
+            "id": 142,
+            "labelDistance": -5.847462117817287,
+            "labelPosition": -0.056381940829368205,
+            "refs": [
+                {
+                    "geo": 47,
+                    "pos": "center"
+                },
+                {
+                    "geo": 48,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceX",
+            "value": 30
+        },
+        {
+            "id": 143,
+            "refs": [
+                {
+                    "geo": 45,
+                    "pos": "center"
+                },
+                {
+                    "geo": 26,
+                    "pos": "end"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 144,
+            "refs": [
+                {
+                    "geo": 49,
+                    "pos": "start"
+                },
+                {
+                    "geo": 47,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 145,
+            "refs": [
+                {
+                    "geo": 50,
+                    "pos": "start"
+                },
+                {
+                    "geo": 48,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 146,
+            "refs": [
+                {
+                    "geo": 50,
+                    "pos": "end"
+                },
+                {
+                    "geo": 49,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 147,
+            "refs": [
+                {
+                    "geo": 49,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 50,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 148,
+            "refs": [
+                {
+                    "geo": 49,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "driving": true,
+            "id": 149,
+            "labelDistance": 23.36474885286445,
+            "labelPosition": 0.6799872254368893,
+            "refs": [
+                {
+                    "geo": 26,
+                    "pos": "end"
+                },
+                {
+                    "geo": 49,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 14
+        },
+        {
+            "id": 150,
+            "refs": [
+                {
+                    "geo": 51,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 151,
+            "refs": [
+                {
+                    "geo": 51,
+                    "pos": "end"
+                },
+                {
+                    "geo": 45,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 152,
+            "refs": [
+                {
+                    "geo": 51,
+                    "pos": "start"
+                },
+                {
+                    "geo": 46,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "driving": true,
+            "id": 153,
+            "refs": [
+                {
+                    "geo": 51,
+                    "pos": "end"
+                },
+                {
+                    "geo": 51,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 5
+        },
+        {
+            "driving": true,
+            "id": 154,
+            "refs": [
+                {
+                    "geo": 51,
+                    "pos": "start"
+                },
+                {
+                    "geo": 48,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 2.5
+        },
+        {
+            "id": 155,
+            "refs": [
+                {
+                    "geo": 51,
+                    "pos": "end"
+                },
+                {
+                    "geo": 26,
+                    "pos": "end"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 254,
+            "refs": [
+                {
+                    "geo": 91,
+                    "pos": "start"
+                },
+                {
+                    "geo": 91,
+                    "pos": "end"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 255,
+            "refs": [
+                {
+                    "geo": 92,
+                    "pos": "end"
+                },
+                {
+                    "geo": 92,
+                    "pos": "start"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "driving": true,
+            "id": 272,
+            "labelDistance": -11.633956407267306,
+            "labelPosition": -0.9789602329418301,
+            "refs": [
+                {
+                    "geo": 92,
+                    "pos": "end"
+                },
+                {
+                    "geo": 92,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceY",
+            "value": 18
+        },
+        {
+            "id": 292,
+            "refs": [
+                {
+                    "geo": 101,
+                    "pos": "end"
+                },
+                {
+                    "geo": 102,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 293,
+            "refs": [
+                {
+                    "geo": 102,
+                    "pos": "end"
+                },
+                {
+                    "geo": 103,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 296,
+            "refs": [
+                {
+                    "geo": 102,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 297,
+            "refs": [
+                {
+                    "geo": 101,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 298,
+            "refs": [
+                {
+                    "geo": 103,
+                    "pos": "edge"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 299,
+            "refs": [
+                {
+                    "geo": 103,
+                    "pos": "end"
+                },
+                {
+                    "geo": 91,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 300,
+            "refs": [
+                {
+                    "geo": 101,
+                    "pos": "start"
+                },
+                {
+                    "geo": 92,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 301,
+            "labelDistance": -1.9569940620274338,
+            "labelPosition": -0.5018245292197605,
+            "refs": [
+                {
+                    "geo": 102,
+                    "pos": "end"
+                },
+                {
+                    "geo": 102,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 22
+        },
+        {
+            "id": 302,
+            "refs": [
+                {
+                    "geo": 104,
+                    "pos": "start"
+                },
+                {
+                    "geo": 91,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 303,
+            "refs": [
+                {
+                    "geo": 104,
+                    "pos": "end"
+                },
+                {
+                    "geo": 92,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 304,
+            "refs": [
+                {
+                    "geo": 104,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "driving": true,
+            "id": 306,
+            "refs": [
+                {
+                    "geo": 91,
+                    "pos": "center"
+                },
+                {
+                    "geo": 91,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceX",
+            "value": 20
+        },
+        {
+            "driving": true,
+            "id": 307,
+            "refs": [
+                {
+                    "geo": 92,
+                    "pos": "start"
+                },
+                {
+                    "geo": 92,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceX",
+            "value": 20
+        },
+        {
+            "driving": true,
+            "id": 308,
+            "refs": [
+                {
+                    "geo": 102,
+                    "pos": "end"
+                },
+                {
+                    "geo": 91,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 22
+        },
+        {
+            "driving": true,
+            "id": 309,
+            "labelDistance": 3.1681120335497894,
+            "labelPosition": 49.424665461112866,
+            "refs": [
+                {
+                    "geo": 102,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceX",
+            "value": 129.01922133908528
+        },
+        {
+            "driving": true,
+            "id": 310,
+            "labelDistance": 1e-06,
+            "labelPosition": 25.415829207262703,
+            "refs": [
+                {
+                    "geo": 102,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 154.31960206532457
+        },
+        {
+            "id": 311,
+            "refs": [
+                {
+                    "geo": 103,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 101,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "driving": true,
+            "id": 312,
+            "labelDistance": 11.83848337429825,
+            "labelPosition": 1.386325179895806,
+            "refs": [
+                {
+                    "geo": 51,
+                    "pos": "start"
+                },
+                {
+                    "geo": 38,
+                    "pos": "center"
+                }
+            ],
+            "type": "distanceY",
+            "value": 19.493539
+        },
+        {
+            "id": 313,
+            "refs": [
+                {
+                    "geo": 106,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 25,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 314,
+            "refs": [
+                {
+                    "geo": 105,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 24,
+                    "pos": "edge"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 315,
+            "refs": [
+                {
+                    "geo": 107,
+                    "pos": "start"
+                },
+                {
+                    "geo": 24,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 316,
+            "refs": [
+                {
+                    "geo": 107,
+                    "pos": "end"
+                },
+                {
+                    "geo": 105,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 317,
+            "refs": [
+                {
+                    "geo": 108,
+                    "pos": "start"
+                },
+                {
+                    "geo": 25,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 318,
+            "refs": [
+                {
+                    "geo": 108,
+                    "pos": "end"
+                },
+                {
+                    "geo": 106,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 319,
+            "refs": [
+                {
+                    "geo": 108,
+                    "pos": "edge"
+                }
+            ],
+            "type": "angle",
+            "value": -0.7853981633974483
+        },
+        {
+            "driving": true,
+            "id": 320,
+            "refs": [
+                {
+                    "geo": 107,
+                    "pos": "edge"
+                }
+            ],
+            "type": "angle",
+            "value": -0.7853981633974483
+        },
+        {
+            "id": 321,
+            "refs": [
+                {
+                    "geo": 105,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 106,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "driving": true,
+            "id": 322,
+            "refs": [
+                {
+                    "geo": 105,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 2.5
+        }
+    ],
+    "exportSettings": {
+        "includeConstruction": false,
+        "includeHidden": false,
+        "margin": 1,
+        "mergePaths": true,
+        "points": true,
+        "stroke": "#000000",
+        "strokeWidth": 0.5
+    },
+    "geometry": [
+        {
+            "center": [
+                140,
+                40
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 1,
+            "r": 40,
+            "type": "circle"
+        },
+        {
+            "construction": false,
+            "degree": 3,
+            "group": 1,
+            "id": 2,
+            "knots": [
+                0,
+                1
+            ],
+            "mults": [
+                4,
+                4
+            ],
+            "periodic": false,
+            "poles": [
+                [
+                    2.748085662701823e-25,
+                    20
+                ],
+                [
+                    100,
+                    3.5
+                ],
+                [
+                    180,
+                    3.5
+                ],
+                [
+                    280,
+                    35
+                ]
+            ],
+            "type": "bspline",
+            "weights": [
+                1,
+                1,
+                1,
+                1
+            ]
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 3,
+            "p1": [
+                2.748085662701823e-25,
+                20
+            ],
+            "p2": [
+                2.748085662701823e-25,
+                -40
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 4,
+            "p1": [
+                280,
+                35
+            ],
+            "p2": [
+                280,
+                -40
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 5,
+            "p1": [
+                280,
+                -40
+            ],
+            "p2": [
+                2.748085662701823e-25,
+                -40
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 6,
+            "p1": [
+                100,
+                40
+            ],
+            "p2": [
+                100,
+                3.5
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 7,
+            "p1": [
+                180,
+                3.5
+            ],
+            "p2": [
+                180,
+                40
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                140,
+                95
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 8,
+            "r": 30,
+            "type": "circle"
+        },
+        {
+            "center": [
+                140,
+                135
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 9,
+            "r": 20,
+            "type": "circle"
+        },
+        {
+            "center": [
+                140,
+                107.5
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 10,
+            "r": 3,
+            "type": "circle"
+        },
+        {
+            "center": [
+                140,
+                97.5
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 11,
+            "r": 3,
+            "type": "circle"
+        },
+        {
+            "center": [
+                140,
+                87.5
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 12,
+            "r": 3,
+            "type": "circle"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 13,
+            "p1": [
+                140,
+                107.5
+            ],
+            "p2": [
+                140,
+                97.5
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 14,
+            "p1": [
+                140,
+                97.5
+            ],
+            "p2": [
+                140,
+                87.5
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 15,
+            "p1": [
+                140,
+                107.5
+            ],
+            "p2": [
+                140,
+                115
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 16,
+            "p1": [
+                140,
+                87.5
+            ],
+            "p2": [
+                140,
+                80
+            ],
+            "type": "line"
+        },
+        {
+            "angle": 3.141592653589793,
+            "construction": false,
+            "endParam": 2.068429355815665,
+            "focalLength": 0.13999999999998636,
+            "group": 1,
+            "id": 17,
+            "startParam": -2.068429355815665,
+            "type": "arcOfParabola",
+            "vertex": [
+                147.64,
+                135
+            ]
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 18,
+            "p": [
+                147.5,
+                135
+            ],
+            "type": "point"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 19,
+            "p1": [
+                147.64,
+                135
+            ],
+            "p2": [
+                147.5,
+                135
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                140,
+                135
+            ],
+            "construction": false,
+            "endAngle": 4.712388980384695,
+            "group": 1,
+            "id": 23,
+            "r": 2.0684293558156543,
+            "startAngle": 1.570796326794891,
+            "type": "arc"
+        },
+        {
+            "center": [
+                133,
+                143
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 24,
+            "r": 3.5,
+            "type": "circle"
+        },
+        {
+            "center": [
+                147,
+                143
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 25,
+            "r": 3.5,
+            "type": "circle"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 26,
+            "p1": [
+                133,
+                143
+            ],
+            "p2": [
+                140,
+                143
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 27,
+            "p1": [
+                147,
+                143
+            ],
+            "p2": [
+                140,
+                143
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                140,
+                135
+            ],
+            "construction": true,
+            "endAngle": -0.08343008661061543,
+            "group": 1,
+            "id": 28,
+            "r": 12,
+            "startAngle": -3.058162566979177,
+            "type": "arc"
+        },
+        {
+            "center": [
+                128.0417392568986,
+                134
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 29,
+            "r": 2,
+            "type": "circle"
+        },
+        {
+            "center": [
+                151.9582607431014,
+                134
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 30,
+            "r": 2,
+            "type": "circle"
+        },
+        {
+            "center": [
+                131.87596159536403,
+                126.16823913367215
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 31,
+            "r": 2,
+            "type": "circle"
+        },
+        {
+            "center": [
+                140,
+                123
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 32,
+            "r": 2,
+            "type": "circle"
+        },
+        {
+            "center": [
+                148.12403840463597,
+                126.16823913367215
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 33,
+            "r": 2,
+            "type": "circle"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 34,
+            "p1": [
+                128.0417392568986,
+                134
+            ],
+            "p2": [
+                131.87596159536403,
+                126.16823913367215
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 35,
+            "p1": [
+                131.87596159536403,
+                126.16823913367215
+            ],
+            "p2": [
+                140,
+                123
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 36,
+            "p1": [
+                140,
+                123
+            ],
+            "p2": [
+                148.12403840463597,
+                126.16823913367215
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 37,
+            "p1": [
+                148.12403840463597,
+                126.16823913367215
+            ],
+            "p2": [
+                151.9582607431014,
+                134
+            ],
+            "type": "line"
+        },
+        {
+            "angle": 0,
+            "center": [
+                140,
+                176.34204067977777
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 38,
+            "majorRadius": 11.000000000000005,
+            "minorRadius": 0.6499999999999903,
+            "type": "ellipse"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 39,
+            "p1": [
+                151,
+                176.34204067977777
+            ],
+            "p2": [
+                129,
+                176.34204067977777
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 40,
+            "p1": [
+                140,
+                176.99204067977777
+            ],
+            "p2": [
+                140,
+                175.6920406797778
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 41,
+            "p": [
+                150.98077866091472,
+                176.34204067977777
+            ],
+            "type": "point"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 42,
+            "p": [
+                129.01922133908528,
+                176.34204067977777
+            ],
+            "type": "point"
+        },
+        {
+            "center": [
+                140,
+                198.10309078105496
+            ],
+            "construction": false,
+            "endAngle": -1.2208778967755347,
+            "group": 1,
+            "id": 45,
+            "r": 46.25458910127719,
+            "startAngle": -1.9207147568142584,
+            "type": "arc"
+        },
+        {
+            "center": [
+                140,
+                198.10309078105496
+            ],
+            "construction": false,
+            "endAngle": -1.2208779003791663,
+            "group": 1,
+            "id": 46,
+            "r": 41.25458910127719,
+            "startAngle": -1.9207147532106248,
+            "type": "arc"
+        },
+        {
+            "center": [
+                125.00000014446805,
+                157
+            ],
+            "construction": false,
+            "endAngle": 4.362470514172162,
+            "group": 1,
+            "id": 47,
+            "r": 2.5000000000000027,
+            "startAngle": 1.2208778735021397,
+            "type": "arc"
+        },
+        {
+            "center": [
+                155.00000014446806,
+                157.0000001054432
+            ],
+            "construction": false,
+            "endAngle": 1.9207149031175927,
+            "group": 1,
+            "id": 48,
+            "r": 2.499999999999997,
+            "startAngle": -1.2208779836123382,
+            "type": "arc"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 49,
+            "p1": [
+                125.00000014446805,
+                157
+            ],
+            "p2": [
+                140.00000014446806,
+                157
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 50,
+            "p1": [
+                155.00000014446806,
+                157.0000001054432
+            ],
+            "p2": [
+                140.00000014446806,
+                157
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 51,
+            "p1": [
+                140,
+                156.84850167977777
+            ],
+            "p2": [
+                140,
+                151.84850167977777
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                109.01922133908528,
+                167.31960206532457
+            ],
+            "construction": false,
+            "endAngle": 0.4228539261329373,
+            "group": 2,
+            "id": 91,
+            "r": 21.93171219946128,
+            "startAngle": -0.4228539261329373,
+            "type": "arc"
+        },
+        {
+            "center": [
+                171.01922133908528,
+                167.31960206532457
+            ],
+            "construction": false,
+            "endAngle": 3.564446579722734,
+            "group": 2,
+            "id": 92,
+            "r": 21.931712199461302,
+            "startAngle": 2.7187387274568526,
+            "type": "arc"
+        },
+        {
+            "construction": false,
+            "group": 2,
+            "id": 101,
+            "p1": [
+                151.01922133908528,
+                158.31960206532457
+            ],
+            "p2": [
+                151.01922133908528,
+                154.31960206532457
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 2,
+            "id": 102,
+            "p1": [
+                151.01922133908528,
+                154.31960206532457
+            ],
+            "p2": [
+                129.01922133908528,
+                154.31960206532457
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 2,
+            "id": 103,
+            "p1": [
+                129.01922133908528,
+                154.31960206532457
+            ],
+            "p2": [
+                129.01922133908528,
+                158.31960206532457
+            ],
+            "type": "line"
+        },
+        {
+            "construction": false,
+            "group": 2,
+            "id": 104,
+            "p1": [
+                129.01922133908528,
+                176.31960206532457
+            ],
+            "p2": [
+                151.01922133908528,
+                176.31960206532457
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                133.70710678118658,
+                142.29289321881342
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 105,
+            "r": 2.5,
+            "type": "circle"
+        },
+        {
+            "center": [
+                147.70710678118658,
+                142.29289321881342
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 106,
+            "r": 2.5,
+            "type": "circle"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 107,
+            "p1": [
+                133,
+                143
+            ],
+            "p2": [
+                133.70710678118658,
+                142.29289321881342
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 1,
+            "id": 108,
+            "p1": [
+                147,
+                143
+            ],
+            "p2": [
+                147.70710678118658,
+                142.29289321881342
+            ],
+            "type": "line"
+        }
+    ],
+    "groups": [
+        {
+            "id": 1,
+            "name": "Snowman"
+        },
+        {
+            "id": 2,
+            "name": "hatmiddle"
+        }
+    ],
+    "parameters": [
+    ],
+    "units": "mm",
+    "view": {
+        "center": [
+            137.82869782260858,
+            148.71308940304178
+        ],
+        "zoom": 13.209002857050368
+    }
+}

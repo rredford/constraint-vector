@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Constraint Vector sketch (.cov). Other programs use ".cov" too (code coverage data, old
+     Windows fax cover pages), and none of them registers it with shared-mime-info. Our files are
+     JSON starting with {"format": "constraint-vector", ...}, so the content check below tells them
+     apart even where another type claims *.cov. -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-constraint-vector">
+    <comment>Constraint Vector sketch</comment>
+    <sub-class-of type="application/json"/>
+    <generic-icon name="image-x-generic"/>
+    <glob pattern="*.cov" weight="60"/>
+    <magic priority="80">
+      <match type="string" value="&quot;format&quot;: &quot;constraint-vector&quot;" offset="0:64"/>
+      <match type="string" value="&quot;format&quot;:&quot;constraint-vector&quot;" offset="0:64"/>
+    </magic>
+  </mime-type>
+</mime-info>

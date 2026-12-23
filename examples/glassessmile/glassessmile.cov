@@ -1,0 +1,618 @@
+{
+    "format": "constraint-vector",
+    "version": 1,
+    "activeGroup": 3,
+    "constraints": [
+        {
+            "id": 2,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 3,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 4,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "end"
+                },
+                {
+                    "geo": 3,
+                    "pos": "edge"
+                }
+            ],
+            "type": "pointOnObject"
+        },
+        {
+            "id": 5,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "center"
+                },
+                {
+                    "geo": 2,
+                    "pos": "center"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 6,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "center"
+                },
+                {
+                    "geo": -1,
+                    "pos": "start"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 7,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 3,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "driving": true,
+            "id": 8,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 20
+        },
+        {
+            "driving": true,
+            "id": 9,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "start"
+                },
+                {
+                    "geo": 5,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceX",
+            "value": 20
+        },
+        {
+            "id": 10,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "edge"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 11,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "end"
+                },
+                {
+                    "geo": 5,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 12,
+            "refs": [
+                {
+                    "geo": 1,
+                    "pos": "end"
+                },
+                {
+                    "geo": -1,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 13,
+            "refs": [
+                {
+                    "geo": 5,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 1,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "id": 14,
+            "refs": [
+                {
+                    "geo": 3,
+                    "pos": "center"
+                },
+                {
+                    "geo": 7,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 15,
+            "refs": [
+                {
+                    "geo": 2,
+                    "pos": "center"
+                },
+                {
+                    "geo": 6,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 16,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "edge"
+                },
+                {
+                    "geo": 7,
+                    "pos": "edge"
+                }
+            ],
+            "type": "equal"
+        },
+        {
+            "driving": true,
+            "id": 17,
+            "refs": [
+                {
+                    "geo": 6,
+                    "pos": "edge"
+                }
+            ],
+            "type": "radius",
+            "value": 18
+        },
+        {
+            "id": 18,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "start"
+                },
+                {
+                    "geo": 9,
+                    "pos": "end"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 19,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "end"
+                },
+                {
+                    "geo": 10,
+                    "pos": "start"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 20,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "center"
+                },
+                {
+                    "geo": 11,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 21,
+            "refs": [
+                {
+                    "geo": 11,
+                    "pos": "start"
+                },
+                {
+                    "geo": 9,
+                    "pos": "start"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 22,
+            "refs": [
+                {
+                    "geo": 11,
+                    "pos": "end"
+                },
+                {
+                    "geo": 10,
+                    "pos": "end"
+                }
+            ],
+            "type": "tangent"
+        },
+        {
+            "id": 23,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "center"
+                },
+                {
+                    "geo": 3,
+                    "pos": "center"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 24,
+            "refs": [
+                {
+                    "geo": 9,
+                    "pos": "center"
+                },
+                {
+                    "geo": 2,
+                    "pos": "center"
+                }
+            ],
+            "type": "vertical"
+        },
+        {
+            "id": 25,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "center"
+                },
+                {
+                    "geo": 9,
+                    "pos": "center"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 26,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "center"
+                },
+                {
+                    "geo": 8,
+                    "pos": "center"
+                }
+            ],
+            "type": "horizontal"
+        },
+        {
+            "id": 29,
+            "refs": [
+                {
+                    "geo": 13,
+                    "pos": "start"
+                },
+                {
+                    "geo": 12,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 30,
+            "refs": [
+                {
+                    "geo": 12,
+                    "pos": "start"
+                },
+                {
+                    "geo": 9,
+                    "pos": "start"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 31,
+            "refs": [
+                {
+                    "geo": 13,
+                    "pos": "end"
+                },
+                {
+                    "geo": 10,
+                    "pos": "end"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "id": 32,
+            "refs": [
+                {
+                    "geo": 12,
+                    "pos": "end"
+                },
+                {
+                    "geo": 8,
+                    "pos": "center"
+                }
+            ],
+            "type": "coincident"
+        },
+        {
+            "driving": true,
+            "id": 33,
+            "refs": [
+                {
+                    "geo": 8,
+                    "pos": "center"
+                },
+                {
+                    "geo": 1,
+                    "pos": "end"
+                }
+            ],
+            "type": "distanceY",
+            "value": 35
+        },
+        {
+            "driving": true,
+            "id": 34,
+            "refs": [
+                {
+                    "geo": 10,
+                    "pos": "center"
+                },
+                {
+                    "geo": 10,
+                    "pos": "start"
+                }
+            ],
+            "type": "distanceX",
+            "value": 6
+        }
+    ],
+    "exportSettings": {
+    },
+    "geometry": [
+        {
+            "construction": false,
+            "group": 1,
+            "id": 1,
+            "p1": [
+                -10,
+                0
+            ],
+            "p2": [
+                0,
+                0
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                -30,
+                0
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 2,
+            "r": 20,
+            "type": "circle"
+        },
+        {
+            "center": [
+                30,
+                0
+            ],
+            "construction": false,
+            "group": 1,
+            "id": 3,
+            "r": 20,
+            "type": "circle"
+        },
+        {
+            "construction": false,
+            "group": 1,
+            "id": 5,
+            "p1": [
+                0,
+                0
+            ],
+            "p2": [
+                10,
+                0
+            ],
+            "type": "line"
+        },
+        {
+            "center": [
+                -30,
+                0
+            ],
+            "construction": false,
+            "group": 2,
+            "id": 6,
+            "r": 18,
+            "type": "circle"
+        },
+        {
+            "center": [
+                30,
+                0
+            ],
+            "construction": false,
+            "group": 2,
+            "id": 7,
+            "r": 18,
+            "type": "circle"
+        },
+        {
+            "center": [
+                3.3653634600533247e-15,
+                -35
+            ],
+            "construction": false,
+            "endAngle": -8.573394890051958e-18,
+            "group": 3,
+            "id": 8,
+            "r": 36,
+            "startAngle": -3.141592653589793,
+            "type": "arc"
+        },
+        {
+            "center": [
+                -30,
+                -35
+            ],
+            "construction": false,
+            "endAngle": 3.141592653589793,
+            "group": 3,
+            "id": 9,
+            "r": 6,
+            "startAngle": -3.900733073657724e-16,
+            "type": "arc"
+        },
+        {
+            "center": [
+                30,
+                -35
+            ],
+            "construction": false,
+            "endAngle": 3.1415926535897927,
+            "group": 3,
+            "id": 10,
+            "r": 5.9999999999999964,
+            "startAngle": 2.3986218389844047e-16,
+            "type": "arc"
+        },
+        {
+            "center": [
+                3.3653634600533247e-15,
+                -35
+            ],
+            "construction": false,
+            "endAngle": 4.758769572587201e-17,
+            "group": 3,
+            "id": 11,
+            "r": 24.000000000000004,
+            "startAngle": -3.141592653589793,
+            "type": "arc"
+        },
+        {
+            "construction": true,
+            "group": 3,
+            "id": 12,
+            "p1": [
+                -24,
+                -35
+            ],
+            "p2": [
+                3.3653634600533247e-15,
+                -35
+            ],
+            "type": "line"
+        },
+        {
+            "construction": true,
+            "group": 3,
+            "id": 13,
+            "p1": [
+                3.3653634600533247e-15,
+                -35
+            ],
+            "p2": [
+                24.000000000000007,
+                -35
+            ],
+            "type": "line"
+        }
+    ],
+    "groups": [
+        {
+            "edit": false,
+            "id": 1,
+            "name": "Sketch"
+        },
+        {
+            "edit": false,
+            "id": 2,
+            "name": "lens"
+        },
+        {
+            "edit": false,
+            "id": 3,
+            "name": "mouth"
+        }
+    ],
+    "parameters": [
+    ],
+    "units": "mm",
+    "view": {
+        "center": [
+            -2.5268338590287294,
+            -21.465442444234263
+        ],
+        "zoom": 8.213300894968283
+    }
+}
