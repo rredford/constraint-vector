@@ -1,7 +1,7 @@
 # Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later
 # SPDX-FileCopyrightText: 2026 rredford
 cmake_minimum_required(VERSION 3.16)
-project(ConstraintVector VERSION 0.40.0 LANGUAGES CXX)
+project(ConstraintVector VERSION 0.40.1 LANGUAGES CXX)
 add_compile_definitions(CV_VERSION="${PROJECT_VERSION}")
 
 set(CMAKE_CXX_STANDARD 20)

@@ -310,3 +310,9 @@ cov follows FreeCAD's main branch (after 26.3) in these points, so here it diffe
 - **Text dialog** (828b41a719): "Text", "Font" and "Size by: Height / Width". Difference: the text box stays multi-line (cov's texts may have several lines), so it has no clear button.
 - Points dropped after a small drag stay where they are let go (4223af9208, #32596): cov always worked so.
 Also in m36, a 26.3 behaviour cov lacked: Perpendicular of a line and an arc of hyperbola or parabola goes through a new point on both, as for ellipses.
+
+## m40b: B-spline curvature combs
+FreeCAD scales every comb by one factor, the largest over all B-splines (half a spline's largest distance from its control points' centre over its largest curvature), and draws 64 teeth per span. With many splines this gave some combs teeth thousands of pixels long, which covered the drawing and made each repaint take ~0.4 s (face2: 34 splines). cov differs:
+- **Each spline's comb has its own scale**, so its longest tooth is half that spline's size. On a single spline the comb looks as in FreeCAD; between splines, tooth lengths are no longer comparable.
+- **16 teeth per control point** (64 for 4 or fewer), FreeCAD's sampling for the scale, instead of 64 per span.
+Not visible: combs are kept per spline until the spline changes, and teeth are cut to the window before drawing. face2 with combs repaints in ~20 ms instead of ~410 ms. The same change for FreeCAD is on the user's fork, branch `sketcher-comb-scale`.

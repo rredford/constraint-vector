@@ -1031,6 +1031,41 @@ int main(int argc, char **argv)
         r.v->setBSplineInfo(SketchView::InfoDegree | SketchView::InfoPolygon | SketchView::InfoComb | SketchView::InfoMultiplicity | SketchView::InfoWeight);
         shot(r.v, "bspline_overlays");
     }
+    {   // combs: each spline scaled on its own (longest tooth = half its largest distance from its
+        // control points' centre), 16 teeth per control point, redone when the spline changes
+        Rig r(0, noSnap());
+        auto spline = [&](QVector<QPointF> poles) {
+            Geo g; g.type = Geo::BSpline; g.degree = 3; g.poles = poles;
+            const int spans = poles.size() - 3;
+            for (int i = 0; i <= spans; ++i) { g.knots << double(i); g.mults << (i == 0 || i == spans ? 4 : 1); }
+            return r.sk.add(g);
+        };
+        const int sharp = spline({{0, 0}, {5, 40}, {10, -40}, {15, 40}, {20, 0}});
+        const int flat = spline({{0, 80}, {30, 81}, {60, 81}, {90, 81}, {120, 82}, {150, 80}});
+        r.v->syncFromSketch();
+        r.v->setBSplineInfo(SketchView::InfoComb);
+        r.v->grab();
+        auto longest = [&](int id) { double m = 0; for (const QLineF &l : r.v->combTeeth().value(id)) m = std::max(m, l.length()); return m; };
+        auto reach = [&](int id) {   // half the largest distance from the control points' centre
+            const Geo &g = *r.sk.find(id); QPointF mid; for (QPointF q : g.poles) mid += q; mid /= g.poles.size();
+            double m = 0; for (const QLineF &l : r.v->combTeeth().value(id)) m = std::max(m, QLineF(l.p1(), mid).length());
+            return m / 2;
+        };
+        CHECK(r.v->combTeeth().value(sharp).size() == 5 * 16 && r.v->combTeeth().value(flat).size() == 6 * 16, "teeth: %d, %d",
+              int(r.v->combTeeth().value(sharp).size()), int(r.v->combTeeth().value(flat).size()));
+        CHECK(std::abs(longest(sharp) - reach(sharp)) < 1e-6 && std::abs(longest(flat) - reach(flat)) < 1e-6,
+              "each comb on its own scale: %g/%g, %g/%g", longest(sharp), reach(sharp), longest(flat), reach(flat));
+        r.sk.find(sharp)->poles[1] = {5, 20};
+        r.v->grab();
+        CHECK(std::abs(longest(sharp) - reach(sharp)) < 1e-6 && near(r.v->combTeeth().value(sharp).value(0).p1(), {0, 0}), "redone after a change");
+        r.sk.remove(flat);
+        r.v->syncFromSketch();
+        r.v->grab();
+        CHECK(!r.v->combTeeth().contains(flat), "a deleted spline's comb is dropped");
+        r.v->setBSplineInfo(0);
+        r.v->grab();
+        CHECK(r.v->combTeeth().isEmpty(), "combs off, none kept");
+    }
     {   // convert an arc (same id), then join it to a line that ends where the arc starts
         Rig r(0, noSnap());
         Geo a; a.type = Geo::Arc; a.center = {0, 0}; a.r = 10; a.a0 = 0; a.a1 = M_PI / 2;

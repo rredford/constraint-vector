@@ -273,6 +273,12 @@ private:
     QVector<int> m_xfIds;           // Translate / Rotate / Scale: the elements
     int m_xfCopies = 0, m_xfRows = 1;
     int m_bsInfo = InfoDegree | InfoPolygon | InfoComb | InfoMultiplicity | InfoWeight;
+    // Curvature combs, kept per B-spline until it changes; the key is a hash of the spline's shape.
+    struct CombCache { size_t key = 0; double scale = 0; QVector<QPointF> at, curv; };
+    QHash<int, CombCache> m_combCache;
+public:
+    QHash<int, QVector<QLineF>> combTeeth() const;   // the last painted combs (sketch coordinates), for tests
+private:
     void paintBSplineInfo(QPainter &p, const QTransform &t);
     bool m_xfEqual = false, m_scaleKeep = false;
     bool xfSpec(bool withCursor, struct TransformSpecOut *out) const;

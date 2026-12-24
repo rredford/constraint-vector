@@ -377,17 +377,19 @@ static void rectSpecFrom(int method, bool rounded, bool frame, const QVector<QPo
 }
 
 // FreeCAD's B-spline information layer: degree (at the control points' centre), knot multiplicity
-// "(m)" at each knot, weights "[w]" at the control points, and the curvature comb (64 teeth per
-// span, scaled as FreeCAD: half the largest distance from the control points' centre over the
-// largest curvature, over all B-splines).
+// "(m)" at each knot, weights "[w]" at the control points, and the curvature comb. Two differences
+// from FreeCAD keep large drawings responsive (docs/freecad-differences.md): each spline's comb is
+// scaled on its own (half the spline's largest distance from its control points' centre over its
+// largest curvature; FreeCAD uses the largest scale of all splines, which gave other splines teeth
+// thousands of pixels long), and it has 16 teeth per control point (FreeCAD's sampling for the
+// scale; FreeCAD draws 64 per span). Combs are kept per spline until the spline changes.
 void SketchView::paintBSplineInfo(QPainter &p, const QTransform &t)
 {
+    if (!(m_bsInfo & InfoComb)) m_combCache.clear();
     if (!(m_bsInfo & (InfoDegree | InfoComb | InfoMultiplicity | InfoWeight))) return;
     QFont f = font(); f.setPointSizeF(S().numberTextPt);
     p.setFont(f);
-    struct Tooth { QPointF at, tip; };
-    QVector<QVector<Tooth>> combs;
-    double scale = 0;
+    QSet<int> combIds;   // the B-splines whose combs are drawn
     for (const Geo &g : m_sketch->geometry) {
         if (g.type != Geo::BSpline || g.poles.size() < 2 || !m_sketch->isVisible(g.id) || g.knots.size() < 2) continue;
         QPointF mid;
@@ -403,36 +405,83 @@ void SketchView::paintBSplineInfo(QPainter &p, const QTransform &t)
         if ((m_bsInfo & InfoWeight) && Curves::isRational(g))
             for (int i = 0; i < g.poles.size(); ++i) p.drawText(t.map(g.poles[i]) + QPointF(4, -4), QString("[%1]").arg(g.weights.value(i, 1), 0, 'g', 4));
         if (!(m_bsInfo & InfoComb)) continue;
-        QVector<Tooth> comb;
+        combIds << g.id;
+        size_t key = qHash(g.degree) ^ (size_t(g.periodic) << 1);   // the spline's shape
+        auto mix = [&key](double v) { key ^= qHash(v) + 0x9e3779b97f4a7c15ULL + (key << 6) + (key >> 2); };
+        for (QPointF q : g.poles) { mix(q.x()); mix(q.y()); }
+        for (double w : g.weights) mix(w);
+        for (double k : g.knots) mix(k);
+        for (int m : g.mults) mix(m);
+        CombCache &cc = m_combCache[g.id];
+        if (cc.key == key && !cc.at.isEmpty()) continue;
+        cc = CombCache();
+        cc.key = key;
+        const int spans = g.knots.size() - 1;
+        const int per = std::max(2, int(std::ceil((g.poles.size() > 4 ? g.poles.size() * 16 : 64) / double(spans))));
+        cc.at.reserve(spans * per);
+        cc.curv.reserve(spans * per);
         double maxCurv = 0, maxDist = 0;
-        for (int k = 0; k + 1 < g.knots.size(); ++k) {
+        for (int k = 0; k < spans; ++k) {
             const double a = g.knots[k], b = g.knots[k + 1], e = 1e-9 * (b - a);
-            for (int i = 0; i < 64; ++i) {
-                const double u = a + e + (b - a - 2 * e) * i / 63.0, h = (b - a) * 1e-4;
+            for (int i = 0; i < per; ++i) {
+                const double u = a + e + (b - a - 2 * e) * i / double(per - 1), h = (b - a) * 1e-4;
+                const double u0 = std::max(u - h, a + e), u1 = std::min(u + h, b - e);
                 const QPointF d1 = Curves::derivative(g, u);
-                const QPointF d2 = (Curves::derivative(g, std::min(u + h, b - e)) - Curves::derivative(g, std::max(u - h, a + e))) / (std::min(u + h, b - e) - std::max(u - h, a + e));
+                const QPointF d2 = (Curves::derivative(g, u1) - Curves::derivative(g, u0)) / (u1 - u0);
                 const double v = std::hypot(d1.x(), d1.y());
                 const double kappa = v > 1e-12 ? (d1.x() * d2.y() - d1.y() * d2.x()) / (v * v * v) : 0;   // signed
                 const QPointF at = Curves::value(g, u), left = v > 1e-12 ? QPointF(-d1.y() / v, d1.x() / v) : QPointF();
-                comb << Tooth{at, left * kappa};   // tip = at - scale * this (the convex side)
+                cc.at << at;
+                cc.curv << left * kappa;   // tip = at - scale * this (the convex side)
                 maxCurv = std::max(maxCurv, std::abs(kappa));
                 maxDist = std::max(maxDist, QLineF(at, mid).length());
             }
         }
-        if (maxCurv > 0) scale = std::max(scale, 0.5 * maxDist / maxCurv);
-        combs << comb;
+        cc.scale = maxCurv > 0 ? 0.5 * maxDist / maxCurv : 0;
     }
-    QColor cc = S().constraintNumber; cc.setAlpha(120);
-    p.setPen(QPen(cc, 1));
-    for (const QVector<Tooth> &comb : combs) {
-        QPolygonF ends;
-        for (const Tooth &th : comb) {
-            const QPointF tip = th.at - scale * th.tip;
-            p.drawLine(t.map(th.at), t.map(tip));
-            ends << t.map(tip);
+    for (auto it = m_combCache.begin(); it != m_combCache.end();)   // splines deleted or hidden
+        it = combIds.contains(it.key()) ? std::next(it) : m_combCache.erase(it);
+    if (combIds.isEmpty()) return;
+    QColor col = S().constraintNumber; col.setAlpha(120);
+    p.setPen(QPen(col, 1));
+    // teeth are cut to the visible area (when zoomed in they can run far off screen)
+    const QRectF view = QRectF(rect()).adjusted(-4, -4, 4, 4);
+    auto clip = [&view](QPointF a, QPointF b, QLineF *out) {   // Liang-Barsky
+        double t0 = 0, t1 = 1;
+        const double dx = b.x() - a.x(), dy = b.y() - a.y();
+        const double pq[4][2] = {{-dx, a.x() - view.left()}, {dx, view.right() - a.x()},
+                                 {-dy, a.y() - view.top()}, {dy, view.bottom() - a.y()}};
+        for (const auto &e : pq) {
+            if (e[0] == 0) { if (e[1] < 0) return false; continue; }
+            const double r = e[1] / e[0];
+            if (e[0] < 0) { if (r > t1) return false; t0 = std::max(t0, r); }
+            else { if (r < t0) return false; t1 = std::min(t1, r); }
         }
-        p.drawPolyline(ends);
+        *out = QLineF(a + t0 * QPointF(dx, dy), a + t1 * QPointF(dx, dy));
+        return true;
+    };
+    QVector<QLineF> teeth, outline;
+    for (int id : std::as_const(combIds)) {
+        const CombCache &c = m_combCache[id];
+        QPointF prevTip;
+        for (int i = 0; i < c.at.size(); ++i) {
+            const QPointF a = t.map(c.at[i]), tip = t.map(c.at[i] - c.scale * c.curv[i]);
+            QLineF l;
+            if (clip(a, tip, &l)) teeth << l;
+            if (i > 0 && clip(prevTip, tip, &l)) outline << l;   // the line joining the tips
+            prevTip = tip;
+        }
     }
+    p.drawLines(teeth);   // one call each, not one per tooth
+    p.drawLines(outline);
+}
+
+QHash<int, QVector<QLineF>> SketchView::combTeeth() const
+{
+    QHash<int, QVector<QLineF>> out;
+    for (auto it = m_combCache.begin(); it != m_combCache.end(); ++it)
+        for (int i = 0; i < it->at.size(); ++i) out[it.key()] << QLineF(it->at[i], it->at[i] - it->scale * it->curv[i]);
+    return out;
 }
 
 // ---- painting ----
