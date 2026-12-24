@@ -41,9 +41,16 @@ export LDAI_UPDATE_INFORMATION="gh-releases-zsync|rredford|constraint-vector|lat
 export LDAI_OUTPUT="$OUT"
 export NO_STRIP=1                          # keep function names for crash.log
 rm -f "$OUT" "$OUT.zsync"
-"$TOOLS/linuxdeploy-x86_64.AppImage" --appdir "$BUILD/AppDir" --plugin qt \
+# OpenSSL comes from the user's system, never the bundle. Qt loads it only when needed (so linuxdeploy
+# can't see it) and asks for the system's first; a bundled libcrypto (pulled in through libssh) next to
+# the user's newer libssl made the update check fail with "TLS initialization failed". Every system
+# new enough for this AppImage (glibc 2.39) has OpenSSL 3, and newer 3.x keep the older symbols.
+SSL_LIBS=(--exclude-library 'libssl.so*' --exclude-library 'libcrypto.so*')
+"$TOOLS/linuxdeploy-x86_64.AppImage" --appdir "$BUILD/AppDir" --plugin qt "${SSL_LIBS[@]}" \
     --desktop-file "$BUILD/AppDir/usr/share/applications/constraint-vector.desktop" \
     --icon-file "$BUILD/AppDir/usr/share/icons/hicolor/256x256/apps/constraint-vector.png"
+# (linuxdeploy still copies libcrypto as libssh's dependency; take it out again)
+find "$BUILD/AppDir" \( -name 'libssl.so*' -o -name 'libcrypto.so*' \) -delete
 # the AppImage's own icon (.DirIcon) must be a PNG; linuxdeploy prefers the SVG
 ( cd "$BUILD/AppDir" && rm -f constraint-vector.svg .DirIcon \
   && ln -sf usr/share/icons/hicolor/256x256/apps/constraint-vector.png constraint-vector.png \
@@ -51,4 +58,11 @@ rm -f "$OUT" "$OUT.zsync"
 "$TOOLS/linuxdeploy-plugin-appimage-x86_64.AppImage" --appdir "$BUILD/AppDir"
 # smoke test: it starts and knows its version
 QT_QPA_PLATFORM=offscreen "./$OUT" --version
+# and secure connections work (the update check), with the system's OpenSSL
+TLS=$("./$OUT" --check-tls) || { echo "$TLS"; echo "TLS does not work in the AppImage"; exit 1; }
+echo "$TLS"
+if [ -n "$(find "$BUILD/AppDir" -name 'libssl.so*' -o -name 'libcrypto.so*')" ] \
+   || echo "$TLS" | grep '^loaded:' | grep -q '/tmp/\|/\.mount_\|squashfs-root\|AppDir'; then
+    echo "OpenSSL is in the AppImage: it must come from the system"; exit 1
+fi
 ls -l "$OUT" "$OUT.zsync"

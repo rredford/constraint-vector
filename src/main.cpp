@@ -5,7 +5,9 @@
 #include "Theme.h"
 #include <cstdio>
 #include <QApplication>
+#include <QFile>
 #include <QIcon>
+#include <QSslSocket>
 #include <QTimer>
 #include <cstdlib>
 #include <cstring>
@@ -14,6 +16,24 @@ int main(int argc, char **argv)
 {
     for (int i = 1; i < argc; ++i)
         if (!std::strcmp(argv[i], "--version")) { std::printf("Constraint Vector %s\n", CV_VERSION); return 0; }
+    for (int i = 1; i < argc; ++i)
+        if (!std::strcmp(argv[i], "--check-tls")) {   // can the update check talk to GitHub? (secure connections)
+            QCoreApplication core(argc, argv);
+            const bool ok = QSslSocket::supportsSsl();
+            std::printf("TLS %s\nbackend: %s (available: %s)\nlibrary: %s\n", ok ? "works" : "does NOT work",
+                        qPrintable(QSslSocket::activeBackend()), qPrintable(QSslSocket::availableBackends().join(", ")),
+                        qPrintable(QSslSocket::sslLibraryVersionString()));
+            QFile maps("/proc/self/maps");   // which OpenSSL files were loaded
+            if (maps.open(QIODevice::ReadOnly)) {
+                QStringList libs;
+                for (const QByteArray &line : maps.readAll().split('\n')) {
+                    const QString path = QString::fromLocal8Bit(line.mid(line.indexOf('/')));
+                    if ((path.contains("/libssl.so") || path.contains("/libcrypto.so")) && !libs.contains(path)) libs << path;
+                }
+                for (const QString &l : libs) std::printf("loaded: %s\n", qPrintable(l));
+            }
+            return ok ? 0 : 1;
+        }
     QApplication app(argc, argv);
     Recovery::installCrashHandler();   // m34: a crash writes where it happened to crash.log
     QApplication::setApplicationName("Constraint Vector");
