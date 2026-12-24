@@ -89,4 +89,9 @@
   <file alias="Sketcher_ToggleConstruction_Constr.svg">icons/Sketcher_ToggleConstruction_Constr.svg</file>
   <file alias="Sketcher_ToggleConstraint_Driven.svg">icons/Sketcher_ToggleConstraint_Driven.svg</file>
   <file alias="Constraint_Dimension_Driven.svg">icons/Constraint_Dimension_Driven.svg</file>
+</qresource>
+<qresource prefix="/app">
+  <file alias="constraint-vector.svg">linux/constraint-vector.svg</file>
+  <file alias="constraint-vector-32.svg">linux/constraint-vector-32.svg</file>
+  <file alias="constraint-vector-16.svg">linux/constraint-vector-16.svg</file>
 </qresource></RCC>

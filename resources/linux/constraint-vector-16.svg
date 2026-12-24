@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later -->
+<!-- SPDX-FileCopyrightText: 2026 rredford -->
+<!-- The app icon drawn for 16 to 24 px: the arc alone. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#1d2633"/>
+  <path d="M14 48 A34 34 0 0 1 48 14" fill="none" stroke="#3ddc84" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -2,6 +2,7 @@
 // SPDX-FileCopyrightText: 2026 rredford
 // Minimal solver checks: rectangle, circle, tangent, drag, conflict, save/load round trip.
 #include "RecentFiles.h"
+#include "Update.h"
 #include <QTemporaryDir>
 #include <QSettings>
 #include <QFile>
@@ -1029,6 +1030,24 @@ int main()
         CHECK(RecentFiles::added({"/a", "/b"}, "/b") == (QStringList{"/b", "/a"}));
         RecentFiles::clear();
         CHECK(RecentFiles::load().isEmpty());
+    }
+
+    {   // m40: update check (GitHub's latest release)
+        CHECK(Update::compareVersions("v0.40.0", "0.39.0") > 0);
+        CHECK(Update::compareVersions("0.39.0", "0.39") == 0);
+        CHECK(Update::compareVersions("0.39.1", "0.40.0") < 0);
+        CHECK(Update::compareVersions("1.0.0-rc1", "1.0.0") < 0);
+        CHECK(Update::compareVersions("0.10.0", "0.9.0") > 0);   // numbers, not text
+        const QByteArray json = R"({"tag_name":"v0.41.0","html_url":"https://github.com/rredford/constraint-vector/releases/tag/v0.41.0",
+            "body":"Notes","assets":[{"name":"Constraint_Vector-x86_64.AppImage.zsync","browser_download_url":"https://x/z","size":10},
+            {"name":"Constraint_Vector-x86_64.AppImage","browser_download_url":"https://x/a","size":1234}]})";
+        Update::Release r; QString err;
+        CHECK(Update::parseRelease(json, &r, &err) && r.version == "0.41.0" && r.appImageUrl == "https://x/a" && r.appImageSize == 1234 && r.notes == "Notes");
+        CHECK(!Update::parseRelease(R"({"message":"Not Found"})", &r, &err) && err == "Not Found");
+        CHECK(!Update::parseRelease("<html>", &r, &err));
+        const QDateTime now = QDateTime::currentDateTimeUtc();
+        CHECK(Update::dueForCheck(QDateTime(), now) && Update::dueForCheck(now.addSecs(-21 * 3600), now) && !Update::dueForCheck(now.addSecs(-3600), now));
+        CHECK(Update::looksLikeAppImage(QByteArray("\x7f" "ELF\x02\x01\x01\x00" "AI\x02", 11)) && !Update::looksLikeAppImage("<html>"));
     }
 
     std::printf(failures ? "%d FAILURE(S)\n" : "all solver tests passed\n", failures);

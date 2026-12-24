@@ -1,4 +1,7 @@
 build/
+build-appimage/
+*.AppImage
+*.AppImage.zsync
 __pycache__/
 *.pyc
 # the working log is kept outside the repository

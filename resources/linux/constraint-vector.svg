@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later -->
+<!-- SPDX-FileCopyrightText: 2026 rredford -->
+<!-- The app icon: a constrained arc (green), its chord as a construction line (blue), a constraint mark (red). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#1d2633"/>
+  <line x1="14" y1="48" x2="48" y2="14" stroke="#4a9eff" stroke-width="2" stroke-dasharray="3 3"/>
+  <path d="M14 48 A34 34 0 0 1 48 14" fill="none" stroke="#3ddc84" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="14" cy="48" r="5" fill="#ffffff"/>
+  <circle cx="48" cy="14" r="5" fill="#ffffff"/>
+  <path d="M40 44 l6 6 M46 44 l-6 6" stroke="#ff5a5a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

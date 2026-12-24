@@ -46,6 +46,10 @@ private:
     void applySketcherPrefs(const struct SketcherPrefs &p);
     QString m_path;
     class QMenu *m_recentMenu = nullptr;
+    class UpdateChecker *m_updates = nullptr;
+public:
+    void checkForUpdatesOnStart();   // m40: once a day, if switched on (main, after the window shows)
+private:
     bool m_dirty = false;
     class QTimer *m_recoveryTimer = nullptr;   // writes the recovery file a second after a change
     QVector<QByteArray> m_undo, m_redo;   // JSON snapshots of the whole sketch

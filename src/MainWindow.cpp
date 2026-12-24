@@ -41,6 +41,7 @@ static constexpr int kWindowStateVersion = 33;   // m33: Geometry split into fou
 #include <QToolBar>
 #include <QSettings>
 #include "RecentFiles.h"
+#include "UpdateChecker.h"
 #include <QVBoxLayout>
 #include <QComboBox>
 #include <QDialog>
@@ -913,7 +914,6 @@ MainWindow::MainWindow()
         if (st.contains("window/geometry")) restoreGeometry(st.value("window/geometry").toByteArray());
         if (st.contains("window/state")) restoreState(st.value("window/state").toByteArray(), kWindowStateVersion);
     }
-    setWindowIcon(Icons::get("Sketcher_Sketch"));
     m_coords = new QLabel(this);
     statusBar()->addPermanentWidget(m_coords);
     connect(m_view, &SketchView::cursorMoved, this, [this](QPointF p) {
@@ -923,17 +923,29 @@ MainWindow::MainWindow()
     connect(m_view, &SketchView::modified, this, [this] { m_dirty = true; updateTitle(); });
 
     QMenu *help = menuBar()->addMenu("&Help");
+    // m40: updates from GitHub's releases (an AppImage can replace itself)
+    m_updates = new UpdateChecker(this);
+    help->addAction("Check for &updates…", this, [this] { m_updates->check(false); });
+    QAction *onStart = help->addAction("Check for updates on start (once a day)");
+    onStart->setCheckable(true);
+    onStart->setChecked(UpdateChecker::checkOnStart());
+    connect(onStart, &QAction::toggled, this, [](bool on) { UpdateChecker::setCheckOnStart(on); });
+    help->addSeparator();
     help->addAction("&About Constraint Vector…", this, [this] {
         QMessageBox box(this);
         box.setWindowTitle("About Constraint Vector");
-        box.setIconPixmap(Icons::get("Sketcher_CreateBSpline").pixmap(64, 64));
+        box.setIconPixmap(QApplication::windowIcon().pixmap(64, 64));
         box.setText(QString("<h3>Constraint Vector %1</h3>"
-                            "<p>A standalone 2D constraint sketcher that works like FreeCAD's Sketcher (1.1.2),<br>"
+                            "<p>A standalone 2D constraint sketcher that works like FreeCAD's Sketcher (26.3),<br>"
                             "for precise SVG, DXF and PDF drawings.</p>"
-                            "<p>Built %2 with Qt %3 (running on Qt %4).</p>"
-                            "<p>LGPL-2.1-or-later. Uses FreeCAD's planegcs solver and FreeCAD's Sketcher icons "
-                            "(LGPL-2.1-or-later, © FreeCAD contributors).</p>")
-                        .arg(CV_VERSION, QString(__DATE__), QT_VERSION_STR, qVersion()));
+                            "<p>Built %2 with Qt %3 (running on Qt %4)%5.</p>"
+                            "<p>LGPL-2.1-or-later. Copyright © 2026 rredford (the parts specific to Constraint Vector).<br>"
+                            "Uses FreeCAD's planegcs solver, FreeCAD's Sketcher icons and code ported from FreeCAD's Sketcher "
+                            "(LGPL-2.1-or-later, © FreeCAD contributors).</p>"
+                            "<p><a href=\"https://github.com/rredford/constraint-vector\">github.com/rredford/constraint-vector</a></p>")
+                        .arg(CV_VERSION, QString(__DATE__), QT_VERSION_STR, qVersion(),
+                             UpdateChecker::runningAppImage().isEmpty() ? QString() : QString(", as an AppImage")));
+        box.setTextFormat(Qt::RichText);
         box.exec();
     });
     help->addAction("About &Qt…", qApp, &QApplication::aboutQt);
@@ -1069,6 +1081,8 @@ bool MainWindow::maybeSave()
     if (r == QMessageBox::Save) return save();
     return r == QMessageBox::Discard;
 }
+
+void MainWindow::checkForUpdatesOnStart() { if (m_updates) m_updates->checkOnStartIfDue(); }
 
 QString MainWindow::dialogDir() const
 {

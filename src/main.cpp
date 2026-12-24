@@ -5,6 +5,7 @@
 #include "Theme.h"
 #include <cstdio>
 #include <QApplication>
+#include <QIcon>
 #include <QTimer>
 #include <cstdlib>
 #include <cstring>
@@ -17,6 +18,14 @@ int main(int argc, char **argv)
     Recovery::installCrashHandler();   // m34: a crash writes where it happened to crash.log
     QApplication::setApplicationName("Constraint Vector");
     QApplication::setApplicationVersion(CV_VERSION);
+    QApplication::setDesktopFileName("constraint-vector");   // Wayland: the window takes the menu entry's icon
+    {   // the app icon, drawn simpler for small sizes
+        QIcon icon;
+        for (int sz : {16, 22, 24}) icon.addFile(":/app/constraint-vector-16.svg", QSize(sz, sz));
+        icon.addFile(":/app/constraint-vector-32.svg", QSize(32, 32));
+        for (int sz : {48, 64, 128, 256}) icon.addFile(":/app/constraint-vector.svg", QSize(sz, sz));
+        QApplication::setWindowIcon(icon);
+    }
     Theme::rememberSystem();
     if (const int t = Theme::saved()) Theme::apply(t);
 
@@ -28,6 +37,10 @@ int main(int argc, char **argv)
             QTimer::singleShot(0, &w, [&w, path] { w.importFreeCAD(path); });
         else w.openFile(path);
     }
+    // m40: a newer release on GitHub? (once a day; Help menu switches it off; not in screenshots / tests
+    // unless CV_UPDATE_URL is set)
+    if (qEnvironmentVariable("CV_SCREENSHOT").isEmpty() || qEnvironmentVariableIsSet("CV_UPDATE_URL"))
+        QTimer::singleShot(1500, &w, [&w] { w.checkForUpdatesOnStart(); });
     if (qEnvironmentVariable("CV_SCREENSHOT").isEmpty() || qEnvironmentVariableIsSet("CV_SCREENSHOT_RECOVERY"))
         QTimer::singleShot(0, &w, [&w] { w.offerRecovery(); });   // m34: after a crash, offer the unsaved work
 

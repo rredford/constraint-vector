@@ -1,0 +1,62 @@
+# Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later
+# SPDX-FileCopyrightText: 2026 rredford
+#
+# Makes a GitHub release with the AppImage when a version tag is pushed:
+#   git tag v0.40.0 && git push origin v0.40.0
+# The tag must match the version in CMakeLists.txt (project(... VERSION 0.40.0)). The release gets
+# Constraint_Vector-x86_64.AppImage and its .zsync file, which AppImage updaters and cov's own
+# Help > Check for updates use. The release notes come from the tag's message
+# (git tag -a v0.40.0 -m "What changed"), else GitHub writes them from the commits.
+name: release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:   # "Run workflow" builds the AppImage without releasing it (downloadable from the run)
+
+permissions:
+  contents: write      # to create the release
+
+jobs:
+  appimage:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake g++ qt6-base-dev qt6-svg-dev qt6-wayland libeigen3-dev libboost-dev zlib1g-dev fonts-dejavu-core python3 curl
+      - name: Check the tag matches the version
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          version=$(sed -n 's/^project(ConstraintVector VERSION \([0-9.]*\).*/\1/p' CMakeLists.txt)
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match CMakeLists.txt version $version"; exit 1
+          fi
+      - name: Build and test
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: ./build.sh
+      - name: Build the AppImage
+        run: tools/make-appimage.sh
+      - name: Keep the AppImage with this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: Constraint_Vector-AppImage
+          path: |
+            Constraint_Vector-x86_64.AppImage
+            Constraint_Vector-x86_64.AppImage.zsync
+      - name: Create the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"   # the tag's message
+          notes=$(git tag -l --format='%(contents)' "$GITHUB_REF_NAME")
+          if [ -n "$notes" ]; then
+            gh release create "$GITHUB_REF_NAME" --title "Constraint Vector ${GITHUB_REF_NAME#v}" --notes "$notes" \
+              Constraint_Vector-x86_64.AppImage Constraint_Vector-x86_64.AppImage.zsync
+          else
+            gh release create "$GITHUB_REF_NAME" --title "Constraint Vector ${GITHUB_REF_NAME#v}" --generate-notes \
+              Constraint_Vector-x86_64.AppImage Constraint_Vector-x86_64.AppImage.zsync
+          fi

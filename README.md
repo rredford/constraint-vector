@@ -13,6 +13,18 @@ Examples: `examples/face/face.cov` (a man, turned slightly: tangent arc chains, 
 
 Command line: `./build/cv-export [--margin MM] [--stroke MM] [--color #RRGGBB] [--construction] [--no-merge] [--no-points] [--no-areas] in.(cov|FCStd|svg|dxf) out.(svg|dxf|pdf|FCStd)`.
 
+## Install (Linux)
+**AppImage:** download `Constraint_Vector-x86_64.AppImage` from the [latest release](https://github.com/rredford/constraint-vector/releases/latest), make it executable and run it:
+
+    chmod +x Constraint_Vector-x86_64.AppImage
+    ./Constraint_Vector-x86_64.AppImage
+
+It needs nothing else installed, but it is built on Ubuntu 24.04, so it needs a Linux from 2024 or later (glibc 2.39: Ubuntu 24.04, Debian 13, Fedora 40, a current Arch, or newer). If it won't start because FUSE is missing (some containers), run it with `--appimage-extract-and-run`. Tools like AppImageLauncher or Gear Lever add it to the menu.
+
+**Updates:** Help → Check for updates… asks GitHub for the latest release; run as an AppImage, cov can download the new one and put it in place of the old file (it asks first, and asks to save before restarting). Help → "Check for updates on start" does the same quietly at most once a day (on by default; it says nothing unless there is a newer version). The AppImage also carries update information, so AppImageUpdate / `appimageupdatetool` update it by downloading only the changed parts.
+
+**Releases** are made by GitHub when a version tag is pushed (`git tag -a v0.40.0 -m "What changed"`, then `git push origin v0.40.0`; the tag must match the version in `CMakeLists.txt`): it builds, runs every test, builds the AppImage and attaches it with its `.zsync` file. `tools/make-appimage.sh` builds the same AppImage locally.
+
 ## Build (Linux)
     ./build.sh --deps     # first time: installs dependencies (apt/dnf/pacman), builds, runs the self-test
     ./build.sh            # later builds  (--clean, --debug, --run also available)

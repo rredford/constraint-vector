@@ -1,7 +1,7 @@
 # Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later
 # SPDX-FileCopyrightText: 2026 rredford
 cmake_minimum_required(VERSION 3.16)
-project(ConstraintVector VERSION 0.39.0 LANGUAGES CXX)
+project(ConstraintVector VERSION 0.40.0 LANGUAGES CXX)
 add_compile_definitions(CV_VERSION="${PROJECT_VERSION}")
 
 set(CMAKE_CXX_STANDARD 20)
@@ -9,7 +9,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Widgets Svg Gui)
+find_package(Qt6 REQUIRED COMPONENTS Widgets Svg Gui Network)
 find_package(Eigen3 3.3 REQUIRED NO_MODULE)
 find_package(Boost REQUIRED)
 
@@ -36,7 +36,7 @@ endif()
 # Core (no GUI): model, file format, solver bridge.
 find_package(ZLIB REQUIRED)
 add_library(cvcore STATIC src/Thumbnail.cpp src/Sketch.cpp src/Solver.cpp src/Export.cpp src/Regions.cpp src/Expression.cpp src/FcstdImport.cpp src/FcstdExport.cpp src/SketchTools.cpp
-    src/Curves.cpp src/TextPath.cpp src/Import2D.cpp src/DimensionTool.cpp src/RecentFiles.cpp)
+    src/Curves.cpp src/TextPath.cpp src/Import2D.cpp src/DimensionTool.cpp src/RecentFiles.cpp src/Update.cpp)
 target_include_directories(cvcore PUBLIC src)
 target_link_libraries(cvcore PUBLIC Qt6::Core Qt6::Gui planegcs ZLIB::ZLIB)
 
@@ -63,14 +63,20 @@ add_executable(constraint-vector
     src/ElementsPanel.h src/ElementsPanel.cpp
     src/GroupTransformDialog.h src/GroupTransformDialog.cpp
     src/Recovery.h src/Recovery.cpp
+    src/UpdateChecker.h src/UpdateChecker.cpp
     resources/icons.qrc
 )
-target_link_libraries(constraint-vector PRIVATE cvgui)
+target_link_libraries(constraint-vector PRIVATE cvgui Qt6::Network)
 set_target_properties(constraint-vector PROPERTIES ENABLE_EXPORTS ON)   # -rdynamic: function names in crash.log
 install(TARGETS constraint-vector)
 # Desktop integration: the .cov file type (told apart from other programs' .cov files by content)
 install(FILES resources/linux/constraint-vector-mime.xml DESTINATION share/mime/packages RENAME constraint-vector.xml)
 install(FILES resources/linux/constraint-vector.desktop DESTINATION share/applications)
+# The app icon (m40): scalable, and drawn simpler at small sizes
+install(FILES resources/linux/constraint-vector.svg DESTINATION share/icons/hicolor/scalable/apps)
+foreach(size 16 22 24 32 48 64 128 256 512)
+    install(FILES resources/linux/png/constraint-vector-${size}.png DESTINATION share/icons/hicolor/${size}x${size}/apps RENAME constraint-vector.png)
+endforeach()
 
 enable_testing()
 add_executable(test_solver tests/test_solver.cpp)

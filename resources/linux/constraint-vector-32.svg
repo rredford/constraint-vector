@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later -->
+<!-- SPDX-FileCopyrightText: 2026 rredford -->
+<!-- The app icon drawn for 32 px and below 48: the arc and its two points only. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#1d2633"/>
+  <path d="M14 48 A34 34 0 0 1 48 14" fill="none" stroke="#3ddc84" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="14" cy="48" r="6" fill="#ffffff"/>
+  <circle cx="48" cy="14" r="6" fill="#ffffff"/>
+</svg>
