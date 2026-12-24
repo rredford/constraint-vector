@@ -3,6 +3,8 @@
 #
 # Makes a GitHub release with the AppImage when a version tag is pushed:
 #   git tag v0.40.0 && git push origin v0.40.0
+# or on GitHub's website: Releases > Draft a new release, a new tag v0.40.0 on main, Publish (the
+# AppImage is then added to that release a few minutes later).
 # The tag must match the version in CMakeLists.txt (project(... VERSION 0.40.0)). The release gets
 # Constraint_Vector-x86_64.AppImage and its .zsync file, which AppImage updaters and cov's own
 # Help > Check for updates use. The release notes come from the tag's message
@@ -46,17 +48,21 @@ jobs:
           path: |
             Constraint_Vector-x86_64.AppImage
             Constraint_Vector-x86_64.AppImage.zsync
-      - name: Create the release
+      - name: Create the release (or add the AppImage to it)
         if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"   # the tag's message
-          notes=$(git tag -l --format='%(contents)' "$GITHUB_REF_NAME")
-          if [ -n "$notes" ]; then
-            gh release create "$GITHUB_REF_NAME" --title "Constraint Vector ${GITHUB_REF_NAME#v}" --notes "$notes" \
-              Constraint_Vector-x86_64.AppImage Constraint_Vector-x86_64.AppImage.zsync
+          files="Constraint_Vector-x86_64.AppImage Constraint_Vector-x86_64.AppImage.zsync"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            # made on GitHub's website (Releases > Draft a new release): attach the files to it
+            gh release upload "$GITHUB_REF_NAME" $files --clobber
           else
-            gh release create "$GITHUB_REF_NAME" --title "Constraint Vector ${GITHUB_REF_NAME#v}" --generate-notes \
-              Constraint_Vector-x86_64.AppImage Constraint_Vector-x86_64.AppImage.zsync
+            git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"   # the tag's message
+            notes=$(git tag -l --format='%(contents)' "$GITHUB_REF_NAME")
+            if [ -n "$notes" ]; then
+              gh release create "$GITHUB_REF_NAME" --title "Constraint Vector ${GITHUB_REF_NAME#v}" --notes "$notes" $files
+            else
+              gh release create "$GITHUB_REF_NAME" --title "Constraint Vector ${GITHUB_REF_NAME#v}" --generate-notes $files
+            fi
           fi
