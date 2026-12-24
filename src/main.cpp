@@ -63,6 +63,8 @@ int main(int argc, char **argv)
         QTimer::singleShot(1500, &w, [&w] { w.checkForUpdatesOnStart(); });
     if (qEnvironmentVariable("CV_SCREENSHOT").isEmpty() || qEnvironmentVariableIsSet("CV_SCREENSHOT_RECOVERY"))
         QTimer::singleShot(0, &w, [&w] { w.offerRecovery(); });   // m34: after a crash, offer the unsaved work
+    if (qEnvironmentVariable("CV_SCREENSHOT").isEmpty() || qEnvironmentVariableIsSet("CV_SCREENSHOT_DESKTOP"))
+        QTimer::singleShot(800, &w, [&w] { w.desktopIntegrationOnStart(); });   // m41: an AppImage offers it once
 
     // Testing aid: CV_SCREENSHOT=out.png saves a capture of the window (or of an open dialog) and exits.
     QString shot = qEnvironmentVariable("CV_SCREENSHOT");

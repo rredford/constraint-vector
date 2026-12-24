@@ -1,7 +1,7 @@
 # Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later
 # SPDX-FileCopyrightText: 2026 rredford
 cmake_minimum_required(VERSION 3.16)
-project(ConstraintVector VERSION 0.40.1 LANGUAGES CXX)
+project(ConstraintVector VERSION 0.41.0 LANGUAGES CXX)
 add_compile_definitions(CV_VERSION="${PROJECT_VERSION}")
 
 set(CMAKE_CXX_STANDARD 20)
@@ -48,7 +48,8 @@ add_library(cvgui STATIC
     src/ConstraintDialog.h src/ConstraintDialog.cpp
     src/ConstraintPanel.h src/ConstraintPanel.cpp
     src/ToolbarGroups.h src/ToolbarGroups.cpp
-    src/GroupPanel.h src/GroupPanel.cpp)
+    src/GroupPanel.h src/GroupPanel.cpp
+    src/DesktopIntegration.h src/DesktopIntegration.cpp)
 target_link_libraries(cvgui PUBLIC Qt6::Widgets Qt6::Svg cvcore)
 
 add_executable(constraint-vector
@@ -73,9 +74,12 @@ install(TARGETS constraint-vector)
 install(FILES resources/linux/constraint-vector-mime.xml DESTINATION share/mime/packages RENAME constraint-vector.xml)
 install(FILES resources/linux/constraint-vector.desktop DESTINATION share/applications)
 # The app icon (m40): scalable, and drawn simpler at small sizes
+# (m41: also as the icon of .cov files)
 install(FILES resources/linux/constraint-vector.svg DESTINATION share/icons/hicolor/scalable/apps)
+install(FILES resources/linux/constraint-vector.svg DESTINATION share/icons/hicolor/scalable/mimetypes RENAME application-x-constraint-vector.svg)
 foreach(size 16 22 24 32 48 64 128 256 512)
     install(FILES resources/linux/png/constraint-vector-${size}.png DESTINATION share/icons/hicolor/${size}x${size}/apps RENAME constraint-vector.png)
+    install(FILES resources/linux/png/constraint-vector-${size}.png DESTINATION share/icons/hicolor/${size}x${size}/mimetypes RENAME application-x-constraint-vector.png)
 endforeach()
 
 enable_testing()

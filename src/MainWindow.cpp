@@ -1,6 +1,7 @@
 // Constraint Vector - SPDX-License-Identifier: LGPL-2.1-or-later
 // SPDX-FileCopyrightText: 2026 rredford
 #include "MainWindow.h"
+#include "DesktopIntegration.h"
 #include "Recovery.h"
 #include "Solver.h"
 #include "FcstdExport.h"
@@ -931,6 +932,8 @@ MainWindow::MainWindow()
     onStart->setChecked(UpdateChecker::checkOnStart());
     connect(onStart, &QAction::toggled, this, [](bool on) { UpdateChecker::setCheckOnStart(on); });
     help->addSeparator();
+    // m41: menu entry, icons and the .cov file type for this program (an AppImage installs none)
+    help->addAction("&Desktop integration…", this, &MainWindow::desktopIntegrationDialog);
     help->addAction("&About Constraint Vector…", this, [this] {
         QMessageBox box(this);
         box.setWindowTitle("About Constraint Vector");
@@ -1083,6 +1086,85 @@ bool MainWindow::maybeSave()
 }
 
 void MainWindow::checkForUpdatesOnStart() { if (m_updates) m_updates->checkOnStartIfDue(); }
+
+// ---- m41: desktop integration (as PrusaSlicer's AppImage: offered on first start, Help menu after) ----
+// Test aid: CV_DESKTOP_CHOICE=add|remove|no answers the questions.
+static QString desktopChoice() { return qEnvironmentVariable("CV_DESKTOP_CHOICE"); }
+
+static const char *kIntegrationText =
+    "Adds Constraint Vector to your applications menu with its icon, gives .cov files its icon and "
+    "opens them with it. For your user only (in ~/.local/share).";
+
+void MainWindow::desktopIntegrationOnStart()
+{
+    if (QApplication::activeModalWidget()) {   // after any other question (crash recovery)
+        QTimer::singleShot(500, this, &MainWindow::desktopIntegrationOnStart);
+        return;
+    }
+    QSettings st("ConstraintVector", "ConstraintVector");
+    const QString program = DesktopIntegration::programPath(), integrated = DesktopIntegration::integratedProgram();
+    switch (DesktopIntegration::startAction(!UpdateChecker::runningAppImage().isEmpty(), st.value("desktop/asked", false).toBool(),
+                                            integrated, program, !integrated.isEmpty() && QFile::exists(integrated))) {
+    case DesktopIntegration::StartAction::Nothing:
+        return;
+    case DesktopIntegration::StartAction::Refresh:   // the AppImage was moved: follow it
+        DesktopIntegration::associate(program);
+        statusBar()->showMessage("The applications menu entry now starts " + program, 8000);
+        return;
+    case DesktopIntegration::StartAction::Ask:
+        break;
+    }
+    st.setValue("desktop/asked", true);   // asked once; Help > Desktop integration… afterwards
+    bool add = desktopChoice() == "add";
+    if (desktopChoice().isEmpty()) {
+        QMessageBox box(QMessageBox::Question, "Desktop integration",
+                        "Add Constraint Vector to your applications menu and open .cov files with it?", QMessageBox::NoButton, this);
+        box.setInformativeText(QString(kIntegrationText) + "\n\nYou can add it later, or remove it again, in Help > Desktop integration.");
+        QPushButton *yes = box.addButton("Add", QMessageBox::AcceptRole);
+        box.addButton("Not now", QMessageBox::RejectRole);
+        box.setDefaultButton(yes);
+        box.exec();
+        add = box.clickedButton() == yes;
+    }
+    if (!add) return;
+    const DesktopIntegration::Result r = DesktopIntegration::associate(program);
+    if (!r.ok) QMessageBox::warning(this, "Desktop integration", r.error);
+    else statusBar()->showMessage("Constraint Vector added to the applications menu; .cov files open with it", 8000);
+}
+
+void MainWindow::desktopIntegrationDialog()
+{
+    const QString program = DesktopIntegration::programPath(), integrated = DesktopIntegration::integratedProgram();
+    QString state;
+    if (integrated.isEmpty()) state = "Not added yet.";
+    else if (integrated == program) state = "Added: the menu entry and .cov files start<br><tt>" + program.toHtmlEscaped() + "</tt>";
+    else state = "Added for another copy:<br><tt>" + integrated.toHtmlEscaped() + "</tt>"
+                 + (QFile::exists(integrated) ? QString() : QString(" (no longer there)"))
+                 + "<br>Add points it at this one:<br><tt>" + program.toHtmlEscaped() + "</tt>";
+    QString choice = desktopChoice();
+    if (choice.isEmpty()) {
+        QMessageBox box(QMessageBox::NoIcon, "Desktop integration", "<p>" + state + "</p>", QMessageBox::NoButton, this);
+        box.setIconPixmap(QApplication::windowIcon().pixmap(48, 48));
+        box.setTextFormat(Qt::RichText);
+        box.setInformativeText(QString(kIntegrationText) + (integrated.isEmpty() ? "" : " Remove takes it all away again."));
+        QPushButton *add = box.addButton(integrated == program ? "Add again" : "Add", QMessageBox::AcceptRole);
+        QPushButton *rem = integrated.isEmpty() ? nullptr : box.addButton("Remove", QMessageBox::DestructiveRole);
+        box.addButton(QMessageBox::Close);
+        box.setDefaultButton(add);
+        box.exec();
+        choice = box.clickedButton() == add ? "add" : rem && box.clickedButton() == rem ? "remove" : "";
+    }
+    if (choice == "add") {
+        const DesktopIntegration::Result r = DesktopIntegration::associate(program);
+        if (!r.ok) QMessageBox::warning(this, "Desktop integration", r.error);
+        else statusBar()->showMessage("Constraint Vector added to the applications menu; .cov files open with it "
+                                      "(a file manager that is open may need a restart to show the icons)", 10000);
+    } else if (choice == "remove" && !integrated.isEmpty()) {
+        const DesktopIntegration::Result r = DesktopIntegration::remove();
+        if (!r.ok) QMessageBox::warning(this, "Desktop integration", r.error);
+        else statusBar()->showMessage("Constraint Vector removed from the applications menu and from .cov files", 8000);
+    }
+}
 
 QString MainWindow::dialogDir() const
 {

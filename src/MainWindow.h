@@ -48,7 +48,9 @@ private:
     class QMenu *m_recentMenu = nullptr;
     class UpdateChecker *m_updates = nullptr;
 public:
-    void checkForUpdatesOnStart();   // m40: once a day, if switched on (main, after the window shows)
+    void checkForUpdatesOnStart();
+    void desktopIntegrationOnStart();   // m41: an AppImage offers the menu entry once (main, after the window shows)
+    void desktopIntegrationDialog();    // m41: Help > Desktop integration…   // m40: once a day, if switched on (main, after the window shows)
 private:
     bool m_dirty = false;
     class QTimer *m_recoveryTimer = nullptr;   // writes the recovery file a second after a change

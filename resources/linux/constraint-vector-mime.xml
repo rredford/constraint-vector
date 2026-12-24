@@ -7,6 +7,7 @@
   <mime-type type="application/x-constraint-vector">
     <comment>Constraint Vector sketch</comment>
     <sub-class-of type="application/json"/>
+    <icon name="application-x-constraint-vector"/>
     <generic-icon name="image-x-generic"/>
     <glob pattern="*.cov" weight="60"/>
     <magic priority="80">

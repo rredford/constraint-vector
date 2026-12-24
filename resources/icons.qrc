@@ -94,4 +94,6 @@
   <file alias="constraint-vector.svg">linux/constraint-vector.svg</file>
   <file alias="constraint-vector-32.svg">linux/constraint-vector-32.svg</file>
   <file alias="constraint-vector-16.svg">linux/constraint-vector-16.svg</file>
+  <file alias="constraint-vector.desktop">linux/constraint-vector.desktop</file>
+  <file alias="constraint-vector-mime.xml">linux/constraint-vector-mime.xml</file>
 </qresource></RCC>

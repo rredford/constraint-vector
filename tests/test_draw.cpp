@@ -3,6 +3,7 @@
 // Drawing input, driven by synthetic mouse and key events: on-view parameters (typed values while
 // drawing, FreeCAD 1.1.2) and snapping / auto-constraints.
 #include "SketchView.h"
+#include "DesktopIntegration.h"
 #include "DimensionTool.h"
 #include "TextPath.h"
 #include <QTimer>
@@ -34,6 +35,8 @@
 #include <QMouseEvent>
 #include <QJsonObject>
 #include <QEventLoop>
+#include <QTemporaryDir>
+#include <QDirIterator>
 #include <QLabel>
 #include <QRadioButton>
 #include <cmath>
@@ -2039,6 +2042,77 @@ int main(int argc, char **argv)
         ExportOptions eo;
         const QString svg = exportSvg(s, eo);
         CHECK(svg.indexOf("id=\"middle\"") < svg.indexOf("id=\"back\"") && svg.indexOf("id=\"back\"") < svg.indexOf("id=\"front\""), "export follows the list");
+    }
+
+    {   // m41: Help > Associate .cov files (written to a temporary folder; no desktop tools run)
+        QTemporaryDir tmp;
+        const QString data = tmp.path() + "/share", program = "/home/me/Apps/Constraint Vector \"test\".AppImage";
+        // installed icon themes: one with file-type folders (fixed 16 and 48, scalable, a 2x one and an
+        // app folder that are left alone), a cursor theme, and hicolor (handled on its own)
+        const QString sys = tmp.path() + "/sysicons";
+        auto theme = [&](const QString &name, const QByteArray &index) {
+            QDir().mkpath(sys + "/" + name);
+            QFile f(sys + "/" + name + "/index.theme"); f.open(QIODevice::WriteOnly); f.write(index);
+        };
+        theme("Mint-Y", "[Icon Theme]\nName=Mint-Y\nInherits=Adwaita,hicolor\nDirectories=mimes/16,mimes@2/16,mimes/48,mimes/scalable,apps/48\n\n"
+                        "[mimes/16]\nSize=16\nContext=MimeTypes\nType=Fixed\n\n[mimes@2/16]\nSize=16\nScale=2\nContext=MimeTypes\nType=Fixed\n\n"
+                        "[mimes/48]\nSize=48\nContext=MimeTypes\nType=Fixed\n\n[mimes/scalable]\nSize=64\nContext=MimeTypes\nType=Scalable\n\n"
+                        "[apps/48]\nSize=48\nContext=Applications\nType=Fixed\n");
+        theme("DMZ-White", "[Icon Theme]\nName=DMZ (White)\nComment=cursors\n");
+        theme("hicolor", "[Icon Theme]\nDirectories=48x48/mimetypes\n[48x48/mimetypes]\nSize=48\nContext=MimeTypes\nType=Fixed\n");
+        CHECK(!DesktopIntegration::isAssociated(program, data), "not associated yet");
+        const DesktopIntegration::Result r = DesktopIntegration::associate(program, data, false, {sys});
+        CHECK(r.ok && r.ran.isEmpty(), "associated: %s", qPrintable(r.error));
+        CHECK(r.written.size() == 2 * 10 + 2 + 3, "files written: %d", int(r.written.size()));
+        const QImage t16(data + "/icons/Mint-Y/mimes/16/application-x-constraint-vector.png"), t48(data + "/icons/Mint-Y/mimes/48/application-x-constraint-vector.png");
+        CHECK(t16.width() == 16 && t48.width() == 48 && QFile::exists(data + "/icons/Mint-Y/mimes/scalable/application-x-constraint-vector.svg")
+              && !QDir(data + "/icons/Mint-Y/mimes@2").exists() && !QDir(data + "/icons/Mint-Y/apps").exists() && !QDir(data + "/icons/DMZ-White").exists(),
+              "the .cov icon inside the installed theme's file-type folders only");
+        QFile d(data + "/applications/constraint-vector.desktop");
+        const QString entry = d.open(QIODevice::ReadOnly) ? QString::fromUtf8(d.readAll()) : QString();
+        CHECK(entry.contains("\nExec=\"/home/me/Apps/Constraint Vector \\\"test\\\".AppImage\" %f\n")
+              && entry.contains("\nX-ConstraintVector-Program=" + program + "\n") && !entry.contains("TryExec") && entry.contains("\nIcon=constraint-vector\n")
+              && entry.contains("MimeType=application/x-constraint-vector;") && entry.count("Exec=") == 1,
+              "menu entry: %s", qPrintable(entry));
+        QFile m(data + "/mime/packages/constraint-vector.xml");
+        CHECK(m.open(QIODevice::ReadOnly) && m.readAll().contains("<icon name=\"application-x-constraint-vector\"/>"), "file type with its icon");
+        bool icons = true;
+        for (int size : {16, 22, 24, 32, 48, 64, 128, 256, 512})
+            for (const QString kind : {"apps/constraint-vector", "mimetypes/application-x-constraint-vector"}) {
+                const QImage img(QString("%1/icons/hicolor/%2x%2/%3.png").arg(data).arg(size).arg(kind));
+                icons = icons && img.width() == size && img.height() == size && qAlpha(img.pixel(size / 2, size / 2)) > 0;
+            }
+        CHECK(icons && QFile::exists(data + "/icons/hicolor/scalable/mimetypes/application-x-constraint-vector.svg"), "icons, every size");
+        CHECK(DesktopIntegration::isAssociated(program, data) && !DesktopIntegration::isAssociated("/elsewhere/cov.AppImage", data),
+              "associated with that program only");
+        CHECK(DesktopIntegration::associate("/elsewhere/cov.AppImage", data, false, {sys}).ok
+              && DesktopIntegration::isAssociated("/elsewhere/cov.AppImage", data), "again from a new place");
+        CHECK(DesktopIntegration::integratedProgram(data) == "/elsewhere/cov.AppImage", "integrated program read back");
+        // Remove: everything written goes, and only our own default line in mimeapps.list
+        const QString apps = tmp.path() + "/mimeapps.list";
+        { QFile f(apps); f.open(QIODevice::WriteOnly); f.write("[Default Applications]\ntext/plain=gedit.desktop\napplication/x-constraint-vector=constraint-vector.desktop\n"); }
+        const DesktopIntegration::Result gone = DesktopIntegration::remove(data, false, apps);
+        QStringList left;
+        QDirIterator it(data, QDir::Files, QDirIterator::Subdirectories);
+        while (it.hasNext()) left << it.next();
+        QFile fa(apps); fa.open(QIODevice::ReadOnly);
+        const QByteArray appsNow = fa.readAll();
+        CHECK(gone.ok && left.isEmpty() && DesktopIntegration::integratedProgram(data).isEmpty() && !QDir(data + "/icons/Mint-Y").exists(),
+              "removed: %d files left", int(left.size()));
+        CHECK(appsNow.contains("text/plain=gedit.desktop") && !appsNow.contains("constraint-vector"), "other defaults kept: %s", appsNow.constData());
+        CHECK(DesktopIntegration::remove(data, false, apps).ok, "remove twice is fine");
+        // when it starts: offered once to an AppImage, follows a moved AppImage, never automatic otherwise
+        using SA = DesktopIntegration::StartAction;
+        CHECK(DesktopIntegration::startAction(true, false, "", "/a.AppImage", false) == SA::Ask, "first start: ask");
+        CHECK(DesktopIntegration::startAction(true, true, "", "/a.AppImage", false) == SA::Nothing, "asked before: no");
+        CHECK(DesktopIntegration::startAction(false, false, "", "/build/cov", false) == SA::Nothing, "not an AppImage: no");
+        CHECK(DesktopIntegration::startAction(true, true, "/a.AppImage", "/a.AppImage", true) == SA::Nothing, "already this one");
+        CHECK(DesktopIntegration::startAction(true, true, "/old/a.AppImage", "/new/a.AppImage", false) == SA::Refresh, "moved: follow");
+        CHECK(DesktopIntegration::startAction(true, true, "/other/a.AppImage", "/new/a.AppImage", true) == SA::Nothing, "another copy still there: leave it");
+        qputenv("APPIMAGE", "/x/Constraint_Vector-x86_64.AppImage");
+        CHECK(DesktopIntegration::programPath() == "/x/Constraint_Vector-x86_64.AppImage", "starts the AppImage");
+        qunsetenv("APPIMAGE");
+        CHECK(DesktopIntegration::programPath() == QCoreApplication::applicationFilePath(), "else this program");
     }
 
     if (failures) { std::printf("%d drawing test(s) FAILED\n", failures); return 1; }
